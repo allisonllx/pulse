@@ -13,9 +13,51 @@ from urllib.parse import urlsplit
 from .scans import DEFAULT_COUNTRIES, ScanManager, normalize_countries, normalize_keyword, normalize_query_language
 from .settings import Settings
 from .concepts import get_concept, CONCEPT_COUNTRIES
+from . import holdout, insights, research, validation
 
 
 def make_handler(manager, executor, gate, directory='out', port=8787):
+    # A single local worker shares the existing scan gate. Never expose the private cache.
+    reports = {}
+
+    def start_research(topic):
+        reports[topic] = {'status': 'running', 'completed': 0}
+
+        def progress(*_):
+            reports[topic] = {'status': 'running', 'completed': reports[topic]['completed'] + 1}
+
+        def collect():
+            try:
+                batch = research.today()
+                api = research.Monid(research.ROOT / batch)
+                try:
+                    phase2 = topic in holdout.TOPICS
+                    if phase2:
+                        validation.verify()
+                    result = research.research(api, topic, research.MARKETS, progress=progress,
+                                               comments=holdout.THREADS[1] if phase2 else 3)
+                    research.publish(result, manager.publication.parent / 'research')
+                finally:
+                    api.client.close()
+                reports[topic] = {**reports[topic], 'stage': 'analysis'}
+                try:
+                    engine = validation if phase2 else insights
+                    engine.publish(result, batch, manager.publication.parent / 'insights')
+                    analysis = 'complete'
+                except Exception:
+                    # Local analysis is optional. Never retry Monid for a missing model.
+                    analysis = 'unavailable'
+                reports[topic] = {'status': 'complete', 'report': result, 'analysis': analysis}
+            except Exception:
+                reports[topic] = {'status': 'failed', 'error': 'Research incomplete. Check Monid access and free quota, then retry. The previous report is preserved.'}
+            finally:
+                gate.release()
+        try:
+            executor.submit(collect)
+        except Exception:
+            gate.release()
+            reports[topic] = {'status': 'failed', 'error': 'Research worker unavailable.'}
+
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=directory, **kwargs)
@@ -50,8 +92,18 @@ def make_handler(manager, executor, gate, directory='out', port=8787):
 
         def do_GET(self):
             path = urlsplit(self.path).path
+            if path.startswith(('/data/research/', '/data/insights/')):
+                section = path.split('/')[2]
+                topic = path.removeprefix(f'/data/{section}/').removesuffix('.json')
+                if topic in research.TOPICS:
+                    report = manager.publication.parent / section / (topic + '.json')
+                    if report.is_file():
+                        return self.respond(200, json.loads(report.read_text()))
             if path.startswith('/api/') or path.startswith('/data/scans/'):
                 if not self.allowed():return self.respond(403, {'error': 'Origin is not permitted.'})
+                if path.startswith('/api/research/'):
+                    topic = path.removeprefix('/api/research/')
+                    return self.respond(200, reports.get(topic, {'status': 'idle'}))
                 if path in {'/api/scans', '/data/scans/index.json'}:
                     return self.respond(200, manager.catalog())
                 prefix = '/api/scans/' if path.startswith('/api/scans/') else '/data/scans/'
@@ -64,7 +116,7 @@ def make_handler(manager, executor, gate, directory='out', port=8787):
 
         def do_POST(self):
             path = urlsplit(self.path).path
-            if path not in {'/api/scans', '/api/translate'}:return self.respond(404, {'error': 'Not found.'})
+            if path not in {'/api/scans', '/api/translate', '/api/research'}:return self.respond(404, {'error': 'Not found.'})
             if not self.allowed():return self.respond(403, {'error': 'Origin is not permitted.'})
             if self.headers.get('Content-Type', '').split(';')[0] != 'application/json':
                 return self.respond(415, {'error': 'Use application/json.'})
@@ -74,6 +126,14 @@ def make_handler(manager, executor, gate, directory='out', port=8787):
                 if not 0 < length <= limit:raise ValueError('Invalid request size.')
                 payload = json.loads(self.rfile.read(length))
                 if not isinstance(payload, dict):raise ValueError('Invalid request.')
+                if path == '/api/research':
+                    topic = payload.get('topic')
+                    if not isinstance(topic, str) or topic not in research.TOPICS:
+                        return self.respond(422, {'error': 'Unsupported research topic.'})
+                    if not gate.acquire(blocking=False):
+                        return self.respond(409, {'error': 'A scan is already running.'})
+                    start_research(topic)
+                    return self.respond(202, reports[topic])
                 if path == '/api/translate':
                     result = manager.translate(payload.get('texts'), payload.get('language'))
                     return self.respond(200, {'translations': result})

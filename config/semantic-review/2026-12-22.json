@@ -1,0 +1,200 @@
+{
+  "matcha": {
+    "checks": [
+      {
+        "keys": ["KR2", "JP9"],
+        "note": "Weak lead. A Seoul café roundup and a reply to a Tokyo roundup both suggest places to visit. The shared format tells us little about what makes a visit worthwhile."
+      }
+    ],
+    "input": "6df372ec62a085aa5054c4aae0fa991bd4685b41a9f24a36e163e3fae1239d67",
+    "findings": [
+      {
+        "headline": "A café crawl can fall apart at the queue",
+        "reading": "A visitor planning a Singapore matcha crawl got directions between cafés via an MRT tunnel and a tip to try several in one building. On a Tokyo café roundup, one visitor said long queues kept turning a planned sit-down visit into shopping only.",
+        "caveat": "The Singapore route tips came from one thread. Someone asking for an itinerary and someone reporting a failed visit may describe different stages of the same problem.",
+        "test": "Would a route ranked by waiting time and walking distance beat a list ranked by taste for someone with two hours?",
+        "evidence": [
+          {
+            "key": "SG4",
+            "note": "A visitor asked for a crawl. Replies linked Marina Bay stops and suggested several cafés at one address.",
+            "comments": [
+              9,
+              10,
+              20
+            ]
+          },
+          {
+            "key": "JP9",
+            "note": "One commenter described repeatedly running out of time to eat in and only shopping.",
+            "comments": [
+              3
+            ]
+          },
+          {
+            "key": "JP18",
+            "note": "A separate Tokyo visitor reported a roughly 20-minute wait just after opening."
+          }
+        ]
+      },
+      {
+        "headline": "What makes a matcha stop feel local?",
+        "reading": "A Seoul video shows matcha and mochi inside bungeoppang, a fish-shaped pastry. In the Singapore thread, two replies proposed home cafés, including one where a visitor could order online and collect in a housing estate. One hook is the recipe, the other is where you get it.",
+        "caveat": "The same Singapore thread recommends strawberry matcha. The two hooks coexist, and the video and advice thread invite different kinds of answers.",
+        "test": "Try a local snack pairing and a neighbourhood pickup route in both cities. Which would people make a detour for?",
+        "evidence": [
+          {
+            "key": "KR29",
+            "note": "The video describes the bitter, chewy filling in a Seoul bungeoppang."
+          },
+          {
+            "key": "SG4",
+            "note": "One reply suggested preordering by direct message. Another suggested pickup and a look around a housing estate. Other replies in this thread favour strawberry matcha.",
+            "comments": [
+              16,
+              19,
+              5,
+              7,
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "microdramas": {
+    "checks": [
+      {
+        "keys": ["KR18", "SG6"],
+        "note": "Worth following. A Singapore workshop pitches four hours from idea to pilot. A Korean student documentary shows AI dramas with fruit caught in romantic intrigue. One sells speed, the other illustrates scenes that would be hard to film. The speakers have very different goals."
+      },
+      {
+        "keys": ["JP5", "KR10"],
+        "note": "A Japanese cast announcement promotes a role. A Korean acting school pairs casting news with an invitation to enquire about classes. The publisher may explain the difference."
+      }
+    ],
+    "input": "c3b09e625467360c3f2c0074624914d8d1fa861a4c4b2c67950154ae8f491f18",
+    "findings": [
+      {
+        "headline": "The same room can play two roles. The same show can reach many buyers.",
+        "reading": "A Tokyo studio can turn the boss’s office into a gang headquarters for the next story. Singapore’s Happy Labs calls its online catalogue a showroom for licensing shows to distributors. Both examples raise a business question about reuse, on opposite sides of filming.",
+        "caveat": "These are different businesses in the same supply chain. Singapore also has production companies. The sources give no evidence about margins or which model dominates.",
+        "test": "Which asset could a new entrant reuse fastest across customers, a flexible set or a catalogue of rights?",
+        "evidence": [
+          {
+            "key": "JP4",
+            "note": "A studio representative described the room’s two uses during a Tokyo tour."
+          },
+          {
+            "key": "JP6",
+            "note": "Another studio offers homes, classrooms and hospital rooms for short drama shoots."
+          },
+          {
+            "key": "SG3",
+            "note": "Happy Labs invites broadcasters and platforms to license shows from its catalogue."
+          },
+          {
+            "key": "SG5",
+            "note": "RisingJoy reports licensing partnerships with more than 50 platforms. This is a company claim."
+          },
+          {
+            "key": "SG2",
+            "note": "Singapore’s Refinery Media also promotes production of branded vertical series.",
+            "counter": true
+          }
+        ]
+      },
+      {
+        "headline": "A city can use a short drama as a travel guide or a policy explainer",
+        "reading": "Three Tokyo shorts put different parts of Tama on a tourism site. Seoul planned 21 short episodes to introduce city policies. A view count would miss the distinction between getting someone to visit a place and helping them understand a service.",
+        "caveat": "These are two projects with stated aims. Neither source measures what viewers did afterwards.",
+        "test": "Compare itinerary saves after a tourism episode with visits to a service page after a policy episode.",
+        "evidence": [
+          {
+            "key": "JP2",
+            "note": "GOKKO announced three short dramas set in northern, western and southern Tama with Tokyo’s tourism project."
+          },
+          {
+            "key": "KR0",
+            "note": "Seoul’s communications team described a plan for 21 two-to-three-minute policy dramas for YouTube."
+          }
+        ]
+      }
+    ]
+  },
+  "travel": {
+    "checks": [
+      {
+        "keys": ["JP14", "ID17"],
+        "note": "Rejected as a hotel comparison. A Tokyo thread discusses the cost of a night away, while much of the Jakarta conversation concerns tiny rental rooms where people live. The word capsule hides a change in what people are buying."
+      }
+    ],
+    "input": "626639886a68369c094856f702e149aa595b1d59a99a5a38c31adccae7eb513a",
+    "findings": [
+      {
+        "headline": "When does a capsule stop being a bargain?",
+        "reading": "Two Singapore budget threads recommend capsules as a way to spend less. On a Tokyo video selling the value of a capsule, 5 of 13 sampled comments said that money could buy a regular or business hotel. A separate Tokyo Reddit reply made the same comparison.",
+        "caveat": "The contrast still appears on Reddit alone. A Tokyo guide also recommends budget capsules. Dates, room deals and travel parties differ, so this cannot establish a price gap between cities.",
+        "test": "Show the cheapest private room for the same night next to the capsule. At what saving would a traveller give up the room?",
+        "evidence": [
+          {
+            "key": "SG22",
+            "note": "A reply to a group of six put capsules among the cheapest legal options."
+          },
+          {
+            "key": "SG24",
+            "note": "A reply suggested a capsule to a conference visitor on a tight daily budget."
+          },
+          {
+            "key": "JP14",
+            "note": "Five replies compared the price with regular hotels. They count as one thread.",
+            "comments": [
+              1,
+              3,
+              6,
+              12,
+              13
+            ]
+          },
+          {
+            "key": "JP21",
+            "note": "A commenter reported hotel deals below the cost of their own capsule stay."
+          },
+          {
+            "key": "JP17",
+            "note": "A Tokyo guide suggests areas to search for cheaper capsules.",
+            "counter": true
+          }
+        ]
+      },
+      {
+        "headline": "Does “nearby” mean no car or just a few hours away?",
+        "reading": "Two Seoul-area glamping posts speak directly to non-drivers, including a site walkable from a subway station. Two Jakarta posts sell a short escape by quoting two hours and three to four hours from the city.",
+        "caveat": "The pairing appears separately on Instagram and TikTok. Another Seoul guide sells a one-to-two-hour drive, so these are competing ways to describe convenience, even within one market.",
+        "test": "Would showing the last stretch from public transport change the shortlist more than showing total travel time?",
+        "evidence": [
+          {
+            "key": "KR44",
+            "note": "The pitch includes a walk from the subway and no need for a car or equipment."
+          },
+          {
+            "key": "KR36",
+            "note": "An Instagram list offers 11 options for people travelling without a car."
+          },
+          {
+            "key": "ID37",
+            "note": "An Instagram post leads with a two-hour trip from Jakarta."
+          },
+          {
+            "key": "ID39",
+            "note": "A TikTok post describes three to four hours to Kuningan as a short holiday."
+          },
+          {
+            "key": "KR29",
+            "note": "A Seoul-area guide also describes the trip in hours by car.",
+            "counter": true
+          }
+        ]
+      }
+    ]
+  }
+}
