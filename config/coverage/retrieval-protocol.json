@@ -1,0 +1,20 @@
+{
+  "editedCellsDigest": "e30516a4d3e8e66d84a9951ed07fe4d83cef5321f4db2bc113ed8d365a82bb1e",
+  "topics": ["coworking", "running"],
+  "retrievedPerLead": 3,
+  "maxRevisions": 1,
+  "counterSearchLimit": 2,
+  "evaluation": "Known development set. Assessed from saved excerpts before the new model runs. These labels must never enter inference.",
+  "pass": "Two distinct deduplicated threads. Each speaker explicitly supports the same specific practical detail in the same role. Substantive overlap in both readings. No generic location, provider copy, implied motive or inference of action from a request. No claims of prevalence.",
+  "priority": "Retain the two baseline leads. Recover additional supported specific signals without adding unsupported findings. Report abstentions, false positives, evidence changes, costs and latency. Treat single-channel matches as exploratory.",
+  "reference": {
+    "coworking-SG/0": "Day or short pass requests, not purchase or shared motivation.",
+    "coworking-TH/0": "Extended hours are plausible. Reject demand for 24/7 in both, or confusing answers with user requests.",
+    "coworking-ID/0": "Late access requests supported. Reject universal 24/7 or a common reason.",
+    "coworking-ID/1": "Users report reliable internet, not demonstrated buying criteria.",
+    "running-SG/0": "Accountability and timed runs are distinct. Avoid unsupported shared constraints.",
+    "running-SG/1": "Shared space obstruction is viable if another firsthand report replaces the group-size-only source.",
+    "running-JP/0": "Tokyo alone is generic.",
+    "running-JP/1": "Kyoto alone is generic."
+  }
+}

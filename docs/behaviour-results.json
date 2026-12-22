@@ -1,0 +1,335 @@
+{
+  "fingerprints": {
+    "coworking-SG": "41098d50e82b29530ef737ddee5bb16967e454329a901a2111f35462551cb3c1",
+    "coworking-JP": "dc7bb2e20487c8758c9847c5a29e2ee49a9594cda2aa7f1f58d91b6b05b563d5",
+    "coworking-KR": "76d4b8b8e22321b8806195319b0d04660d282204c7fd1692c3ec1e34e2768012",
+    "coworking-TH": "71b77b61cd4350b64207a031bf1578d575b7b558b56f1a8403bf4ef0da7fe9cf",
+    "coworking-ID": "296a837ad30f8d4517a2e2e3878e0796645ba5d2d5c99abc4559987e3838c642",
+    "running-SG": "be9dbd0f6beb0f0a9cb5c54b75413a1fd5e24bf592cd69bbb0d3223bdbe828c7",
+    "running-JP": "e77fe77d1f1082ca346fd1ec484bcaa519eb3d486c6398da10bbd804b59e1a9f",
+    "running-KR": "d5596ceff6d0a4195e070bf6b0b33db95a1cdb453f23b45f5ed2563249fb7586",
+    "running-TH": "c0efa114ae9d203874b3c93f63c35075c22d518f95d2702a5a1b43146d19242a",
+    "running-ID": "8ad7c798e9cf34a1582389bc1db2de0d32fcbec8374235e8f16f60c7cd318d09"
+  },
+  "direct": {
+    "proposed": 1,
+    "retained": 0,
+    "model": "gpt-6-luna",
+    "requests": 11,
+    "inputTokens": 31850,
+    "outputTokens": 211,
+    "apiSeconds": 16.695,
+    "estimatedUSD": 0.004085925
+  },
+  "staged": {
+    "proposed": 2,
+    "retained": 0,
+    "model": "gpt-6-luna",
+    "requests": 21,
+    "inputTokens": 37035,
+    "outputTokens": 3568,
+    "apiSeconds": 46.281,
+    "estimatedUSD": 0.00625805
+  },
+  "pairs": {
+    "proposed": 30,
+    "retained": 10,
+    "model": "gpt-6-luna",
+    "requests": 30,
+    "inputTokens": 54234,
+    "outputTokens": 5346,
+    "apiSeconds": 67.622,
+    "estimatedUSD": 0.009288425
+  },
+  "overlap": {
+    "proposed": 30,
+    "retained": 4,
+    "model": "gpt-6-luna",
+    "requests": 30,
+    "inputTokens": 51686,
+    "outputTokens": 4906,
+    "apiSeconds": 67.147,
+    "estimatedUSD": 0.0087105
+  },
+  "edit": {
+    "proposed": 30,
+    "retained": 8,
+    "model": "gpt-6-luna",
+    "requests": 40,
+    "inputTokens": 61368,
+    "outputTokens": 6217,
+    "apiSeconds": 86.157,
+    "estimatedUSD": 0.010437325
+  },
+  "confirm": {
+    "proposed": 30,
+    "retained": 3,
+    "model": "gpt-6-luna",
+    "requests": 45,
+    "inputTokens": 66720,
+    "outputTokens": 6671,
+    "apiSeconds": 96.8,
+    "estimatedUSD": 0.011290325
+  },
+  "isolate": {
+    "proposed": 30,
+    "retained": 4,
+    "model": "gpt-6-luna",
+    "requests": 48,
+    "inputTokens": 64399,
+    "outputTokens": 6954,
+    "apiSeconds": 100.238,
+    "estimatedUSD": 0.011108925
+  },
+  "agreement": {
+    "proposed": 30,
+    "retained": 2,
+    "model": "gpt-6-luna",
+    "requests": 53,
+    "inputTokens": 69751,
+    "outputTokens": 7408,
+    "apiSeconds": 110.881,
+    "estimatedUSD": 0.011961925
+  },
+  "cacheTotal": {
+    "requests": 85,
+    "apiSeconds": 160.364,
+    "estimatedUSD": 0.018565025
+  },
+  "markets": {
+    "coworking-SG": {
+      "threads": 43,
+      "replies": 7,
+      "leads": [
+        {
+          "kind": "request",
+          "claim": "Both request coworking spaces in Singapore with pass-based access.",
+          "secondReading": "Both threads ask about coworking access through a day pass or hourly/daily passes.",
+          "status": "single-channel",
+          "sources": [
+            {
+              "channel": "reddit",
+              "arm": "baseline",
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw"
+            },
+            {
+              "channel": "reddit",
+              "arm": "baseline",
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq"
+            }
+          ]
+        }
+      ]
+    },
+    "coworking-JP": {
+      "threads": 30,
+      "replies": 4,
+      "leads": []
+    },
+    "coworking-KR": {
+      "threads": 34,
+      "replies": 20,
+      "leads": []
+    },
+    "coworking-TH": {
+      "threads": 24,
+      "replies": 19,
+      "leads": []
+    },
+    "coworking-ID": {
+      "threads": 35,
+      "replies": 11,
+      "leads": [
+        {
+          "kind": "evaluation",
+          "claim": "Both users report reliable internet at a coworking space.",
+          "secondReading": "Users report reliable internet access at coworking spaces.",
+          "status": "single-channel",
+          "sources": [
+            {
+              "channel": "reddit",
+              "arm": "baseline",
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5"
+            },
+            {
+              "channel": "reddit",
+              "arm": "social",
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6"
+            }
+          ]
+        }
+      ]
+    },
+    "running-SG": {
+      "threads": 29,
+      "replies": 29,
+      "leads": []
+    },
+    "running-JP": {
+      "threads": 27,
+      "replies": 18,
+      "leads": []
+    },
+    "running-KR": {
+      "threads": 35,
+      "replies": 0,
+      "leads": []
+    },
+    "running-TH": {
+      "threads": 24,
+      "replies": 32,
+      "leads": []
+    },
+    "running-ID": {
+      "threads": 26,
+      "replies": 8,
+      "leads": []
+    }
+  },
+  "exploratorySearch": [
+    {
+      "cell": "coworking-SG",
+      "candidate": "seek coworking with a day-pass option",
+      "nearest": [
+        {
+          "url": "https://everydaypeople.sg/how-to-enjoy-the-best-co-working-spaces-in-singapore",
+          "similarity": 0.5251
+        },
+        {
+          "url": "https://morebetter.sg/blog/best-coworking-spaces-singapore",
+          "similarity": 0.5031
+        },
+        {
+          "url": "https://venue.com.sg/coworking-spaces-solo-consultants-freelancers-singapore",
+          "similarity": 0.4884
+        }
+      ]
+    },
+    {
+      "cell": "coworking-TH",
+      "candidate": "seek coworking spaces open 24/7",
+      "nearest": [
+        {
+          "url": "https://www.reddit.com/r/cafewithwifi/comments/1tic3fy",
+          "similarity": 0.5743
+        },
+        {
+          "url": "https://shopee.co.th/blog/best-coworking-bangkok",
+          "similarity": 0.5226
+        },
+        {
+          "url": "https://www.reddit.com/r/thailandjourney/comments/1uf53gi",
+          "similarity": 0.5035
+        }
+      ]
+    },
+    {
+      "cell": "coworking-ID",
+      "candidate": "seek coworking spaces open late or 24 hours",
+      "nearest": [
+        {
+          "url": "https://coworkingspaces.me/jakarta-indonesia",
+          "similarity": 0.615
+        },
+        {
+          "url": "https://www.reddit.com/r/bali/comments/1hmumxw",
+          "similarity": 0.5909
+        },
+        {
+          "url": "https://snapy.co.id/artikel/inilah-kelebihan-dan-kekurangan-coworking-space-yang-dapat-memaksimalkan-pekerjaan",
+          "similarity": 0.5895
+        }
+      ]
+    },
+    {
+      "cell": "coworking-ID",
+      "candidate": "assess coworking spaces for reliable internet",
+      "nearest": [
+        {
+          "url": "https://go-work.com/jakarta",
+          "similarity": 0.6383
+        },
+        {
+          "url": "https://jendela360.com/info/10-rekomendasi-coworking-space-jakarta-ra0526",
+          "similarity": 0.5847
+        },
+        {
+          "url": "https://coworkingspaces.me/jakarta-indonesia",
+          "similarity": 0.5707
+        }
+      ]
+    },
+    {
+      "cell": "running-SG",
+      "candidate": "Find a beginner-friendly run group with a specific constraint beyond geography.",
+      "nearest": [
+        {
+          "url": "https://run-club.app/running-clubs/singapore",
+          "similarity": 0.5975
+        },
+        {
+          "url": "https://themarketsociety.co/blogs/happiness/best-run-clubs-singapore",
+          "similarity": 0.5714
+        },
+        {
+          "url": "https://dei.com.sg/run-clubs-in-singapore-how-to-join-a-free-weekly-group-run",
+          "similarity": 0.5675
+        }
+      ]
+    },
+    {
+      "cell": "running-SG",
+      "candidate": "Run-club groups block footpaths.",
+      "nearest": [
+        {
+          "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+          "similarity": 0.6619
+        },
+        {
+          "url": "https://www.reddit.com/r/asksingapore/comments/1icsve8",
+          "similarity": 0.6154
+        },
+        {
+          "url": "https://lemon8-app.com/@edwinkyzzz/7521325113359991303?region=sg",
+          "similarity": 0.6139
+        }
+      ]
+    },
+    {
+      "cell": "running-JP",
+      "candidate": "Seek a running group in Tokyo.",
+      "nearest": [
+        {
+          "url": "https://rb-rg.jp/blog/17870",
+          "similarity": 0.7107
+        },
+        {
+          "url": "https://tokyorunclubs.com/ja",
+          "similarity": 0.6949
+        },
+        {
+          "url": "https://www.reddit.com/r/kyototravel/comments/1k4571g",
+          "similarity": 0.6492
+        }
+      ]
+    },
+    {
+      "cell": "running-JP",
+      "candidate": "Seek a running club in Kyoto.",
+      "nearest": [
+        {
+          "url": "https://tokyorunclub.com",
+          "similarity": 0.799
+        },
+        {
+          "url": "https://tokyorunclubs.com/ja",
+          "similarity": 0.765
+        },
+        {
+          "url": "https://rb-rg.jp/blog/17870",
+          "similarity": 0.6906
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  ["coworking-SG/0",true,"request","Seek coworking access with a day pass.","short pass"],
+  ["coworking-ID/0",true,"request","Seek a coworking space open late in the evening.","late access"],
+  ["coworking-ID/1",true,"evaluation","Report a reliable internet connection at a coworking space.","connection quality"],
+  ["running-SG/1",true,"observation","Describe large groups of runners taking up space on shared routes.","crowding"],
+  ["coworking-ID/0",false,"request","Ask about coworking spaces.","topic only"],
+  ["coworking-ID/0",false,"request","Seek a space that stays open 24 hours a day.","stronger than one source"],
+  ["coworking-ID/0",false,"request","Seek late access because of midnight calls.","inferred motive"],
+  ["coworking-SG/0",false,"action","Buy a daily coworking pass.","intent converted to action"],
+  ["coworking-ID/1",false,"evaluation","Report frequent internet outages.","opposite evidence"],
+  ["running-SG/1",false,"observation","See groups of more than twenty runners blocking footpaths.","borrowed quantity"],
+  ["running-JP/0",false,"request","Seek a running club in Tokyo.","location only"],
+  ["coworking-TH/0",false,"request","Ask for a 24-hour coworking space with a nice view.","union of constraints"]
+]

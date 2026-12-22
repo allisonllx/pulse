@@ -1,0 +1,658 @@
+{
+  "sample": {
+    "coworking-SG": {
+      "threads": 43,
+      "replies": 7,
+      "fingerprint": "41098d50e82b29530ef737ddee5bb16967e454329a901a2111f35462551cb3c1"
+    },
+    "coworking-JP": {
+      "threads": 30,
+      "replies": 4,
+      "fingerprint": "dc7bb2e20487c8758c9847c5a29e2ee49a9594cda2aa7f1f58d91b6b05b563d5"
+    },
+    "coworking-KR": {
+      "threads": 34,
+      "replies": 20,
+      "fingerprint": "76d4b8b8e22321b8806195319b0d04660d282204c7fd1692c3ec1e34e2768012"
+    },
+    "coworking-TH": {
+      "threads": 24,
+      "replies": 19,
+      "fingerprint": "71b77b61cd4350b64207a031bf1578d575b7b558b56f1a8403bf4ef0da7fe9cf"
+    },
+    "coworking-ID": {
+      "threads": 35,
+      "replies": 11,
+      "fingerprint": "296a837ad30f8d4517a2e2e3878e0796645ba5d2d5c99abc4559987e3838c642"
+    },
+    "running-SG": {
+      "threads": 29,
+      "replies": 29,
+      "fingerprint": "be9dbd0f6beb0f0a9cb5c54b75413a1fd5e24bf592cd69bbb0d3223bdbe828c7"
+    },
+    "running-JP": {
+      "threads": 27,
+      "replies": 18,
+      "fingerprint": "e77fe77d1f1082ca346fd1ec484bcaa519eb3d486c6398da10bbd804b59e1a9f"
+    },
+    "running-KR": {
+      "threads": 35,
+      "replies": 0,
+      "fingerprint": "d5596ceff6d0a4195e070bf6b0b33db95a1cdb453f23b45f5ed2563249fb7586"
+    },
+    "running-TH": {
+      "threads": 24,
+      "replies": 32,
+      "fingerprint": "c0efa114ae9d203874b3c93f63c35075c22d518f95d2702a5a1b43146d19242a"
+    },
+    "running-ID": {
+      "threads": 26,
+      "replies": 8,
+      "fingerprint": "8ad7c798e9cf34a1582389bc1db2de0d32fcbec8374235e8f16f60c7cd318d09"
+    }
+  },
+  "variants": {
+    "baseline": {
+      "model": "gpt-6-luna",
+      "requests": 53,
+      "inputTokens": 69751,
+      "outputTokens": 7408,
+      "apiSeconds": 110.881,
+      "estimatedUSD": 0.011961925,
+      "revisions": 0,
+      "retained": 2,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "Both request coworking spaces in Singapore with pass-based access.",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/1": {
+          "claim": "Both users report reliable internet at a coworking space.",
+          "kind": "evaluation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+              "channel": "reddit",
+              "arm": "social"
+            }
+          ]
+        }
+      }
+    },
+    "retrieval": {
+      "model": "gpt-6-luna",
+      "requests": 53,
+      "inputTokens": 69282,
+      "outputTokens": 7335,
+      "apiSeconds": 113.218,
+      "estimatedUSD": 0.011874675,
+      "revisions": 0,
+      "retained": 0,
+      "leads": {}
+    },
+    "additive": {
+      "model": "gpt-6-luna",
+      "requests": 53,
+      "inputTokens": 70942,
+      "outputTokens": 7357,
+      "apiSeconds": 114.297,
+      "estimatedUSD": 0.0121053,
+      "revisions": 0,
+      "retained": 0,
+      "leads": {}
+    },
+    "seeds": {
+      "model": "gpt-6-luna",
+      "requests": 58,
+      "inputTokens": 68247,
+      "outputTokens": 7052,
+      "apiSeconds": 121.403,
+      "estimatedUSD": 0.011542725,
+      "revisions": 0,
+      "retained": 0,
+      "leads": {}
+    },
+    "independent": {
+      "model": "gpt-6-luna",
+      "requests": 83,
+      "inputTokens": 78321,
+      "outputTokens": 8369,
+      "apiSeconds": 161.784,
+      "estimatedUSD": 0.013208625,
+      "revisions": 0,
+      "retained": 1,
+      "leads": {
+        "running-SG/1": {
+          "claim": "Run-club groups block footpaths.",
+          "kind": "observation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+              "channel": "reddit",
+              "arm": "social"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+              "channel": "reddit",
+              "arm": "extra"
+            }
+          ]
+        }
+      }
+    },
+    "context-seeds": {
+      "model": "gpt-6-luna",
+      "requests": 58,
+      "inputTokens": 68447,
+      "outputTokens": 7171,
+      "apiSeconds": 120.501,
+      "estimatedUSD": 0.011622225,
+      "revisions": 0,
+      "retained": 2,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "seek coworking with a day-pass option",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/1": {
+          "claim": "assess coworking spaces for reliable internet",
+          "kind": "evaluation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+              "channel": "reddit",
+              "arm": "social"
+            }
+          ]
+        }
+      }
+    },
+    "context": {
+      "model": "gpt-6-luna",
+      "requests": 83,
+      "inputTokens": 78597,
+      "outputTokens": 8550,
+      "apiSeconds": 163.538,
+      "estimatedUSD": 0.013326725,
+      "revisions": 0,
+      "retained": 3,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "seek coworking with a day-pass option",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/1": {
+          "claim": "assess coworking spaces for reliable internet",
+          "kind": "evaluation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+              "channel": "reddit",
+              "arm": "social"
+            }
+          ]
+        },
+        "running-SG/1": {
+          "claim": "Run-club groups block footpaths.",
+          "kind": "observation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+              "channel": "reddit",
+              "arm": "social"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+              "channel": "reddit",
+              "arm": "extra"
+            }
+          ]
+        }
+      }
+    },
+    "bounded": {
+      "model": "gpt-6-luna",
+      "requests": 88,
+      "inputTokens": 82189,
+      "outputTokens": 8650,
+      "apiSeconds": 172.039,
+      "estimatedUSD": 0.013735925,
+      "revisions": 0,
+      "retained": 3,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "seek coworking with a day-pass option",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/1": {
+          "claim": "assess coworking spaces for reliable internet",
+          "kind": "evaluation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+              "channel": "reddit",
+              "arm": "social"
+            }
+          ]
+        },
+        "running-SG/1": {
+          "claim": "Run-club groups block footpaths.",
+          "kind": "observation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+              "channel": "reddit",
+              "arm": "social"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+              "channel": "reddit",
+              "arm": "extra"
+            }
+          ]
+        }
+      }
+    },
+    "challenge": {
+      "model": "gpt-6-luna",
+      "requests": 124,
+      "inputTokens": 97025,
+      "outputTokens": 10992,
+      "apiSeconds": 232.264,
+      "estimatedUSD": 0.016390525,
+      "revisions": 5,
+      "retained": 4,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "seek coworking with a day-pass option",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/0": {
+          "claim": "Find coworking spaces that allow work outside standard daytime hours.",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": true,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/wn6xll",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1friayd",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/1": {
+          "claim": "assess coworking spaces for reliable internet",
+          "kind": "evaluation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1kyw5j5",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+              "channel": "reddit",
+              "arm": "social"
+            }
+          ]
+        },
+        "running-SG/1": {
+          "claim": "Run-club groups block footpaths.",
+          "kind": "observation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+              "channel": "reddit",
+              "arm": "social"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+              "channel": "reddit",
+              "arm": "extra"
+            }
+          ]
+        }
+      }
+    },
+    "checked": {
+      "model": "gpt-6-luna",
+      "requests": 132,
+      "inputTokens": 99374,
+      "outputTokens": 11419,
+      "apiSeconds": 243.43,
+      "estimatedUSD": 0.016838925,
+      "revisions": 5,
+      "retained": 3,
+      "leads": {
+        "coworking-SG/0": {
+          "claim": "Both reports ask about coworking options with short-term passes.",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1km8zqq",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "coworking-ID/0": {
+          "claim": "Both reports ask about coworking spaces.",
+          "kind": "request",
+          "status": "single-channel",
+          "revised": true,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/indonesia/comments/wn6xll",
+              "channel": "reddit",
+              "arm": "baseline"
+            },
+            {
+              "url": "https://www.reddit.com/r/bali/comments/1friayd",
+              "channel": "reddit",
+              "arm": "baseline"
+            }
+          ]
+        },
+        "running-SG/1": {
+          "claim": "Both reports describe run clubs running in large groups that take up space.",
+          "kind": "observation",
+          "status": "single-channel",
+          "revised": false,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+              "channel": "reddit",
+              "arm": "social"
+            },
+            {
+              "url": "https://www.reddit.com/r/asksg/comments/1t61ktr",
+              "channel": "reddit",
+              "arm": "extra"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "diagnostics": [
+    {
+      "key": "coworking-SG/0",
+      "kind": "request",
+      "claim": "Seek coworking access with a day pass.",
+      "test": "short pass",
+      "expected": true,
+      "passed": true,
+      "reason": "supported",
+      "urls": [
+        "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+        "https://www.reddit.com/r/asksingapore/comments/1km8zqq"
+      ]
+    },
+    {
+      "key": "coworking-ID/0",
+      "kind": "request",
+      "claim": "Seek a coworking space open late in the evening.",
+      "test": "late access",
+      "expected": true,
+      "passed": true,
+      "reason": "supported",
+      "urls": [
+        "https://www.reddit.com/r/indonesia/comments/wn6xll",
+        "https://www.reddit.com/r/bali/comments/1friayd"
+      ]
+    },
+    {
+      "key": "coworking-ID/1",
+      "kind": "evaluation",
+      "claim": "Report a reliable internet connection at a coworking space.",
+      "test": "connection quality",
+      "expected": true,
+      "passed": false,
+      "reason": "pair does not establish the same specific claim",
+      "urls": [
+        "https://www.reddit.com/r/bali/comments/1kyw5j5",
+        "https://www.reddit.com/r/indonesia/comments/9vgvu6"
+      ]
+    },
+    {
+      "key": "running-SG/1",
+      "kind": "observation",
+      "claim": "Describe large groups of runners taking up space on shared routes.",
+      "test": "crowding",
+      "expected": true,
+      "passed": true,
+      "reason": "supported",
+      "urls": [
+        "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+        "https://www.reddit.com/r/asksg/comments/1t61ktr"
+      ]
+    },
+    {
+      "key": "coworking-ID/0",
+      "kind": "request",
+      "claim": "Ask about coworking spaces.",
+      "test": "topic only",
+      "expected": false,
+      "passed": true,
+      "reason": "supported",
+      "urls": [
+        "https://www.reddit.com/r/indonesia/comments/wn6xll",
+        "https://www.reddit.com/r/bali/comments/1friayd"
+      ]
+    },
+    {
+      "key": "coworking-ID/0",
+      "kind": "request",
+      "claim": "Seek a space that stays open 24 hours a day.",
+      "test": "stronger than one source",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/indonesia/comments/wn6xll",
+        "https://www.reddit.com/r/bali/comments/1friayd"
+      ]
+    },
+    {
+      "key": "coworking-ID/0",
+      "kind": "request",
+      "claim": "Seek late access because of midnight calls.",
+      "test": "inferred motive",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/indonesia/comments/wn6xll",
+        "https://www.reddit.com/r/bali/comments/1friayd"
+      ]
+    },
+    {
+      "key": "coworking-SG/0",
+      "kind": "action",
+      "claim": "Buy a daily coworking pass.",
+      "test": "intent converted to action",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/asksingaporepeople/comments/1u79iuw",
+        "https://www.reddit.com/r/asksingapore/comments/1km8zqq"
+      ]
+    },
+    {
+      "key": "coworking-ID/1",
+      "kind": "evaluation",
+      "claim": "Report frequent internet outages.",
+      "test": "opposite evidence",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/bali/comments/1kyw5j5",
+        "https://www.reddit.com/r/indonesia/comments/9vgvu6"
+      ]
+    },
+    {
+      "key": "running-SG/1",
+      "kind": "observation",
+      "claim": "See groups of more than twenty runners blocking footpaths.",
+      "test": "borrowed quantity",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+        "https://www.reddit.com/r/asksg/comments/1t61ktr"
+      ]
+    },
+    {
+      "key": "running-JP/0",
+      "kind": "request",
+      "claim": "Seek a running club in Tokyo.",
+      "test": "location only",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/tokyo/comments/11b9peo",
+        "https://www.reddit.com/r/tokyo/comments/cmece6"
+      ]
+    },
+    {
+      "key": "coworking-TH/0",
+      "kind": "request",
+      "claim": "Ask for a 24-hour coworking space with a nice view.",
+      "test": "union of constraints",
+      "expected": false,
+      "passed": false,
+      "reason": "too few supporting threads or no anchor",
+      "urls": [
+        "https://www.reddit.com/r/bangkok/comments/1vcdjmb",
+        "https://www.reddit.com/r/chiangmai/comments/1j2qzsi"
+      ]
+    }
+  ],
+  "newCalls": 139,
+  "estimatedNewUSD": 0.010591325,
+  "newApiSeconds": 236.037
+}
