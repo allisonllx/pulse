@@ -1,0 +1,82 @@
+{
+  "referenceOnly": true,
+  "results": [
+    {
+      "cell": "coworking-SG",
+      "claim": "seek coworking with a day-pass option",
+      "kind": "request",
+      "quality": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 1,
+          "explanation": 0,
+          "evidence": 0
+        },
+        "total": 3,
+        "tier": "disputed",
+        "note": "Both excerpts are requests, not evidence of customers choosing or using day passes; the claim overstates the behavior shown."
+      }
+    },
+    {
+      "cell": "coworking-ID",
+      "claim": "Find coworking spaces that allow work outside standard daytime hours.",
+      "kind": "request",
+      "quality": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1,
+          "evidence": 0
+        },
+        "total": 5,
+        "tier": "disputed",
+        "note": "Both excerpts are requests, not evidence of customer behaviour or a purchase; they do not independently establish that any spaces meet the stated hours."
+      }
+    },
+    {
+      "cell": "coworking-ID",
+      "claim": "assess coworking spaces for reliable internet",
+      "kind": "evaluation",
+      "quality": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 0,
+          "evidence": 0
+        },
+        "total": 2,
+        "tier": "disputed",
+        "note": "The excerpts describe internet reliability, but neither supports the claimed customer evaluation action; the second also lacks clear context identifying a coworking space."
+      }
+    },
+    {
+      "cell": "running-SG",
+      "claim": "Run-club groups block footpaths.",
+      "kind": "observation",
+      "quality": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1,
+          "evidence": 1
+        },
+        "total": 4,
+        "tier": "background",
+        "note": "Both excerpts describe large running groups obstructing pedestrian space, but they come from one channel and do not establish distinct corroborating accounts."
+      }
+    }
+  ],
+  "usage": {
+    "model": "gpt-6-luna",
+    "requests": 4,
+    "inputTokens": 2221,
+    "outputTokens": 267,
+    "apiSeconds": 5.171,
+    "estimatedUSD": 0.0003556,
+    "cumulativeEstimatedUSD": 0.0003556
+  }
+}

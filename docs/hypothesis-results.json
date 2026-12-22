@@ -1,0 +1,1634 @@
+{
+  "protocol": "f526aa47ef44560adc145ff20eeaf238d7811204f5928dc73fb6eaed11acc255",
+  "markets": {
+    "blindboxes-SG": {
+      "threads": 33,
+      "replies": 27,
+      "seeds": 1,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "blindboxes-JP": {
+      "threads": 25,
+      "replies": 20,
+      "seeds": 2,
+      "supported": 2,
+      "tests": 4,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "blindboxes-KR": {
+      "threads": 22,
+      "replies": 0,
+      "seeds": 1,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "blindboxes-TH": {
+      "threads": 18,
+      "replies": 0,
+      "seeds": 2,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "blindboxes-ID": {
+      "threads": 26,
+      "replies": 22,
+      "seeds": 1,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 1
+    },
+    "boarding-SG": {
+      "threads": 24,
+      "replies": 16,
+      "seeds": 2,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "boarding-JP": {
+      "threads": 25,
+      "replies": 9,
+      "seeds": 0,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "boarding-KR": {
+      "threads": 4,
+      "replies": 7,
+      "seeds": 2,
+      "supported": 2,
+      "tests": 4,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "boarding-TH": {
+      "threads": 6,
+      "replies": 15,
+      "seeds": 1,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "boarding-ID": {
+      "threads": 19,
+      "replies": 4,
+      "seeds": 0,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "furniture-SG": {
+      "threads": 23,
+      "replies": 20,
+      "seeds": 0,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "furniture-JP": {
+      "threads": 12,
+      "replies": 8,
+      "seeds": 1,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "furniture-KR": {
+      "threads": 12,
+      "replies": 2,
+      "seeds": 2,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "furniture-TH": {
+      "threads": 6,
+      "replies": 6,
+      "seeds": 1,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "furniture-ID": {
+      "threads": 11,
+      "replies": 45,
+      "seeds": 1,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "bridal-SG": {
+      "threads": 31,
+      "replies": 0,
+      "seeds": 2,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "bridal-JP": {
+      "threads": 27,
+      "replies": 44,
+      "seeds": 2,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "bridal-KR": {
+      "threads": 22,
+      "replies": 12,
+      "seeds": 2,
+      "supported": 1,
+      "tests": 2,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "bridal-TH": {
+      "threads": 19,
+      "replies": 29,
+      "seeds": 1,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    },
+    "bridal-ID": {
+      "threads": 13,
+      "replies": 3,
+      "seeds": 0,
+      "supported": 0,
+      "tests": 0,
+      "pairs": 0,
+      "review": 0,
+      "prior": 0
+    }
+  },
+  "counts": {
+    "one account": {
+      "standout": 6,
+      "useful": 8
+    },
+    "two threads": {}
+  },
+  "ranked": [
+    {
+      "cell": "furniture-ID",
+      "kind": "action",
+      "claim": "The commenter bought a manager’s chair from a secondhand-goods shop after finding sub-million-rupiah gaming chairs too hard and uncomfortable.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 2,
+          "explanation": 2
+        },
+        "total": 8,
+        "tier": "standout",
+        "note": "A clear price-and-comfort tradeoff leads to buying a manager’s chair secondhand."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/indonesia/comments/1dfk5i0",
+          "channel": "reddit",
+          "arm": "social"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-SG",
+      "kind": "action",
+      "claim": "The commenter says they buy only blind packs they can feel, which lets them get the characters they want.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "A tactile workaround is tied directly to reliably getting desired characters."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.tiktok.com/@manganimist/video/7718931102383082783",
+          "channel": "tiktok",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-TH",
+      "kind": "action",
+      "claim": "The buyer went to the mall for a microphone but left with blind boxes instead, paying ฿350 each.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "The unexpected purchase substitution and exact price make this a vivid, well-grounded shopping anecdote."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/blindbox/comments/1vyqf6z",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "bridal-JP",
+      "kind": "action",
+      "claim": "The speaker, who is tall, bought a second-hand dress through Stillwhite because they expected not to find one in Japan, and found the exact dress they wanted.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 2,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "A clear workaround: expecting limited local options, the speaker bought second-hand online and found the exact dress they wanted."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/japanlife/comments/1afa6px",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "boarding-SG",
+      "kind": "friction",
+      "claim": "The speaker says their cats returned from boarding traumatized; one developed a skin infection that persisted for about five years with repeated vet visits.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 6,
+        "tier": "standout",
+        "note": "A severe, unusually prolonged health consequence makes this a striking boarding-related friction, though no decision or adaptation is described."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/singapore/comments/1612k4m",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "bridal-KR",
+      "kind": "friction",
+      "claim": "The speaker rented 7 cm shoes with a narrow toe shape and found them extremely painful to wear.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 6,
+        "tier": "standout",
+        "note": "The passage directly links the rented shoes’ height and narrow toe shape to severe pain, making this a concrete rental-related friction."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://m.blog.naver.com/didunuji/223899939922",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "action",
+      "claim": "The buyer paid 700 yen per blind box and bought every one the shop had in stock.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete bulk-buying action at a stated price, though the passage gives no reason for buying the full stock."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/akira/comments/1vw434e",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-KR",
+      "kind": "request",
+      "claim": "The asker wants empty blind-box packaging that a store throws away, to use in their journal.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete reuse request turns discarded retail packaging into journal material, though the passage gives little about the obstacle or its consequences."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/seoul/comments/1r1r2u4",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "furniture-KR",
+      "kind": "action",
+      "claim": "After selling a bed on 당근, the seller says the buyer hired a truck driver to collect it; the seller did not know the cost or how to find that service.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete pickup workaround is described, alongside uncertainty about its cost and how to find the service."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "observation",
+      "claim": "The speaker said the blind box they wanted was not yet for sale in the shop, so they could not buy it there.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The unavailable item creates a concrete purchase constraint, though the passage gives little detail about its impact."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=qFZrIgJPil0",
+          "channel": "youtube",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "furniture-TH",
+      "kind": "evaluation",
+      "claim": "A commenter judged Tuba too expensive to fit a budget for secondhand furniture.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The commenter explicitly says Tuba is expensive and not budget-friendly, indicating a price barrier, but gives no specific budget or decision."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/expatsinbangkok/comments/1lto4r0",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "action",
+      "claim": "The customer received a vitamin C tonic and a full-size Orange Blossom perfume in the blind box.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A specific, pleasing blind-box haul, though it gives no reason for a choice or adaptation."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/DSKaKtakim4",
+          "channel": "instagram",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "boarding-KR",
+      "kind": "evaluation",
+      "claim": "The commenter says the hotel’s toys and cushions make it seem unlike other hotels, joking that their dog might not want to go home.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "The commenter points to toys and cushions as a distinguishing feature and jokingly suggests the dog may not want to leave; this is a concrete but lightly developed observation."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Cgijt2hpmlg",
+          "channel": "instagram",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "boarding-KR",
+      "kind": "action",
+      "claim": "After initially posting in an owners’ group, the commenter says they will check the suggested pet-sitting group.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A concrete follow-up to an initial group post, though no obstacle or outcome is stated."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/living_in_korea/comments/12j4oh3",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    }
+  ],
+  "previousSingles": [
+    {
+      "cell": "boarding-SG",
+      "kind": "friction",
+      "claim": "The speaker says their cats returned traumatized; one also had a skin infection that lasted about five years and required repeated veterinary care.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 6,
+        "tier": "standout",
+        "note": "A severe, unusually prolonged health consequence makes this a striking boarding-related friction, though the passage does not explain how boarding caused it."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/singapore/comments/1612k4m",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker wants to know where to find Kiramekko blind boxes in Tokyo stores.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The request is location- and product-specific, but expresses demand only, not a purchase or decision."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/mofusand/comments/1tu9u5w",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-TH",
+      "kind": "action",
+      "claim": "The speaker says they bought the items at a 52TOYS store in a mall.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "A precise purchase location and price make this a concrete detail, though the claim itself gives little decision context."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/blindbox/comments/1vyqf6z",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker asks where to buy Junji Ito blind boxes or merchandise in Tokyo.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A location-specific buying request is concrete, though it gives no reason or decision context."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/junjiito/comments/1ej0k03",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker asks where to buy opened blind boxes in Tokyo.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A concrete Tokyo sourcing request, though it gives no stated obstacle or decision rationale."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "evaluation",
+      "claim": "The speaker says they like the blind box and describes it as very cute, like Jellycat.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 2,
+        "tier": "ordinary",
+        "note": "A straightforward positive reaction, with cuteness and softness as practical appeal."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.tiktok.com/@kadangjalankadangjajan/video/7565886788640754964",
+          "channel": "tiktok",
+          "arm": "social"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "evaluation",
+      "claim": "The speaker says the blind-box item is cute.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 1,
+        "tier": "ordinary",
+        "note": "A straightforward positive reaction, with no stated reason or decision context."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.threads.com/@marypikah/video/DhMuoEHD4hJ/video-pov-unboxing-blind-box-from-miniso-jakarta-miniso-jakarta-travel-toystory",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "furniture-SG",
+      "kind": "request",
+      "claim": "The asker wants to know where to find good-quality, reasonably priced secondhand furniture.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 1,
+        "tier": "ordinary",
+        "note": "A straightforward request with a clear quality-and-price preference, but no stated decision or reason."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/singapore/comments/1jymkb",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    }
+  ],
+  "narrowed": [
+    {
+      "cell": "furniture-KR",
+      "kind": "action",
+      "claim": "The speaker says they filled a scratch on a secondhand wooden desk with crayon.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A precise, low-cost repair detail offers a practical example of making a used wooden desk look new."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://interiorcostlab.tistory.com/101",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "narrowed"
+    },
+    {
+      "cell": "boarding-SG",
+      "kind": "request",
+      "claim": "The owners said they wanted a conclusion to the situation.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 2,
+        "tier": "ordinary",
+        "note": "The request for closure is concrete, but the claim offers little detail about the boarding issue or its resolution."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://asiaone.com/singapore/owners-dog-died-pet-boarding-firm-not-aware-tourists-were-hired-care-animals",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "narrowed"
+    }
+  ],
+  "combined": [
+    {
+      "cell": "furniture-ID",
+      "kind": "action",
+      "claim": "The commenter bought a manager’s chair from a secondhand-goods shop after finding sub-million-rupiah gaming chairs too hard and uncomfortable.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 2,
+          "explanation": 2
+        },
+        "total": 8,
+        "tier": "standout",
+        "note": "A clear price-and-comfort tradeoff leads to buying a manager’s chair secondhand."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/indonesia/comments/1dfk5i0",
+          "channel": "reddit",
+          "arm": "social"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-SG",
+      "kind": "action",
+      "claim": "The commenter says they buy only blind packs they can feel, which lets them get the characters they want.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "A tactile workaround is tied directly to reliably getting desired characters."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.tiktok.com/@manganimist/video/7718931102383082783",
+          "channel": "tiktok",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-TH",
+      "kind": "action",
+      "claim": "The buyer went to the mall for a microphone but left with blind boxes instead, paying ฿350 each.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "The unexpected purchase substitution and exact price make this a vivid, well-grounded shopping anecdote."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/blindbox/comments/1vyqf6z",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "bridal-JP",
+      "kind": "action",
+      "claim": "The speaker, who is tall, bought a second-hand dress through Stillwhite because they expected not to find one in Japan, and found the exact dress they wanted.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 2,
+          "explanation": 2
+        },
+        "total": 7,
+        "tier": "standout",
+        "note": "A clear workaround: expecting limited local options, the speaker bought second-hand online and found the exact dress they wanted."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/japanlife/comments/1afa6px",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "boarding-SG",
+      "kind": "friction",
+      "claim": "The speaker says their cats returned from boarding traumatized; one developed a skin infection that persisted for about five years with repeated vet visits.",
+      "interest": {
+        "scores": {
+          "novelty": 2,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 6,
+        "tier": "standout",
+        "note": "A severe, unusually prolonged health consequence makes this a striking boarding-related friction, though no decision or adaptation is described."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/singapore/comments/1612k4m",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "bridal-KR",
+      "kind": "friction",
+      "claim": "The speaker rented 7 cm shoes with a narrow toe shape and found them extremely painful to wear.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 2
+        },
+        "total": 6,
+        "tier": "standout",
+        "note": "The passage directly links the rented shoes’ height and narrow toe shape to severe pain, making this a concrete rental-related friction."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://m.blog.naver.com/didunuji/223899939922",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "action",
+      "claim": "The buyer paid 700 yen per blind box and bought every one the shop had in stock.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete bulk-buying action at a stated price, though the passage gives no reason for buying the full stock."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/akira/comments/1vw434e",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-KR",
+      "kind": "request",
+      "claim": "The asker wants empty blind-box packaging that a store throws away, to use in their journal.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete reuse request turns discarded retail packaging into journal material, though the passage gives little about the obstacle or its consequences."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/seoul/comments/1r1r2u4",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "furniture-KR",
+      "kind": "action",
+      "claim": "After selling a bed on 당근, the seller says the buyer hired a truck driver to collect it; the seller did not know the cost or how to find that service.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A concrete pickup workaround is described, alongside uncertainty about its cost and how to find the service."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "furniture-KR",
+      "kind": "action",
+      "claim": "The speaker says they filled a scratch on a secondhand wooden desk with crayon.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 5,
+        "tier": "useful",
+        "note": "A precise, low-cost repair detail offers a practical example of making a used wooden desk look new."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://interiorcostlab.tistory.com/101",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "narrowed"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "observation",
+      "claim": "The speaker said the blind box they wanted was not yet for sale in the shop, so they could not buy it there.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The unavailable item creates a concrete purchase constraint, though the passage gives little detail about its impact."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=qFZrIgJPil0",
+          "channel": "youtube",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker wants to know where to find Kiramekko blind boxes in Tokyo stores.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The request is location- and product-specific, but expresses demand only, not a purchase or decision."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/mofusand/comments/1tu9u5w",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "furniture-TH",
+      "kind": "evaluation",
+      "claim": "A commenter judged Tuba too expensive to fit a budget for secondhand furniture.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 1,
+          "explanation": 1
+        },
+        "total": 4,
+        "tier": "useful",
+        "note": "The commenter explicitly says Tuba is expensive and not budget-friendly, indicating a price barrier, but gives no specific budget or decision."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/expatsinbangkok/comments/1lto4r0",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "action",
+      "claim": "The customer received a vitamin C tonic and a full-size Orange Blossom perfume in the blind box.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A specific, pleasing blind-box haul, though it gives no reason for a choice or adaptation."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/DSKaKtakim4",
+          "channel": "instagram",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker asks where to buy Junji Ito blind boxes or merchandise in Tokyo.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 2,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A location-specific buying request is concrete, though it gives no reason or decision context."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/junjiito/comments/1ej0k03",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "blindboxes-JP",
+      "kind": "request",
+      "claim": "The asker asks where to buy opened blind boxes in Tokyo.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A concrete Tokyo sourcing request, though it gives no stated obstacle or decision rationale."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "boarding-KR",
+      "kind": "evaluation",
+      "claim": "The commenter says the hotel’s toys and cushions make it seem unlike other hotels, joking that their dog might not want to go home.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "The commenter points to toys and cushions as a distinguishing feature and jokingly suggests the dog may not want to leave; this is a concrete but lightly developed observation."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Cgijt2hpmlg",
+          "channel": "instagram",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "boarding-KR",
+      "kind": "action",
+      "claim": "After initially posting in an owners’ group, the commenter says they will check the suggested pet-sitting group.",
+      "interest": {
+        "scores": {
+          "novelty": 1,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 3,
+        "tier": "useful",
+        "note": "A concrete follow-up to an initial group post, though no obstacle or outcome is stated."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/living_in_korea/comments/12j4oh3",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "discovery"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "evaluation",
+      "claim": "The speaker says they like the blind box and describes it as very cute, like Jellycat.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 2,
+        "tier": "ordinary",
+        "note": "A straightforward positive reaction, with cuteness and softness as practical appeal."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.tiktok.com/@kadangjalankadangjajan/video/7565886788640754964",
+          "channel": "tiktok",
+          "arm": "social"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "boarding-SG",
+      "kind": "request",
+      "claim": "The owners said they wanted a conclusion to the situation.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 1
+        },
+        "total": 2,
+        "tier": "ordinary",
+        "note": "The request for closure is concrete, but the claim offers little detail about the boarding issue or its resolution."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://asiaone.com/singapore/owners-dog-died-pet-boarding-firm-not-aware-tourists-were-hired-care-animals",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "narrowed"
+    },
+    {
+      "cell": "blindboxes-ID",
+      "kind": "evaluation",
+      "claim": "The speaker says the blind-box item is cute.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 1,
+        "tier": "ordinary",
+        "note": "A straightforward positive reaction, with no stated reason or decision context."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.threads.com/@marypikah/video/DhMuoEHD4hJ/video-pov-unboxing-blind-box-from-miniso-jakarta-miniso-jakarta-travel-toystory",
+          "channel": "web",
+          "arm": "extra"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    },
+    {
+      "cell": "furniture-SG",
+      "kind": "request",
+      "claim": "The asker wants to know where to find good-quality, reasonably priced secondhand furniture.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 1,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 1,
+        "tier": "ordinary",
+        "note": "A straightforward request with a clear quality-and-price preference, but no stated decision or reason."
+      },
+      "evidence": "one account",
+      "channels": 1,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/singapore/comments/1jymkb",
+          "channel": "reddit",
+          "arm": "baseline"
+        }
+      ],
+      "earlierTier": null,
+      "origin": "previous"
+    }
+  ],
+  "checks": {
+    "seedSupported": 15,
+    "additionalDirect": 0,
+    "counterexamples": 4,
+    "recoveryTests": 4,
+    "recoveryPairs": 0
+  },
+  "baselineUnderNewRanking": [
+    {
+      "cell": "blindboxes-ID",
+      "kind": "evaluation",
+      "claim": "Customers describe a blind-box item as cute.",
+      "interest": {
+        "scores": {
+          "novelty": 0,
+          "specificity": 0,
+          "depth": 0,
+          "explanation": 0
+        },
+        "total": 0,
+        "tier": "ordinary",
+        "note": "The passages directly express that the blind-box items are cute, but the claim offers no distinctive detail or context."
+      },
+      "evidence": "two threads",
+      "channels": 2,
+      "opposingReports": 0,
+      "sources": [
+        {
+          "url": "https://www.threads.com/@marypikah/video/DhMuoEHD4hJ/video-pov-unboxing-blind-box-from-miniso-jakarta-miniso-jakarta-travel-toystory",
+          "channel": "web",
+          "arm": "extra"
+        },
+        {
+          "url": "https://www.tiktok.com/@kadangjalankadangjajan/video/7565886788640754964",
+          "channel": "tiktok",
+          "arm": "social"
+        }
+      ],
+      "earlierTier": "disputed"
+    }
+  ],
+  "baselineEvaluated": 1,
+  "baselineStrict": 0,
+  "newStrict": 0,
+  "usage": {
+    "blindboxes": {
+      "current": {
+        "model": "gpt-6-luna",
+        "requests": 90,
+        "inputTokens": 49567,
+        "outputTokens": 5179,
+        "apiSeconds": 116.153,
+        "estimatedUSD": 0.007900375
+      },
+      "prior": {
+        "model": "gpt-6-luna",
+        "requests": 53,
+        "inputTokens": 40576,
+        "outputTokens": 4752,
+        "apiSeconds": 78.52,
+        "estimatedUSD": 0.0068939
+      },
+      "newRequests": 105,
+      "newUSD": 0.008935775
+    },
+    "boarding": {
+      "current": {
+        "model": "gpt-6-luna",
+        "requests": 41,
+        "inputTokens": 26396,
+        "outputTokens": 2471,
+        "apiSeconds": 55.917,
+        "estimatedUSD": 0.00414945
+      },
+      "prior": {
+        "model": "gpt-6-luna",
+        "requests": 32,
+        "inputTokens": 26377,
+        "outputTokens": 2531,
+        "apiSeconds": 43.727,
+        "estimatedUSD": 0.004253575
+      },
+      "newRequests": 58,
+      "newUSD": 0.00524515
+    },
+    "furniture": {
+      "current": {
+        "model": "gpt-6-luna",
+        "requests": 49,
+        "inputTokens": 28292,
+        "outputTokens": 3009,
+        "apiSeconds": 61.83,
+        "estimatedUSD": 0.004574075
+      },
+      "prior": {
+        "model": "gpt-6-luna",
+        "requests": 46,
+        "inputTokens": 31916,
+        "outputTokens": 3731,
+        "apiSeconds": 62.982,
+        "estimatedUSD": 0.005382425
+      },
+      "newRequests": 66,
+      "newUSD": 0.005794775
+    },
+    "bridal": {
+      "current": {
+        "model": "gpt-6-luna",
+        "requests": 38,
+        "inputTokens": 28453,
+        "outputTokens": 2283,
+        "apiSeconds": 51.142,
+        "estimatedUSD": 0.00434985
+      },
+      "prior": {
+        "model": "gpt-6-luna",
+        "requests": 16,
+        "inputTokens": 24108,
+        "outputTokens": 2511,
+        "apiSeconds": 29.056,
+        "estimatedUSD": 0.004127675
+      },
+      "newRequests": 48,
+      "newUSD": 0.00487455
+    }
+  }
+}

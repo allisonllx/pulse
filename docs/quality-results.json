@@ -1,0 +1,332 @@
+{
+  "protocol": "d4409485c5241e14a460fdbe878df99306cda94b82886650d12b9eec47758ee2",
+  "topics": {
+    "blindboxes": {
+      "counts": {
+        "threads": 124,
+        "replies": 69,
+        "proposals": 14,
+        "candidates": 3,
+        "retried": 2,
+        "verified": 1,
+        "disputed": 1
+      },
+      "markets": {
+        "blindboxes-SG": {
+          "threads": 33,
+          "replies": 27,
+          "proposals": 2,
+          "fingerprint": "b67563572fc0e56b93918d48d8d296762b6c14d8b7d0e4d205930e6d3dd1ed60",
+          "entries": []
+        },
+        "blindboxes-JP": {
+          "threads": 25,
+          "replies": 20,
+          "proposals": 3,
+          "fingerprint": "bbe08343b9f34836762fad344595b7fa1ed7da96b1aa01722a712351fa614dcb",
+          "entries": [
+            {
+              "kind": "request",
+              "candidate": "Ask where to buy blind boxes or related merchandise in Tokyo.",
+              "firstPass": "pair does not establish the same specific claim",
+              "alternative": "Seek places that sell blind-box items in person.",
+              "retry": "too few supporting threads or no anchor",
+              "quality": null,
+              "evidence": []
+            }
+          ]
+        },
+        "blindboxes-KR": {
+          "threads": 22,
+          "replies": 0,
+          "proposals": 3,
+          "fingerprint": "eae46ead5a1864fa0a87a0ce2edba921cf603cdf23e384956ef64f37827528be",
+          "entries": []
+        },
+        "blindboxes-TH": {
+          "threads": 18,
+          "replies": 0,
+          "proposals": 3,
+          "fingerprint": "d07cfe2b48b8d1c81aac94502ed987cc0b1d968ee76b6e129f1a8d3b0bc203a5",
+          "entries": [
+            {
+              "kind": "action",
+              "candidate": "Both customers bought blind boxes at a Bangkok mall.",
+              "firstPass": "too few supporting threads or no anchor",
+              "alternative": "Buy blind boxes in person at a retail store.",
+              "retry": "too few supporting threads or no anchor",
+              "quality": null,
+              "evidence": []
+            }
+          ]
+        },
+        "blindboxes-ID": {
+          "threads": 26,
+          "replies": 22,
+          "proposals": 3,
+          "fingerprint": "32841ceaaf0aafb78a8f1445fb42c7c575bc70a79b76e86769c4276b07369af1",
+          "entries": [
+            {
+              "kind": "evaluation",
+              "candidate": "Customers describe a blind-box item as cute.",
+              "firstPass": "supported",
+              "alternative": null,
+              "retry": null,
+              "quality": {
+                "scores": {
+                  "novelty": 0,
+                  "specificity": 0,
+                  "depth": 0,
+                  "explanation": 0,
+                  "evidence": 0
+                },
+                "total": 0,
+                "tier": "disputed",
+                "note": "The excerpts express positive reactions, but neither independently establishes that the speaker is a customer describing a blind-box item as cute."
+              },
+              "evidence": [
+                {
+                  "url": "https://www.threads.com/@marypikah/video/DhMuoEHD4hJ/video-pov-unboxing-blind-box-from-miniso-jakarta-miniso-jakarta-travel-toystory",
+                  "channel": "web",
+                  "arm": "extra"
+                },
+                {
+                  "url": "https://www.tiktok.com/@kadangjalankadangjajan/video/7565886788640754964",
+                  "channel": "tiktok",
+                  "arm": "social"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "usage": {
+        "model": "gpt-6-luna",
+        "requests": 53,
+        "inputTokens": 40576,
+        "outputTokens": 4752,
+        "apiSeconds": 78.52,
+        "estimatedUSD": 0.0068939,
+        "cumulativeEstimatedUSD": 0.0068939
+      },
+      "editorialCalls": 1
+    },
+    "boarding": {
+      "counts": {
+        "threads": 78,
+        "replies": 51,
+        "proposals": 15,
+        "candidates": 1,
+        "retried": 1,
+        "verified": 0
+      },
+      "markets": {
+        "boarding-SG": {
+          "threads": 24,
+          "replies": 16,
+          "proposals": 3,
+          "fingerprint": "44bb0dd78b5d37e143ba56ca1093989a47c6620abf0ab967e4e9efe612d8508e",
+          "entries": [
+            {
+              "kind": "friction",
+              "candidate": "A pet became distressed or unwell in boarding care.",
+              "firstPass": "too few supporting threads or no anchor",
+              "alternative": "Describe pets developing health problems or refusing food during boarding care.",
+              "retry": "too few supporting threads or no anchor",
+              "quality": null,
+              "evidence": []
+            }
+          ]
+        },
+        "boarding-JP": {
+          "threads": 25,
+          "replies": 9,
+          "proposals": 3,
+          "fingerprint": "cbbaa48da8886ecf5b48733dd3f02c1bb4fd8c6ace243b6a15f43deb668b22da",
+          "entries": []
+        },
+        "boarding-KR": {
+          "threads": 4,
+          "replies": 7,
+          "proposals": 3,
+          "fingerprint": "5e970b8752f3aaa7565fa305898e38bb444828135bc694b4ae0eac0a1f154dab",
+          "entries": []
+        },
+        "boarding-TH": {
+          "threads": 6,
+          "replies": 15,
+          "proposals": 3,
+          "fingerprint": "329089fce1c227664126758cce78a11d2d858ca3951ae7fbe473eb579864acb3",
+          "entries": []
+        },
+        "boarding-ID": {
+          "threads": 19,
+          "replies": 4,
+          "proposals": 3,
+          "fingerprint": "97dcacf4667a2f9d20d424d7301c54f5867b83dd00017b7f756a70d0f03be34a",
+          "entries": []
+        }
+      },
+      "usage": {
+        "model": "gpt-6-luna",
+        "requests": 32,
+        "inputTokens": 26377,
+        "outputTokens": 2531,
+        "apiSeconds": 43.727,
+        "estimatedUSD": 0.004253575,
+        "cumulativeEstimatedUSD": 0.004253575
+      },
+      "editorialCalls": 0
+    },
+    "furniture": {
+      "counts": {
+        "threads": 64,
+        "replies": 81,
+        "proposals": 15,
+        "candidates": 2,
+        "retried": 2,
+        "verified": 0
+      },
+      "markets": {
+        "furniture-SG": {
+          "threads": 23,
+          "replies": 20,
+          "proposals": 3,
+          "fingerprint": "699d3decf1b9938958e7290df26f0888ee5264cdf0be782667459bc8a645e260",
+          "entries": [
+            {
+              "kind": "request",
+              "candidate": "look for places to buy secondhand furniture",
+              "firstPass": "too few supporting threads or no anchor",
+              "alternative": "Compare secondhand furniture listings by stated condition and price.",
+              "retry": "too few supporting threads or no anchor",
+              "quality": null,
+              "evidence": []
+            }
+          ]
+        },
+        "furniture-JP": {
+          "threads": 12,
+          "replies": 8,
+          "proposals": 3,
+          "fingerprint": "8cd6c7730ffcb120d569a14edcbf0ad44a69470c3be80662cc1bb1666f6a890c",
+          "entries": [
+            {
+              "kind": "action",
+              "candidate": "Both customers report getting furniture from secondhand or recycle shops.",
+              "firstPass": "too few supporting threads or no anchor",
+              "alternative": "Compare the range of furniture available at secondhand shops with the range of furniture customers can obtain there.",
+              "retry": "too few supporting threads or no anchor",
+              "quality": null,
+              "evidence": []
+            }
+          ]
+        },
+        "furniture-KR": {
+          "threads": 12,
+          "replies": 2,
+          "proposals": 3,
+          "fingerprint": "bca5d2d83bb3438c8d2622915e5d1b093762004487662c3f9c7b4bcb079ec78a",
+          "entries": []
+        },
+        "furniture-TH": {
+          "threads": 6,
+          "replies": 6,
+          "proposals": 3,
+          "fingerprint": "242135113dcafcb1677c771ac8f243607db252608fff2db23486bc6fb51a6de6",
+          "entries": []
+        },
+        "furniture-ID": {
+          "threads": 11,
+          "replies": 45,
+          "proposals": 3,
+          "fingerprint": "3de2ffb02cbce6504b6d35b85b2a55c8f0926f9d59016a6036188bf966383027",
+          "entries": []
+        }
+      },
+      "usage": {
+        "model": "gpt-6-luna",
+        "requests": 46,
+        "inputTokens": 31916,
+        "outputTokens": 3731,
+        "apiSeconds": 62.982,
+        "estimatedUSD": 0.005382425,
+        "cumulativeEstimatedUSD": 0.005382425
+      },
+      "editorialCalls": 0
+    },
+    "bridal": {
+      "counts": {
+        "threads": 112,
+        "replies": 88,
+        "proposals": 12,
+        "candidates": 0
+      },
+      "markets": {
+        "bridal-SG": {
+          "threads": 31,
+          "replies": 0,
+          "proposals": 3,
+          "fingerprint": "3723cdb7e5aad5d0143b2463739ba2f376236f024b6b70eb7732e2a303dc398d",
+          "entries": []
+        },
+        "bridal-JP": {
+          "threads": 27,
+          "replies": 44,
+          "proposals": 3,
+          "fingerprint": "1773a4b34c3b17a168c319dc64adb937f0c762adcc44827ab82746dd26b47eaf",
+          "entries": []
+        },
+        "bridal-KR": {
+          "threads": 22,
+          "replies": 12,
+          "proposals": 3,
+          "fingerprint": "c6883a8f8a4558f368df224ce8ea7ce7267db7550a374c3fc08c9c1f6b0adc84",
+          "entries": []
+        },
+        "bridal-TH": {
+          "threads": 19,
+          "replies": 29,
+          "proposals": 3,
+          "fingerprint": "14bb62c8c86c1a22c0a6495a966a1378b767f78c3322da347042ea1e36026ec3",
+          "entries": []
+        },
+        "bridal-ID": {
+          "threads": 13,
+          "replies": 3,
+          "proposals": 0,
+          "fingerprint": "73cdb397ceb81d4861c32ae2756061c895211ca6115706715e01c5e1f85430ee",
+          "entries": []
+        }
+      },
+      "usage": {
+        "model": "gpt-6-luna",
+        "requests": 16,
+        "inputTokens": 24108,
+        "outputTokens": 2511,
+        "apiSeconds": 29.056,
+        "estimatedUSD": 0.004127675,
+        "cumulativeEstimatedUSD": 0.004127675
+      },
+      "editorialCalls": 0
+    }
+  },
+  "counts": {
+    "shortlist": 0,
+    "background": 0,
+    "disputed": 1,
+    "verified": 1,
+    "retried": 5,
+    "threads": 378,
+    "replies": 289,
+    "proposals": 56,
+    "candidates": 6
+  },
+  "usage": {
+    "requests": 147,
+    "apiSeconds": 214.285,
+    "estimatedUSD": 0.020657575,
+    "inputTokens": 122977,
+    "outputTokens": 13525
+  }
+}
