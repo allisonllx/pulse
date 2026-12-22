@@ -1,0 +1,776 @@
+{
+  "model": "qwen3.5:9b",
+  "thinking": false,
+  "editorialAndSwappedControls": {
+    "running club": {
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "votes": {
+        "left": true,
+        "right": true,
+        "comparable": false,
+        "interesting": false
+      },
+      "rejection": "failed: comparable, interesting",
+      "swapped": [
+        false,
+        false
+      ]
+    },
+    "blind box": {
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "votes": {
+        "left": true,
+        "right": true,
+        "comparable": false,
+        "interesting": false
+      },
+      "rejection": "failed: comparable, interesting",
+      "swapped": [
+        false,
+        false
+      ]
+    },
+    "coworking space": {
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "votes": {
+        "left": true,
+        "right": true,
+        "comparable": false,
+        "interesting": false
+      },
+      "rejection": "failed: comparable, interesting",
+      "swapped": [
+        false,
+        false
+      ]
+    }
+  },
+  "benchmark_sha256": "c43404d4c82c33c697b35884560439b361782d8476793ff22e3a99c63068b778",
+  "prompts": "62bf43f47371ec8dc84d305a3f87f2966ba803acf8e4b2faa9c50d3465e910cc",
+  "stages": {
+    "support": {
+      "scores": {
+        "development": {
+          "n": 12,
+          "correct": 12,
+          "tp": 6,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "holdout": {
+          "n": 8,
+          "correct": 8,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "overall": {
+        "n": 20,
+        "correct": 20,
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "secondsDecoding": 35.99,
+      "cases": [
+        {
+          "id": "s1",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "0ce293626544",
+          "secondsDecoding": 1.61
+        },
+        {
+          "id": "s2",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "131847f1863d",
+          "secondsDecoding": 2.56
+        },
+        {
+          "id": "s3",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "0df48719a367",
+          "secondsDecoding": 1.65
+        },
+        {
+          "id": "s4",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "ea36ff105531",
+          "secondsDecoding": 1.71
+        },
+        {
+          "id": "s5",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "58f2de622e45",
+          "secondsDecoding": 1.27
+        },
+        {
+          "id": "s6",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "ff10b70c2909",
+          "secondsDecoding": 1.79
+        },
+        {
+          "id": "s7",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "f8467364d612",
+          "secondsDecoding": 1.48
+        },
+        {
+          "id": "s8",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "7f0dfea8190b",
+          "secondsDecoding": 1.96
+        },
+        {
+          "id": "s9",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "84fdd8a8a2d0",
+          "secondsDecoding": 1.31
+        },
+        {
+          "id": "s10",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "06c59abf9975",
+          "secondsDecoding": 1.82
+        },
+        {
+          "id": "s11",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "1204588d5c0a",
+          "secondsDecoding": 2.35
+        },
+        {
+          "id": "s12",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "d25003d91c86",
+          "secondsDecoding": 1.64
+        },
+        {
+          "id": "s13",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "77b77fe240f8",
+          "secondsDecoding": 1.71
+        },
+        {
+          "id": "s14",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "2a5cce975664",
+          "secondsDecoding": 2.73
+        },
+        {
+          "id": "s15",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "d738af3a455a",
+          "secondsDecoding": 1.64
+        },
+        {
+          "id": "s16",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "62abf9a19a32",
+          "secondsDecoding": 1.6
+        },
+        {
+          "id": "s17",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "65319b35ebb4",
+          "secondsDecoding": 2.01
+        },
+        {
+          "id": "s18",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "95b6011895d9",
+          "secondsDecoding": 2.46
+        },
+        {
+          "id": "s19",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "10305fbc87b2",
+          "secondsDecoding": 1.74
+        },
+        {
+          "id": "s20",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "e7d4b4bfd122",
+          "secondsDecoding": 0.95
+        }
+      ]
+    },
+    "comparable": {
+      "scores": {
+        "development": {
+          "n": 12,
+          "correct": 11,
+          "tp": 5,
+          "tn": 6,
+          "fp": 0,
+          "fn": 1
+        },
+        "holdout": {
+          "n": 8,
+          "correct": 7,
+          "tp": 3,
+          "tn": 4,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "overall": {
+        "n": 20,
+        "correct": 18,
+        "tp": 8,
+        "tn": 10,
+        "fp": 0,
+        "fn": 2
+      },
+      "secondsDecoding": 36.41,
+      "cases": [
+        {
+          "id": "c1",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "1e34a3414aec",
+          "secondsDecoding": 2.35
+        },
+        {
+          "id": "c2",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "7b0bfb2d870f",
+          "secondsDecoding": 1.66
+        },
+        {
+          "id": "c3",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "8a4bf971103d",
+          "secondsDecoding": 2.16
+        },
+        {
+          "id": "c4",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "e83a692abf67",
+          "secondsDecoding": 0.93
+        },
+        {
+          "id": "c5",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "e63e6cfc48c1",
+          "secondsDecoding": 1.64
+        },
+        {
+          "id": "c6",
+          "set": "development",
+          "expected": true,
+          "predicted": false,
+          "key": "d695f4d93011",
+          "secondsDecoding": 1.73
+        },
+        {
+          "id": "c7",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "8858b095db87",
+          "secondsDecoding": 1.67
+        },
+        {
+          "id": "c8",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "e9705560a072",
+          "secondsDecoding": 1.68
+        },
+        {
+          "id": "c9",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "973087b57a3e",
+          "secondsDecoding": 3.11
+        },
+        {
+          "id": "c10",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "ef45646abc81",
+          "secondsDecoding": 1.66
+        },
+        {
+          "id": "c11",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "39b58bd2bb09",
+          "secondsDecoding": 1.63
+        },
+        {
+          "id": "c12",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "7a2ce61456a8",
+          "secondsDecoding": 1.81
+        },
+        {
+          "id": "c13",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "4efda8d1d0a0",
+          "secondsDecoding": 1.99
+        },
+        {
+          "id": "c14",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "0c457b336c5c",
+          "secondsDecoding": 1.92
+        },
+        {
+          "id": "c15",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "5f97e6007f8a",
+          "secondsDecoding": 1.64
+        },
+        {
+          "id": "c16",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "38ceb74a7c29",
+          "secondsDecoding": 0.89
+        },
+        {
+          "id": "c17",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "769d9ebffd23",
+          "secondsDecoding": 1.91
+        },
+        {
+          "id": "c18",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "04264631d6f0",
+          "secondsDecoding": 2.42
+        },
+        {
+          "id": "c19",
+          "set": "holdout",
+          "expected": true,
+          "predicted": false,
+          "key": "95278713ef06",
+          "secondsDecoding": 2.0
+        },
+        {
+          "id": "c20",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "0f1a9f04c629",
+          "secondsDecoding": 1.61
+        }
+      ]
+    },
+    "interesting": {
+      "scores": {
+        "development": {
+          "n": 12,
+          "correct": 9,
+          "tp": 3,
+          "tn": 6,
+          "fp": 0,
+          "fn": 3
+        },
+        "holdout": {
+          "n": 8,
+          "correct": 6,
+          "tp": 2,
+          "tn": 4,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "overall": {
+        "n": 20,
+        "correct": 15,
+        "tp": 5,
+        "tn": 10,
+        "fp": 0,
+        "fn": 5
+      },
+      "secondsDecoding": 44.65,
+      "cases": [
+        {
+          "id": "i1",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "405f293dfdcb",
+          "secondsDecoding": 3.03
+        },
+        {
+          "id": "i2",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "722239f1832f",
+          "secondsDecoding": 2.01
+        },
+        {
+          "id": "i3",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "6872e36a13bf",
+          "secondsDecoding": 2.17
+        },
+        {
+          "id": "i4",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "3cc3e958fab8",
+          "secondsDecoding": 2.17
+        },
+        {
+          "id": "i5",
+          "set": "development",
+          "expected": true,
+          "predicted": true,
+          "key": "ace4fea7fbd8",
+          "secondsDecoding": 2.42
+        },
+        {
+          "id": "i6",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "7f5ad43ccb7c",
+          "secondsDecoding": 2.71
+        },
+        {
+          "id": "i7",
+          "set": "development",
+          "expected": true,
+          "predicted": false,
+          "key": "41202e4980d4",
+          "secondsDecoding": 3.07
+        },
+        {
+          "id": "i8",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "973d67469abf",
+          "secondsDecoding": 1.87
+        },
+        {
+          "id": "i9",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "f3621943709e",
+          "secondsDecoding": 2.34
+        },
+        {
+          "id": "i10",
+          "set": "development",
+          "expected": true,
+          "predicted": false,
+          "key": "f235da97098a",
+          "secondsDecoding": 1.98
+        },
+        {
+          "id": "i11",
+          "set": "development",
+          "expected": false,
+          "predicted": false,
+          "key": "7be93470a7cd",
+          "secondsDecoding": 2.37
+        },
+        {
+          "id": "i12",
+          "set": "development",
+          "expected": true,
+          "predicted": false,
+          "key": "734756f5bea5",
+          "secondsDecoding": 2.31
+        },
+        {
+          "id": "i13",
+          "set": "holdout",
+          "expected": true,
+          "predicted": false,
+          "key": "cc04ecd58b19",
+          "secondsDecoding": 1.6
+        },
+        {
+          "id": "i14",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "43f20ec24627",
+          "secondsDecoding": 1.49
+        },
+        {
+          "id": "i15",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "0ba47a31a173",
+          "secondsDecoding": 1.1
+        },
+        {
+          "id": "i16",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "dd8959e45a60",
+          "secondsDecoding": 2.62
+        },
+        {
+          "id": "i17",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "2bc399798268",
+          "secondsDecoding": 2.44
+        },
+        {
+          "id": "i18",
+          "set": "holdout",
+          "expected": true,
+          "predicted": false,
+          "key": "32fdd158611c",
+          "secondsDecoding": 2.43
+        },
+        {
+          "id": "i19",
+          "set": "holdout",
+          "expected": true,
+          "predicted": true,
+          "key": "6cbcc9734f0f",
+          "secondsDecoding": 1.92
+        },
+        {
+          "id": "i20",
+          "set": "holdout",
+          "expected": false,
+          "predicted": false,
+          "key": "b1a53dd6e7a3",
+          "secondsDecoding": 2.6
+        }
+      ]
+    }
+  },
+  "bicycleControl": [
+    {
+      "key": "3a4bc36ed15f",
+      "decodeSeconds": 1.72,
+      "tokens": 6,
+      "yes": true
+    },
+    {
+      "key": "0c099d6bdc26",
+      "decodeSeconds": 1.24,
+      "tokens": 6,
+      "yes": true
+    },
+    {
+      "key": "1e34a3414aec",
+      "decodeSeconds": 2.35,
+      "tokens": 10,
+      "yes": true
+    },
+    {
+      "key": "405f293dfdcb",
+      "decodeSeconds": 3.03,
+      "tokens": 10,
+      "yes": true
+    }
+  ],
+  "replay": {
+    "running club": {
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "originalRejection": "unverified evidence span",
+      "question": "How do I join a running group that fits my schedule?",
+      "split": {
+        "votes": {
+          "left": true,
+          "right": false,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: right, comparable, interesting"
+      },
+      "secondsDecoding": 10.42,
+      "calls": [
+        {
+          "key": "679912f33d87",
+          "decodeSeconds": 1.62,
+          "tokens": 6,
+          "yes": true
+        },
+        {
+          "key": "73dc95ac87d1",
+          "decodeSeconds": 2.69,
+          "tokens": 10,
+          "yes": false
+        },
+        {
+          "key": "37b97d832912",
+          "decodeSeconds": 2.88,
+          "tokens": 10,
+          "yes": false
+        },
+        {
+          "key": "b4cdbedec713",
+          "decodeSeconds": 3.23,
+          "tokens": 10,
+          "yes": false
+        }
+      ]
+    },
+    "blind box": {
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "originalRejection": "unverified evidence span",
+      "question": "Where can I buy a random toy collection today?",
+      "split": {
+        "votes": {
+          "left": true,
+          "right": true,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: comparable, interesting"
+      },
+      "secondsDecoding": 5.23,
+      "calls": [
+        {
+          "key": "f24eb6f67f34",
+          "decodeSeconds": 1.39,
+          "tokens": 6,
+          "yes": true
+        },
+        {
+          "key": "6e8c038c85a9",
+          "decodeSeconds": 1.42,
+          "tokens": 6,
+          "yes": true
+        },
+        {
+          "key": "3fdcb57d2612",
+          "decodeSeconds": 1.25,
+          "tokens": 6,
+          "yes": false
+        },
+        {
+          "key": "7d9ee2f57ad5",
+          "decodeSeconds": 1.17,
+          "tokens": 6,
+          "yes": false
+        }
+      ]
+    },
+    "coworking space": {
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "originalRejection": "unsupported or wrong source",
+      "question": "Which layout balances focus and connection?",
+      "split": {
+        "votes": {
+          "left": true,
+          "right": false,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: right, comparable, interesting"
+      },
+      "secondsDecoding": 7.63,
+      "calls": [
+        {
+          "key": "4e9073fd32a4",
+          "decodeSeconds": 1.45,
+          "tokens": 6,
+          "yes": true
+        },
+        {
+          "key": "06cf7dce306b",
+          "decodeSeconds": 1.26,
+          "tokens": 6,
+          "yes": false
+        },
+        {
+          "key": "fc3698ce3b0f",
+          "decodeSeconds": 2.35,
+          "tokens": 10,
+          "yes": false
+        },
+        {
+          "key": "c2c73a24420f",
+          "decodeSeconds": 2.57,
+          "tokens": 10,
+          "yes": false
+        }
+      ]
+    }
+  }
+}

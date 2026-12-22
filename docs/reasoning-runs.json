@@ -1,0 +1,693 @@
+{
+  "batch": "2026-12-22",
+  "baseline": {
+    "running": {
+      "seconds": 15.406,
+      "digest": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "links": 93,
+      "markets": {
+        "SG": 14,
+        "JP": 18,
+        "KR": 24,
+        "TH": 17,
+        "ID": 20
+      },
+      "attempts": 10,
+      "threads": 7,
+      "commentStatus": {
+        "empty": 3,
+        "ok": 7
+      },
+      "comments": 49,
+      "matched": 0,
+      "leads": 0,
+      "lost": [],
+      "repeated": 0,
+      "robust": 0,
+      "candidates": 10
+    },
+    "blindboxes": {
+      "seconds": 0.55,
+      "digest": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "links": 103,
+      "markets": {
+        "SG": 24,
+        "JP": 24,
+        "KR": 22,
+        "TH": 12,
+        "ID": 21
+      },
+      "attempts": 10,
+      "threads": 6,
+      "commentStatus": {
+        "ok": 6,
+        "empty": 4
+      },
+      "comments": 71,
+      "matched": 0,
+      "leads": 0,
+      "lost": [],
+      "repeated": 0,
+      "robust": 0,
+      "candidates": 9
+    },
+    "coworking": {
+      "seconds": 0.478,
+      "digest": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "links": 102,
+      "markets": {
+        "SG": 22,
+        "JP": 22,
+        "KR": 22,
+        "TH": 16,
+        "ID": 20
+      },
+      "attempts": 10,
+      "threads": 4,
+      "commentStatus": {
+        "ok": 4,
+        "empty": 6
+      },
+      "comments": 32,
+      "matched": 1,
+      "leads": 0,
+      "lost": [],
+      "repeated": 0,
+      "robust": 0,
+      "candidates": 61
+    }
+  },
+  "calls": [
+    {
+      "payload": "e3d6822ca9af",
+      "stage": "hypotheses",
+      "seconds": 97.52,
+      "generationSeconds": null,
+      "inputTokens": 139,
+      "outputTokens": 136
+    },
+    {
+      "payload": "8681f95800bb",
+      "stage": "sketch",
+      "seconds": 386.77,
+      "generationSeconds": null,
+      "inputTokens": 1137,
+      "outputTokens": 3
+    },
+    {
+      "payload": "77d22b96a2f0",
+      "stage": "plan_batch",
+      "seconds": 481.56,
+      "generationSeconds": 70.3,
+      "inputTokens": 1859,
+      "outputTokens": 238
+    },
+    {
+      "payload": "3e4a35a0d28b",
+      "stage": "sketch",
+      "seconds": 134.92,
+      "generationSeconds": 0.54,
+      "inputTokens": 1033,
+      "outputTokens": 3
+    },
+    {
+      "payload": "f4a84d8041d8",
+      "stage": "sketch",
+      "seconds": 84.27,
+      "generationSeconds": 0.46,
+      "inputTokens": 1058,
+      "outputTokens": 3
+    },
+    {
+      "payload": "49c96da8fd8d",
+      "stage": "constrained",
+      "seconds": 179.28,
+      "generationSeconds": 75.44,
+      "inputTokens": 1834,
+      "outputTokens": 240
+    },
+    {
+      "payload": "0aceba53a1cd",
+      "stage": "constrained",
+      "seconds": 186.64,
+      "generationSeconds": 37.38,
+      "inputTokens": 1398,
+      "outputTokens": 186
+    },
+    {
+      "payload": "c7e3b0b26f20",
+      "stage": "axes",
+      "seconds": 221.6,
+      "generationSeconds": 45.72,
+      "inputTokens": 1062,
+      "outputTokens": 155
+    },
+    {
+      "payload": "84ed3e2c36d4",
+      "stage": "verify_batch",
+      "seconds": 152.52,
+      "generationSeconds": 4.88,
+      "inputTokens": 689,
+      "outputTokens": 17
+    },
+    {
+      "payload": "406cec745d5c",
+      "stage": "select_pair",
+      "seconds": 60.44,
+      "generationSeconds": 43.55,
+      "inputTokens": 737,
+      "outputTokens": 146
+    },
+    {
+      "payload": "912378857053",
+      "stage": "select_pair",
+      "seconds": 92.1,
+      "generationSeconds": 73.68,
+      "inputTokens": 813,
+      "outputTokens": 290
+    },
+    {
+      "payload": "eb9d0d3cc9e2",
+      "stage": "judge",
+      "seconds": 32.76,
+      "generationSeconds": 23.83,
+      "inputTokens": 536,
+      "outputTokens": 117
+    },
+    {
+      "payload": "f9e7d7c974c7",
+      "stage": "refine",
+      "seconds": 39.67,
+      "generationSeconds": 15.5,
+      "inputTokens": 755,
+      "outputTokens": 75
+    },
+    {
+      "payload": "72974308b12d",
+      "stage": "select_pair",
+      "seconds": 65.07,
+      "generationSeconds": 23.89,
+      "inputTokens": 855,
+      "outputTokens": 116
+    },
+    {
+      "payload": "416eaf0f35e3",
+      "stage": "judge",
+      "seconds": 45.28,
+      "generationSeconds": 11.7,
+      "inputTokens": 496,
+      "outputTokens": 38
+    },
+    {
+      "payload": "abaf0f9870b6",
+      "stage": "axes",
+      "seconds": 80.78,
+      "generationSeconds": 33.85,
+      "inputTokens": 782,
+      "outputTokens": 116
+    },
+    {
+      "payload": "64e476b46eb3",
+      "stage": "refine",
+      "seconds": 101.07,
+      "generationSeconds": 24.03,
+      "inputTokens": 885,
+      "outputTokens": 84
+    },
+    {
+      "payload": "459528bbbdcd",
+      "stage": "judge",
+      "seconds": 97.04,
+      "generationSeconds": 17.12,
+      "inputTokens": 418,
+      "outputTokens": 60
+    },
+    {
+      "payload": "95a6f1e28a04",
+      "stage": "refine",
+      "seconds": 94.8,
+      "generationSeconds": 28.06,
+      "inputTokens": 723,
+      "outputTokens": 85
+    },
+    {
+      "payload": "b67dbffc6061",
+      "stage": "judge",
+      "seconds": 120.02,
+      "generationSeconds": 41.38,
+      "inputTokens": 533,
+      "outputTokens": 110
+    },
+    {
+      "payload": "2f491b3dae7d",
+      "stage": "judge",
+      "seconds": 116.5,
+      "generationSeconds": 9.75,
+      "inputTokens": 513,
+      "outputTokens": 40
+    },
+    {
+      "payload": "a073375e2562",
+      "stage": "judge",
+      "seconds": 96.7,
+      "generationSeconds": 19.76,
+      "inputTokens": 457,
+      "outputTokens": 84
+    },
+    {
+      "payload": "f53d7c74fc8e",
+      "stage": "refine",
+      "seconds": 88.08,
+      "generationSeconds": 18.51,
+      "inputTokens": 888,
+      "outputTokens": 71
+    },
+    {
+      "payload": "760316c52d01",
+      "stage": "refine",
+      "seconds": 67.47,
+      "generationSeconds": 25.5,
+      "inputTokens": 991,
+      "outputTokens": 77
+    },
+    {
+      "payload": "1f36c2b8a74d",
+      "stage": "judge",
+      "seconds": 88.06,
+      "generationSeconds": 23.45,
+      "inputTokens": 242,
+      "outputTokens": 58
+    },
+    {
+      "payload": "bc29b93e0ea9",
+      "stage": "judge",
+      "seconds": 110.68,
+      "generationSeconds": 22.55,
+      "inputTokens": 535,
+      "outputTokens": 50
+    },
+    {
+      "payload": "2af5e66cb9d2",
+      "stage": "judge",
+      "seconds": 83.23,
+      "generationSeconds": 27.53,
+      "inputTokens": 561,
+      "outputTokens": 72
+    },
+    {
+      "payload": "5f647d9cfb57",
+      "stage": "order_control",
+      "seconds": 97.3,
+      "generationSeconds": 21.71,
+      "inputTokens": 242,
+      "outputTokens": 58
+    }
+  ],
+  "trials": [
+    {
+      "variant": "batch",
+      "subject": "running club",
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "baseline": "running",
+      "rejection": "missing source",
+      "checkSecondsBeforeJudge": 0
+    },
+    {
+      "variant": "batch",
+      "subject": "blind box",
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "baseline": "blindboxes",
+      "rejection": "missing source",
+      "checkSecondsBeforeJudge": 0
+    },
+    {
+      "variant": "batch",
+      "subject": "coworking space",
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "baseline": "coworking",
+      "rejection": "missing source",
+      "checkSecondsBeforeJudge": 0
+    },
+    {
+      "variant": "constrained",
+      "subject": "matcha cafe",
+      "input": "6df372ec62a085aa5054c4aae0fa991bd4685b41a9f24a36e163e3fae1239d67",
+      "baseline": null,
+      "rejection": "blind source check",
+      "checkSecondsBeforeJudge": 15.061,
+      "blind": [
+        false,
+        true
+      ],
+      "proposedQuestion": "Would you prefer sourcing your own tea or trying their house-made waffles?",
+      "sourceKeys": [
+        "SG0",
+        "JP8"
+      ],
+      "proposedClaims": [
+        "KYO KOHEE is a Japanese-inspired cafe known for its self-sourced matcha and hoji.",
+        "NOA CAFE offers waffles made in-house alongside sweets using Uji matcha."
+      ]
+    },
+    {
+      "variant": "constrained",
+      "subject": "vertical short drama",
+      "input": "c3b09e625467360c3f2c0074624914d8d1fa861a4c4b2c67950154ae8f491f18",
+      "baseline": null,
+      "rejection": "blind source check",
+      "checkSecondsBeforeJudge": 5.389,
+      "blind": [
+        true,
+        false
+      ],
+      "proposedQuestion": "Would you prefer joining a training program or visiting a robot-operated cafe?",
+      "sourceKeys": [
+        "SG1",
+        "KR0"
+      ],
+      "proposedClaims": [
+        "The Infocomm Media Development Authority and TikTok have launched a six- to twelve-week training programme for microdrama makers.",
+        "A special cafe in Seongsu-dong uses robots to make matcha tea for visitors."
+      ]
+    },
+    {
+      "variant": "constrained",
+      "subject": "running club",
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "baseline": "running",
+      "rejection": "source swap",
+      "checkSecondsBeforeJudge": 16.436,
+      "proposedQuestion": "Would you prefer an app-based registration or a free open entry?",
+      "sourceKeys": [
+        "SG8",
+        "KR0"
+      ],
+      "proposedClaims": [
+        "Registration requires attendance via the Heylo app.",
+        "Participation is free for any Seoul citizen enjoying exercise."
+      ]
+    },
+    {
+      "variant": "constrained",
+      "subject": "blind box",
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "baseline": "blindboxes",
+      "rejection": "source swap",
+      "checkSecondsBeforeJudge": 6.55,
+      "proposedQuestion": "Do you want a specific size item or a limited edition release?",
+      "sourceKeys": [
+        "SG0",
+        "JP0"
+      ],
+      "proposedClaims": [
+        "The individual hidden dimensions are approximately 10cm by 2.5cm by 3cm.",
+        "Limited blind boxes are sold starting August 30th at Sunshine City."
+      ]
+    },
+    {
+      "variant": "constrained",
+      "subject": "coworking space",
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "baseline": "coworking",
+      "rejection": "untraceable number",
+      "checkSecondsBeforeJudge": 0,
+      "proposedQuestion": "Would you choose a short paid drop-in or a specific high-floor office?",
+      "sourceKeys": [
+        "JP0",
+        "KR7"
+      ],
+      "proposedClaims": [
+        "Drop-in access costs 165 yen for 30 minutes in Sumida Ward.",
+        "The location is situated on the 20th floor of Glass Tower Building."
+      ]
+    },
+    {
+      "variant": "decision",
+      "subject": "running club",
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "baseline": "running",
+      "rejection": "invalid quotation",
+      "secondsAfterPlan": 86.456,
+      "retrievalSeconds": 25.975,
+      "candidatePassages": 8,
+      "proposedQuestion": "How do I join a running group that fits my schedule?",
+      "sourceKeys": [
+        "JP9",
+        "SG3"
+      ],
+      "proposedClaims": [
+        "Join Tokyo Trail Running for trails or Sogo Run Club for city runs.",
+        "Join a free volunteer club in Singapore with weekly group runs."
+      ]
+    },
+    {
+      "variant": "decision",
+      "subject": "blind box",
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "baseline": "blindboxes",
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 128.971,
+      "retrievalSeconds": 2.565,
+      "candidatePassages": 8,
+      "judge": [
+        "neither",
+        "both",
+        "unrelated"
+      ],
+      "proposedQuestion": "Where can I buy a random toy collection today?",
+      "sourceKeys": [
+        "SG0",
+        "JP1"
+      ],
+      "proposedClaims": [
+        "Buy diecast bus stop figures randomly at Singapore locations.",
+        "Buy random toys at Kidult stores in Japan."
+      ]
+    },
+    {
+      "variant": "decision",
+      "subject": "coworking space",
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "baseline": "coworking",
+      "rejection": "invalid quotation",
+      "secondsAfterPlan": 66.938,
+      "retrievalSeconds": 1.865,
+      "candidatePassages": 8,
+      "proposedQuestion": "Which layout supports focus and connection?",
+      "sourceKeys": [
+        "KR13",
+        "JP21"
+      ],
+      "proposedClaims": [
+        "Private rooms and small lounges are available.",
+        "Individual work booths exist at the location."
+      ]
+    },
+    {
+      "variant": "focused",
+      "subject": "running club",
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "baseline": "running",
+      "rejection": "unverified evidence span",
+      "secondsAfterPlan": 100.128,
+      "retrievalSeconds": 0.122,
+      "candidatePassages": 8,
+      "judge": [
+        "B",
+        "A",
+        "unrelated"
+      ],
+      "proposedQuestion": "How do I join a running group that fits my schedule?",
+      "sourceKeys": [
+        "SG6",
+        "KR7"
+      ],
+      "proposedClaims": [
+        "Singapore lists runs by day with specific times and meeting points.",
+        "Korea requires joining via an app to access weekly schedules."
+      ]
+    },
+    {
+      "variant": "focused",
+      "subject": "blind box",
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "baseline": "blindboxes",
+      "rejection": "unverified evidence span",
+      "secondsAfterPlan": 223.861,
+      "retrievalSeconds": 0.043,
+      "candidatePassages": 8,
+      "judge": [
+        "A",
+        "B",
+        "unrelated"
+      ],
+      "proposedQuestion": "Where can I buy a random toy collection today?",
+      "sourceKeys": [
+        "JP2",
+        "SG10"
+      ],
+      "proposedClaims": [
+        "Tokyo Interior sells blind boxes online with six types plus one secret.",
+        "7-Eleven Singapore sells Toy Story plushie memories blind boxes for $12.90."
+      ]
+    },
+    {
+      "variant": "focused",
+      "subject": "coworking space",
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "baseline": "coworking",
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 202.933,
+      "retrievalSeconds": 0.081,
+      "candidatePassages": 8,
+      "judge": [
+        "A",
+        "B",
+        "unrelated"
+      ],
+      "proposedQuestion": "Which layout balances focus and connection?",
+      "sourceKeys": [
+        "SG12",
+        "JP4"
+      ],
+      "proposedClaims": [
+        "Quieter spots exist for focus while mixers enable networking.",
+        "Private booths allow calls while free desks forbid them."
+      ]
+    },
+    {
+      "variant": "transfer",
+      "subject": "capsule hotel",
+      "input": "0ea29e6d913132ee2d95c29f71fed7b4f4b041d1e9a9ecb05cd909bebc99ab53",
+      "baseline": null,
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 220.863,
+      "retrievalSeconds": 21.588,
+      "candidatePassages": 8,
+      "judge": [
+        "A",
+        "B",
+        "unrelated"
+      ],
+      "proposedQuestion": "Can I use a capsule hotel for a short nap near an airport?",
+      "sourceKeys": [
+        "KR14",
+        "JP17"
+      ],
+      "proposedClaims": [
+        "Darakhyu Capsule Hotel on B1 floor allows quick naps landside.",
+        "Some facilities offer hourly plans for late-night or short rest."
+      ]
+    },
+    {
+      "variant": "transfer",
+      "subject": "glamping",
+      "input": "5dc0ac2b2a620e6c64e6ef4fe666ffc6d13fd2ab5470c15d3c3745370177a9f4",
+      "baseline": null,
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 195.568,
+      "retrievalSeconds": 17.182,
+      "candidatePassages": 8,
+      "judge": [
+        "B",
+        "A",
+        "unrelated"
+      ],
+      "proposedQuestion": "Which luxury tent offers a trade-off between private isolation and staff presence?",
+      "sourceKeys": [
+        "JP30",
+        "SG48"
+      ],
+      "proposedClaims": [
+        "Private villas have no resident staff for independent relaxation.",
+        "Operators refute claims about mouldy tents at family stays."
+      ]
+    },
+    {
+      "variant": "typography",
+      "subject": "running club",
+      "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "baseline": "running",
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 121.914,
+      "retrievalSeconds": 0.32,
+      "candidatePassages": 8,
+      "judge": [
+        "A",
+        "B",
+        "unrelated"
+      ],
+      "proposedQuestion": "How do I join a running group that fits my schedule?",
+      "sourceKeys": [
+        "JP9",
+        "SG3"
+      ],
+      "proposedClaims": [
+        "Join Tokyo Trail Running for trails or Sogo Run Club for city runs.",
+        "Join a free volunteer club in Singapore with weekly group runs."
+      ]
+    },
+    {
+      "variant": "typography",
+      "subject": "blind box",
+      "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "baseline": "blindboxes",
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 0.066,
+      "retrievalSeconds": 0.032,
+      "candidatePassages": 8,
+      "judge": [
+        "neither",
+        "both",
+        "unrelated"
+      ],
+      "proposedQuestion": "Where can I buy a random toy collection today?",
+      "sourceKeys": [
+        "SG0",
+        "JP1"
+      ],
+      "proposedClaims": [
+        "Buy diecast bus stop figures randomly at Singapore locations.",
+        "Buy random toys at Kidult stores in Japan."
+      ]
+    },
+    {
+      "variant": "typography",
+      "subject": "coworking space",
+      "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "baseline": "coworking",
+      "rejection": "unsupported or wrong source",
+      "secondsAfterPlan": 118.417,
+      "retrievalSeconds": 0.018,
+      "candidatePassages": 8,
+      "judge": [
+        "neither",
+        "neither",
+        "unrelated"
+      ],
+      "proposedQuestion": "Which layout supports focus and connection?",
+      "sourceKeys": [
+        "KR13",
+        "JP21"
+      ],
+      "proposedClaims": [
+        "Private rooms and small lounges are available.",
+        "Individual work booths exist at the location."
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "name": "positive",
+      "verdict": "unrelated",
+      "matched": 2,
+      "seconds": 88.06
+    },
+    {
+      "name": "reversed",
+      "verdict": "unrelated",
+      "matched": 2,
+      "seconds": 97.3
+    }
+  ]
+}

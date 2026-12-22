@@ -1,0 +1,1049 @@
+{
+  "benchmarkSHA256": "c43404d4c82c33c697b35884560439b361782d8476793ff22e3a99c63068b778",
+  "models": {
+    "qwen3.5:9b": {
+      "stages": {
+        "support": {
+          "development": {
+            "n": 12,
+            "correct": 12,
+            "tp": 6,
+            "tn": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 8,
+            "tp": 4,
+            "tn": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "all": {
+            "n": 20,
+            "correct": 20,
+            "tp": 10,
+            "tn": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "cases": [
+            {
+              "id": "s1",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s3",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s4",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s5",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s6",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s7",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s9",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s10",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s12",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s13",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s14",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s15",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s16",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s17",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s18",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s19",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s20",
+              "expected": true,
+              "predicted": true
+            }
+          ]
+        },
+        "comparable": {
+          "development": {
+            "n": 12,
+            "correct": 11,
+            "tp": 5,
+            "tn": 6,
+            "fp": 0,
+            "fn": 1
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 7,
+            "tp": 3,
+            "tn": 4,
+            "fp": 0,
+            "fn": 1
+          },
+          "all": {
+            "n": 20,
+            "correct": 18,
+            "tp": 8,
+            "tn": 10,
+            "fp": 0,
+            "fn": 2
+          },
+          "cases": [
+            {
+              "id": "c1",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c3",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c4",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c5",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c6",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c7",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c9",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c10",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c12",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c13",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c14",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c15",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c16",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c17",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c18",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c19",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c20",
+              "expected": false,
+              "predicted": false
+            }
+          ]
+        },
+        "interesting": {
+          "development": {
+            "n": 12,
+            "correct": 9,
+            "tp": 3,
+            "tn": 6,
+            "fp": 0,
+            "fn": 3
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 6,
+            "tp": 2,
+            "tn": 4,
+            "fp": 0,
+            "fn": 2
+          },
+          "all": {
+            "n": 20,
+            "correct": 15,
+            "tp": 5,
+            "tn": 10,
+            "fp": 0,
+            "fn": 5
+          },
+          "cases": [
+            {
+              "id": "i1",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i3",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i4",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i5",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i6",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i7",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "i8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i9",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i10",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "i11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i12",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "i13",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "i14",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i15",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i16",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i17",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i18",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "i19",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i20",
+              "expected": false,
+              "predicted": false
+            }
+          ]
+        }
+      },
+      "fixed": {
+        "model": "qwen3.5:9b",
+        "thinking": false,
+        "topics": {
+          "running club": {
+            "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+            "votes": {
+              "left": true,
+              "right": false,
+              "comparable": false,
+              "interesting": false
+            },
+            "rejection": "failed: right, comparable, interesting",
+            "editorial": {
+              "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": false
+              },
+              "rejection": "failed: comparable, interesting"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          },
+          "blind box": {
+            "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+            "votes": {
+              "left": true,
+              "right": true,
+              "comparable": false,
+              "interesting": false
+            },
+            "rejection": "failed: comparable, interesting",
+            "editorial": {
+              "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": false
+              },
+              "rejection": "failed: comparable, interesting"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          },
+          "coworking space": {
+            "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+            "votes": {
+              "left": true,
+              "right": false,
+              "comparable": false,
+              "interesting": false
+            },
+            "rejection": "failed: right, comparable, interesting",
+            "editorial": {
+              "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": false
+              },
+              "rejection": "failed: comparable, interesting"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          }
+        },
+        "bicycle": {
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "draftModel": "qwen3.5:9b"
+      },
+      "fixedDecodingSeconds": 169.64,
+      "fixedTokens": 785
+    },
+    "gemma4:12b": {
+      "stages": {
+        "support": {
+          "development": {
+            "n": 12,
+            "correct": 11,
+            "tp": 5,
+            "tn": 6,
+            "fp": 0,
+            "fn": 1
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 7,
+            "tp": 3,
+            "tn": 4,
+            "fp": 0,
+            "fn": 1
+          },
+          "all": {
+            "n": 20,
+            "correct": 18,
+            "tp": 8,
+            "tn": 10,
+            "fp": 0,
+            "fn": 2
+          },
+          "cases": [
+            {
+              "id": "s1",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "s2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s3",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s4",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s5",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s6",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s7",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s9",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s10",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s12",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s13",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s14",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "s15",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s16",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s17",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "s18",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s19",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "s20",
+              "expected": true,
+              "predicted": true
+            }
+          ]
+        },
+        "comparable": {
+          "development": {
+            "n": 12,
+            "correct": 9,
+            "tp": 3,
+            "tn": 6,
+            "fp": 0,
+            "fn": 3
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 7,
+            "tp": 3,
+            "tn": 4,
+            "fp": 0,
+            "fn": 1
+          },
+          "all": {
+            "n": 20,
+            "correct": 16,
+            "tp": 6,
+            "tn": 10,
+            "fp": 0,
+            "fn": 4
+          },
+          "cases": [
+            {
+              "id": "c1",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c3",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c4",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c5",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c6",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c7",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c9",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c10",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c12",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c13",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c14",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c15",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c16",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c17",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "c18",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "c19",
+              "expected": true,
+              "predicted": false
+            },
+            {
+              "id": "c20",
+              "expected": false,
+              "predicted": false
+            }
+          ]
+        },
+        "interesting": {
+          "development": {
+            "n": 12,
+            "correct": 12,
+            "tp": 6,
+            "tn": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "holdout": {
+            "n": 8,
+            "correct": 8,
+            "tp": 4,
+            "tn": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "all": {
+            "n": 20,
+            "correct": 20,
+            "tp": 10,
+            "tn": 10,
+            "fp": 0,
+            "fn": 0
+          },
+          "cases": [
+            {
+              "id": "i1",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i2",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i3",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i4",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i5",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i6",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i7",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i8",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i9",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i10",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i11",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i12",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i13",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i14",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i15",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i16",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i17",
+              "expected": false,
+              "predicted": false
+            },
+            {
+              "id": "i18",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i19",
+              "expected": true,
+              "predicted": true
+            },
+            {
+              "id": "i20",
+              "expected": false,
+              "predicted": false
+            }
+          ]
+        }
+      },
+      "fixed": {
+        "model": "gemma4:12b",
+        "thinking": false,
+        "topics": {
+          "running club": {
+            "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+            "votes": {
+              "left": false,
+              "right": false,
+              "comparable": true,
+              "interesting": true
+            },
+            "rejection": "failed: left, right",
+            "editorial": {
+              "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": true
+              },
+              "rejection": "failed: comparable"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          },
+          "blind box": {
+            "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+            "votes": {
+              "left": true,
+              "right": true,
+              "comparable": true,
+              "interesting": true
+            },
+            "rejection": null,
+            "editorial": {
+              "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": true
+              },
+              "rejection": "failed: comparable"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          },
+          "coworking space": {
+            "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+            "votes": {
+              "left": false,
+              "right": false,
+              "comparable": false,
+              "interesting": false
+            },
+            "rejection": "failed: left, right, comparable, interesting",
+            "editorial": {
+              "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": false,
+                "interesting": true
+              },
+              "rejection": "failed: comparable"
+            },
+            "swapped": [
+              false,
+              false
+            ]
+          }
+        },
+        "bicycle": {
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "draftModel": "qwen3.5:9b"
+      },
+      "fixedDecodingSeconds": 133.06,
+      "fixedTokens": 552
+    }
+  },
+  "identicalRequestsExceptModel": 92,
+  "freshGemma": {
+    "planningSeconds": 96.31,
+    "topics": {
+      "running club": {
+        "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+        "question": "How can a person join a running group?",
+        "sources": [
+          "TH15.0",
+          "JP11.0"
+        ],
+        "gemmaVotes": {
+          "left": false,
+          "right": false,
+          "comparable": false,
+          "interesting": true
+        },
+        "rejection": "failed: left, right, comparable",
+        "qwenCheck": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": false
+          },
+          "rejection": "failed: comparable, interesting",
+          "editorial": {
+            "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+            "votes": {
+              "left": true,
+              "right": true,
+              "comparable": false,
+              "interesting": false
+            },
+            "rejection": "failed: comparable, interesting"
+          },
+          "swapped": [
+            false,
+            false
+          ]
+        },
+        "elapsedAfterPlan": 94.176,
+        "links": [
+          "https://www.reddit.com/r/bangkok/comments/1oqver6",
+          "https://www.reddit.com/r/osaka/comments/1atucy9"
+        ]
+      },
+      "blind box": {
+        "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+        "question": "How can a buyer ensure they get a specific character from a blind box?",
+        "sources": [
+          "SG15.7",
+          "NONE"
+        ],
+        "gemmaVotes": null,
+        "rejection": "no pair",
+        "qwenCheck": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "skipped": "no pair"
+        },
+        "elapsedAfterPlan": 55.16,
+        "links": [
+          "https://www.tiktok.com/@manganimist/video/7718931102383082783"
+        ]
+      },
+      "coworking space": {
+        "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+        "question": "How can one access a workspace for free?",
+        "sources": [
+          "JP18.0",
+          "JP9.2"
+        ],
+        "gemmaVotes": null,
+        "rejection": "same market or link",
+        "qwenCheck": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "skipped": "same market or link"
+        },
+        "elapsedAfterPlan": 70.868,
+        "links": [
+          "https://www.youtube.com/watch?v=ep9vD_ENlGI",
+          "https://www.reddit.com/r/digitalnomad/comments/18g9qfk"
+        ]
+      }
+    }
+  },
+  "gemmaFixedWallSeconds": 868.04
+}

@@ -1,0 +1,468 @@
+{
+  "support": [
+    {
+      "id": "s1",
+      "set": "development",
+      "expected": true,
+      "passage": "Weekend visitors may borrow a tent at no charge by showing a library card.",
+      "claim": "Library card holders can borrow a tent free on weekends."
+    },
+    {
+      "id": "s2",
+      "set": "development",
+      "expected": false,
+      "passage": "Studio hire starts at $15 per hour.",
+      "claim": "The studio always costs $15 per hour."
+    },
+    {
+      "id": "s3",
+      "set": "development",
+      "expected": false,
+      "passage": "Does anybody know a tailor who does same-day repairs?",
+      "claim": "The tailor offers same-day repairs."
+    },
+    {
+      "id": "s4",
+      "set": "development",
+      "expected": true,
+      "passage": "入館は無料ですが、特別展には別途チケットが必要です。",
+      "claim": "Entry is free, but the special exhibition requires a separate ticket."
+    },
+    {
+      "id": "s5",
+      "set": "development",
+      "expected": false,
+      "passage": "Glass returns are accepted only at the depot. Paper can go to either shop.",
+      "claim": "Both shops take glass returns."
+    },
+    {
+      "id": "s6",
+      "set": "development",
+      "expected": true,
+      "passage": "The van comes to your house with tools and fixes the puncture on site.",
+      "claim": "Punctures can be repaired at the customer's home."
+    },
+    {
+      "id": "s7",
+      "set": "development",
+      "expected": true,
+      "passage": "이용 요금은 하루 8천 원부터입니다.",
+      "claim": "The daily fee starts at 8,000 won."
+    },
+    {
+      "id": "s8",
+      "set": "development",
+      "expected": false,
+      "passage": "I think the last ferry might leave at eight.",
+      "claim": "The last ferry leaves at eight."
+    },
+    {
+      "id": "s9",
+      "set": "development",
+      "expected": true,
+      "passage": "Balcony tickets sold out. The box office is still selling standing tickets.",
+      "claim": "Standing tickets remain available through the box office."
+    },
+    {
+      "id": "s10",
+      "set": "development",
+      "expected": false,
+      "passage": "Bring your own jars on Tuesdays. We supply containers on Fridays.",
+      "claim": "The shop supplies jars on Tuesdays."
+    },
+    {
+      "id": "s11",
+      "set": "development",
+      "expected": false,
+      "passage": "予約しなくても見学できます。",
+      "claim": "A booking is required to tour the facility."
+    },
+    {
+      "id": "s12",
+      "set": "development",
+      "expected": true,
+      "passage": "Pelanggan dapat menukar botol kosong dengan diskon.",
+      "claim": "Customers can exchange empty bottles for a discount."
+    },
+    {
+      "id": "s13",
+      "set": "holdout",
+      "expected": false,
+      "passage": "Monday departures are scheduled to resume next month.",
+      "claim": "Monday departures have already resumed."
+    },
+    {
+      "id": "s14",
+      "set": "holdout",
+      "expected": true,
+      "passage": "Seating is first come, first served unless you have a reservation.",
+      "claim": "Walk-ins are seated in arrival order."
+    },
+    {
+      "id": "s15",
+      "set": "holdout",
+      "expected": false,
+      "passage": "The public piano is kept in the main hall.",
+      "claim": "The main hall offers free music lessons."
+    },
+    {
+      "id": "s16",
+      "set": "holdout",
+      "expected": true,
+      "passage": "The first two changes are free. Further changes cost £3 each.",
+      "claim": "The third change costs £3."
+    },
+    {
+      "id": "s17",
+      "set": "holdout",
+      "expected": true,
+      "passage": "雨の日のみ屋内で開催します。",
+      "claim": "The event takes place indoors only on rainy days."
+    },
+    {
+      "id": "s18",
+      "set": "holdout",
+      "expected": false,
+      "passage": "사물함은 무료지만 자물쇠는 직접 가져오셔야 합니다.",
+      "claim": "Free lockers come with locks included."
+    },
+    {
+      "id": "s19",
+      "set": "holdout",
+      "expected": false,
+      "passage": "Bikes are allowed outside rush hour.",
+      "claim": "Bikes are allowed at all hours."
+    },
+    {
+      "id": "s20",
+      "set": "holdout",
+      "expected": true,
+      "passage": "No deposit is required when a member signs as your guarantor.",
+      "claim": "A member acting as guarantor waives the deposit requirement."
+    }
+  ],
+  "comparable": [
+    {
+      "id": "c1",
+      "set": "development",
+      "expected": true,
+      "question": "During a bicycle repair, can you borrow a bike or get the repair done at home?",
+      "first": "The repair shop lends you a bicycle during repairs.",
+      "second": "The mechanic repairs your bicycle at your home."
+    },
+    {
+      "id": "c2",
+      "set": "development",
+      "expected": false,
+      "question": "How long does delivery take?",
+      "first": "The parcel arrives the next morning.",
+      "second": "The courier accepts cash."
+    },
+    {
+      "id": "c3",
+      "set": "development",
+      "expected": true,
+      "question": "How can people collect food after the counter closes?",
+      "first": "Use a code to open a refrigerated locker.",
+      "second": "Pick it up at a neighbouring all-night shop."
+    },
+    {
+      "id": "c4",
+      "set": "development",
+      "expected": false,
+      "question": "Which venue has cheaper parking?",
+      "first": "Parking costs $5 a day.",
+      "second": "The gallery sells discounted entry tickets."
+    },
+    {
+      "id": "c5",
+      "set": "development",
+      "expected": false,
+      "question": "Do guests have to choose between a low fee and booking online?",
+      "first": "The hostel charges a low fee.",
+      "second": "The inn takes online bookings."
+    },
+    {
+      "id": "c6",
+      "set": "development",
+      "expected": true,
+      "question": "How are late returns handled?",
+      "first": "A fee is charged for each late day.",
+      "second": "Borrowing privileges are suspended until the item comes back."
+    },
+    {
+      "id": "c7",
+      "set": "development",
+      "expected": true,
+      "question": "Which sizes are offered?",
+      "first": "Only a small bag is available.",
+      "second": "Small and large bags are available."
+    },
+    {
+      "id": "c8",
+      "set": "development",
+      "expected": false,
+      "question": "How do the two schools teach reading?",
+      "first": "Teachers read aloud in pairs.",
+      "second": "The other school offers music lessons."
+    },
+    {
+      "id": "c9",
+      "set": "development",
+      "expected": true,
+      "question": "How do they protect fragile items during delivery?",
+      "first": "Each jar is padded with paper.",
+      "second": "The jars travel in reusable foam inserts."
+    },
+    {
+      "id": "c10",
+      "set": "development",
+      "expected": false,
+      "question": "Where can you rent a canoe today?",
+      "first": "The marina rents canoes daily.",
+      "second": "The park plans to start rentals next summer."
+    },
+    {
+      "id": "c11",
+      "set": "development",
+      "expected": false,
+      "question": "How is the class made accessible to deaf students?",
+      "first": "Lectures are captioned.",
+      "second": "The building has a ramp."
+    },
+    {
+      "id": "c12",
+      "set": "development",
+      "expected": true,
+      "question": "What limits visitor numbers?",
+      "first": "Entry depends on a timed ticket.",
+      "second": "A one-in, one-out line starts at capacity."
+    },
+    {
+      "id": "c13",
+      "set": "holdout",
+      "expected": false,
+      "question": "How often are filters changed?",
+      "first": "The first machine gets new filters monthly.",
+      "second": "A technician installs the filters."
+    },
+    {
+      "id": "c14",
+      "set": "holdout",
+      "expected": true,
+      "question": "How do customers pay without cash?",
+      "first": "Tap a bank card.",
+      "second": "Scan a code to transfer money."
+    },
+    {
+      "id": "c15",
+      "set": "holdout",
+      "expected": true,
+      "question": "How do the services handle a missed appointment?",
+      "first": "One lets you reschedule at no charge.",
+      "second": "The other retains the deposit."
+    },
+    {
+      "id": "c16",
+      "set": "holdout",
+      "expected": false,
+      "question": "How is night skiing lit?",
+      "first": "Floodlights line the slopes.",
+      "second": "Ski hire is available after dark."
+    },
+    {
+      "id": "c17",
+      "set": "holdout",
+      "expected": false,
+      "question": "Which plan includes cancellation cover?",
+      "first": "The annual plan includes a refund for cancelled travel.",
+      "second": "Is there a cheaper plan with cancellation cover?"
+    },
+    {
+      "id": "c18",
+      "set": "holdout",
+      "expected": true,
+      "question": "How can a tenant grow food without a garden?",
+      "first": "Borrow a rooftop plot.",
+      "second": "Use the building's shared indoor hydroponic shelves."
+    },
+    {
+      "id": "c19",
+      "set": "holdout",
+      "expected": true,
+      "question": "Where do customers queue?",
+      "first": "People line up at the entrance.",
+      "second": "People wait by the exit."
+    },
+    {
+      "id": "c20",
+      "set": "holdout",
+      "expected": false,
+      "question": "How much does each course cost per hour?",
+      "first": "The first costs $30 an hour.",
+      "second": "The second costs $60 in total."
+    }
+  ],
+  "interesting": [
+    {
+      "id": "i1",
+      "set": "development",
+      "expected": true,
+      "question": "During a bicycle repair, can you borrow a bike or get the repair done at home?",
+      "first": "The repair shop lends you a bicycle during repairs.",
+      "second": "The mechanic repairs your bicycle at your home."
+    },
+    {
+      "id": "i2",
+      "set": "development",
+      "expected": false,
+      "question": "What colour are the rental scooters?",
+      "first": "The first fleet is blue.",
+      "second": "The second fleet is green."
+    },
+    {
+      "id": "i3",
+      "set": "development",
+      "expected": false,
+      "question": "What does a standard ticket cost?",
+      "first": "A standard ticket costs $20.",
+      "second": "A standard ticket costs $21."
+    },
+    {
+      "id": "i4",
+      "set": "development",
+      "expected": true,
+      "question": "How do households without an address receive parcels?",
+      "first": "A locker opens with a temporary code sent by SMS.",
+      "second": "Bus drivers deliver at a named stop agreed with the recipient."
+    },
+    {
+      "id": "i5",
+      "set": "development",
+      "expected": true,
+      "question": "How can customers avoid a cash deposit?",
+      "first": "Leave a working bicycle as collateral.",
+      "second": "Build a guarantee by completing volunteer shifts."
+    },
+    {
+      "id": "i6",
+      "set": "development",
+      "expected": false,
+      "question": "Which café has later opening hours?",
+      "first": "The café closes at 6 pm.",
+      "second": "The café closes at 6:15 pm."
+    },
+    {
+      "id": "i7",
+      "set": "development",
+      "expected": true,
+      "question": "How do they stop food waste?",
+      "first": "Unsold bread becomes credit for a brewer making beer.",
+      "second": "Customers subscribe to surprise bags of leftovers."
+    },
+    {
+      "id": "i8",
+      "set": "development",
+      "expected": false,
+      "question": "How many chairs are in the room?",
+      "first": "There are 20 chairs.",
+      "second": "There are 21 chairs."
+    },
+    {
+      "id": "i9",
+      "set": "development",
+      "expected": false,
+      "question": "Which refreshments are offered?",
+      "first": "Free tea is served.",
+      "second": "Free coffee is served."
+    },
+    {
+      "id": "i10",
+      "set": "development",
+      "expected": true,
+      "question": "How do patients get specialist care without travel?",
+      "first": "A nurse carries a video kit to patients without internet.",
+      "second": "The clinic mails a diagnostic kit and schedules a phone review."
+    },
+    {
+      "id": "i11",
+      "set": "development",
+      "expected": false,
+      "question": "Where are the two outlets?",
+      "first": "The first is on Pine Street.",
+      "second": "The second is on Oak Street."
+    },
+    {
+      "id": "i12",
+      "set": "development",
+      "expected": true,
+      "question": "How do cyclists get home after missing the last train?",
+      "first": "Buses tow a trailer for bikes at night.",
+      "second": "The rail pass pays for a one-way cargo taxi for the bike."
+    },
+    {
+      "id": "i13",
+      "set": "holdout",
+      "expected": true,
+      "question": "How does someone prove an income without payslips?",
+      "first": "A history of mobile payments is accepted.",
+      "second": "Neighbours guarantee the loan through a savings circle."
+    },
+    {
+      "id": "i14",
+      "set": "holdout",
+      "expected": false,
+      "question": "Which logos are printed on the uniforms?",
+      "first": "A red circle is printed on the shirt.",
+      "second": "A blue triangle is printed on the shirt."
+    },
+    {
+      "id": "i15",
+      "set": "holdout",
+      "expected": false,
+      "question": "What is the monthly rate?",
+      "first": "Members pay $35 each month.",
+      "second": "Members pay $36 each month."
+    },
+    {
+      "id": "i16",
+      "set": "holdout",
+      "expected": true,
+      "question": "How can a shop function during power cuts?",
+      "first": "An ice bank chilled overnight keeps the stock cold.",
+      "second": "Customers prepay for produce that stays on the farm until pickup."
+    },
+    {
+      "id": "i17",
+      "set": "holdout",
+      "expected": false,
+      "question": "What are the newsletters called?",
+      "first": "The first is called Weekly Post.",
+      "second": "The other is called Weekly Notes."
+    },
+    {
+      "id": "i18",
+      "set": "holdout",
+      "expected": true,
+      "question": "How can students practise without owning an instrument?",
+      "first": "They check out instruments with a library card.",
+      "second": "They earn rehearsal-room access by helping maintain a shared collection."
+    },
+    {
+      "id": "i19",
+      "set": "holdout",
+      "expected": true,
+      "question": "How do farms protect seedlings from frost without electricity?",
+      "first": "Water barrels store daytime heat for overnight release.",
+      "second": "Farmers plant under a canopy of sacrificial fast-growing crops."
+    },
+    {
+      "id": "i20",
+      "set": "holdout",
+      "expected": false,
+      "question": "What are the two standard delivery times?",
+      "first": "Delivery is at 10 am.",
+      "second": "Delivery is at 11 am."
+    }
+  ]
+}

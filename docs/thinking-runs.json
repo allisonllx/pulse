@@ -1,0 +1,298 @@
+{
+  "batch": "2026-12-22",
+  "model": "qwen3.5:9b",
+  "off": {
+    "wallSeconds": 726.4,
+    "modelDecodeSeconds": 179.39,
+    "tokens": 583,
+    "calls": [
+      {
+        "key": "c7e3b0b26f",
+        "stage": "axes",
+        "seconds": 221.6,
+        "generation": 45.72,
+        "inputTokens": 1062,
+        "tokens": 155,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "f9e7d7c974",
+        "stage": "refine",
+        "seconds": 39.67,
+        "generation": 15.5,
+        "inputTokens": 755,
+        "tokens": 75,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "416eaf0f35",
+        "stage": "judge",
+        "seconds": 45.28,
+        "generation": 11.7,
+        "inputTokens": 496,
+        "tokens": 38,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "64e476b46e",
+        "stage": "refine",
+        "seconds": 101.07,
+        "generation": 24.03,
+        "inputTokens": 885,
+        "tokens": 84,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "b67dbffc60",
+        "stage": "judge",
+        "seconds": 120.02,
+        "generation": 41.38,
+        "inputTokens": 533,
+        "tokens": 110,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "f53d7c74fc",
+        "stage": "refine",
+        "seconds": 88.08,
+        "generation": 18.51,
+        "inputTokens": 888,
+        "tokens": 71,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      },
+      {
+        "key": "bc29b93e0e",
+        "stage": "judge",
+        "seconds": 110.68,
+        "generation": 22.55,
+        "inputTokens": 535,
+        "tokens": 50,
+        "continuationTokens": null,
+        "continuationInput": null,
+        "budget": null,
+        "thinkingObserved": false
+      }
+    ]
+  },
+  "bounded": {
+    "wallSeconds": 3443.05,
+    "modelDecodeSeconds": 624.11,
+    "tokens": 2356,
+    "calls": [
+      {
+        "key": "d2466d5158",
+        "stage": "axes",
+        "seconds": 1166.13,
+        "generation": 89.8,
+        "inputTokens": 1060,
+        "tokens": 394,
+        "continuationTokens": 138,
+        "continuationInput": 1319,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "1ebbc9bb70",
+        "stage": "refine",
+        "seconds": 371.7,
+        "generation": 106.07,
+        "inputTokens": 656,
+        "tokens": 350,
+        "continuationTokens": 94,
+        "continuationInput": 915,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "8f2d57d3d6",
+        "stage": "judge",
+        "seconds": 208.29,
+        "generation": 76.74,
+        "inputTokens": 464,
+        "tokens": 320,
+        "continuationTokens": 64,
+        "continuationInput": 723,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "4e101daf33",
+        "stage": "refine",
+        "seconds": 171.86,
+        "generation": 88.69,
+        "inputTokens": 860,
+        "tokens": 327,
+        "continuationTokens": 71,
+        "continuationInput": 1119,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "9bedbdbfac",
+        "stage": "judge",
+        "seconds": 96.31,
+        "generation": 80.04,
+        "inputTokens": 452,
+        "tokens": 308,
+        "continuationTokens": 52,
+        "continuationInput": 711,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "11d63c31ac",
+        "stage": "refine",
+        "seconds": 805.49,
+        "generation": 107.79,
+        "inputTokens": 765,
+        "tokens": 345,
+        "continuationTokens": 89,
+        "continuationInput": 1024,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "fdc4d69aa0",
+        "stage": "judge",
+        "seconds": 623.27,
+        "generation": 74.98,
+        "inputTokens": 503,
+        "tokens": 312,
+        "continuationTokens": 56,
+        "continuationInput": 762,
+        "budget": 256,
+        "thinkingObserved": true
+      }
+    ]
+  },
+  "paired": {
+    "wallSeconds": 754.47,
+    "modelDecodeSeconds": 249.4,
+    "tokens": 934,
+    "calls": [
+      {
+        "key": "4da97da3cd",
+        "stage": "judge",
+        "seconds": 365.21,
+        "generation": 111.8,
+        "inputTokens": 494,
+        "tokens": 317,
+        "continuationTokens": 61,
+        "continuationInput": 753,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "f1e7cb8d74",
+        "stage": "judge",
+        "seconds": 212.4,
+        "generation": 74.28,
+        "inputTokens": 531,
+        "tokens": 309,
+        "continuationTokens": 53,
+        "continuationInput": 790,
+        "budget": 256,
+        "thinkingObserved": true
+      },
+      {
+        "key": "f758146bbe",
+        "stage": "judge",
+        "seconds": 176.86,
+        "generation": 63.32,
+        "inputTokens": 533,
+        "tokens": 308,
+        "continuationTokens": 52,
+        "continuationInput": 792,
+        "budget": 256,
+        "thinkingObserved": true
+      }
+    ]
+  },
+  "control": {
+    "key": "46970bdd2c",
+    "stage": "judge",
+    "seconds": 396.75,
+    "generation": 100.95,
+    "inputTokens": 240,
+    "tokens": 313,
+    "continuationTokens": 57,
+    "continuationInput": 499,
+    "budget": 256,
+    "thinkingObserved": true
+  },
+  "trials": {
+    "running club": {
+      "inputHash": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+      "off": "unverified evidence span",
+      "on": "unsupported or wrong source",
+      "paired": "unsupported or wrong source",
+      "afterPlanSeconds": 608.837,
+      "retrievalSeconds": 12.664,
+      "sourceKeys": [
+        "SG10.0",
+        "ID0.0"
+      ],
+      "question": "How do running clubs accommodate different fitness levels?"
+    },
+    "blind box": {
+      "inputHash": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+      "off": "unverified evidence span",
+      "on": "unsupported or wrong source",
+      "paired": "unverified evidence span",
+      "afterPlanSeconds": 275.603,
+      "retrievalSeconds": 3.797,
+      "sourceKeys": [
+        "SG15.7",
+        "JP3.0"
+      ],
+      "question": "Can you choose specific blind box figures before purchase?"
+    },
+    "coworking space": {
+      "inputHash": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+      "off": "unsupported or wrong source",
+      "on": "unsupported or wrong source",
+      "paired": "unsupported or wrong source",
+      "afterPlanSeconds": 1434.478,
+      "retrievalSeconds": 1.98,
+      "sourceKeys": [
+        "JP8.0",
+        "SG16.0"
+      ],
+      "question": "Which coworking space offers 24-hour access versus hourly passes?"
+    }
+  },
+  "nativeFailures": [
+    {
+      "stage": "judge",
+      "seconds": 1586.37,
+      "generation": 804.69,
+      "reason": "length",
+      "tokens": 2700
+    },
+    {
+      "stage": "axes",
+      "seconds": 878.96,
+      "generation": 695.55,
+      "reason": "length",
+      "tokens": 2700
+    }
+  ]
+}

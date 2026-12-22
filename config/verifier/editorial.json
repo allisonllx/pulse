@@ -1,0 +1,38 @@
+[
+  {
+    "topic": "running",
+    "question": "Who organises the weekly group runs?",
+    "left": {
+      "id": "SG5",
+      "fact": "Experienced runners lead the ASICS group and runners design its weekly training."
+    },
+    "right": {
+      "id": "KR1",
+      "fact": "Seoul city operates a free running programme on Thursday evenings."
+    }
+  },
+  {
+    "topic": "blindboxes",
+    "question": "What does a collector have to pay to get a blind box?",
+    "left": {
+      "id": "ID8",
+      "fact": "A promotion includes a free blind box with a minimum spend of 40K."
+    },
+    "right": {
+      "id": "KR14",
+      "fact": "A seller lists fully sealed blind boxes for 28k won each."
+    }
+  },
+  {
+    "topic": "coworking",
+    "question": "What kind of drop-in access can someone get for occasional work?",
+    "left": {
+      "id": "JP3",
+      "fact": "Private workspaces can be rented for as little as 15 minutes."
+    },
+    "right": {
+      "id": "TH11",
+      "fact": "A user recommends a 24-hour workspace that is free after registration."
+    }
+  }
+]
