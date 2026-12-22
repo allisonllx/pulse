@@ -1,0 +1,43 @@
+topic,market,location_basis,search,intents,source,review,url
+running,SG,local community,extra,experience,reddit,confirmed,https://www.reddit.com/r/asksingapore/comments/1jlsy5h
+running,SG,place mention,extra,experience | friction,web,confirmed,https://lemon8-app.com/@edwinkyzzz/7521325113359991303?region=sg
+running,SG,local community,extra,experience | friction,reddit,confirmed,https://www.reddit.com/r/asksingapore/comments/1wbjc75
+running,SG,local community,extra,friction,reddit,missed,https://www.reddit.com/r/asksg/comments/1t61ktr
+running,SG,local community,extra,friction,reddit,missed,https://www.reddit.com/r/asksingapore/comments/1icsve8
+blindboxes,SG,place mention,extra,experience,web,confirmed,https://lemon8-app.com/@bbym0616/7480167478220374548?region=sg
+coworking,SG,place mention,extra,experience,web,confirmed,https://coworkingspaces.me/singapore/ca59
+coworking,SG,place mention,extra,experience | workaround,web,missed,https://www.lemon8-app.com/ashmag/7148072231921533441?region=sg
+coworking,SG,place mention,extra,experience,web,confirmed,https://workin.space/en/singapore/singapore/spaces-singapore-spaces-clarke-quay
+coworking,SG,place mention,extra,experience,web,confirmed,https://everydaypeople.sg/how-to-enjoy-the-best-co-working-spaces-in-singapore
+coworking,SG,place mention,extra,friction,web,missed,https://ashley-mo.com/author/ashley
+coworking,SG,place mention,extra,friction,web,confirmed,https://liveyoungandwell.com/reviews/cheap-coworking-space-singapore
+boarding,SG,place mention,extra,experience,web,confirmed,https://petbacker.com/singapore/boarding/singapore/bukit-batok/yukis-boarding-chalet
+boarding,SG,place mention,extra,experience,web,missed,https://petbacker.com/singapore/boarding/singapore/bukit-timah/bees-doggy-adventures-home-based-pet-hotel
+boarding,SG,place mention,extra,experience,web,confirmed,https://www.petbacker.com/singapore/boarding/singapore/bishan/dog-boarding-bishan-home-based-pet-hotel
+boarding,SG,place mention,extra,experience,web,confirmed,https://petbacker.com/singapore/boarding/singapore/serangoon/pet-boarding-serangoon-gardens-home-based-pet-hotel
+furniture,SG,place mention,extra,experience,web,missed,https://undersgsun.com/2019/01/antiques-in-singapore-and-riders-cafe
+coworking,JP,place mention,extra,friction,web,confirmed,https://koesiru.jp/ranking/56
+boarding,JP,place mention,extra,experience,web,confirmed,https://note.com/knowledge_forest/n/nf2384c490b00
+bridal,JP,place mention,extra,experience,web,confirmed,https://tigdress.com/38726
+running,KR,place mention,extra,experience,web,confirmed,https://kimsgotmoney.com/101
+running,KR,place mention,extra,experience,web,confirmed,https://blog.naver.com/ah_dell/223947781164
+coworking,KR,place mention,extra,experience,web,confirmed,https://reviewcreate.tistory.com/7
+coworking,KR,place mention,extra,friction,web,confirmed,https://vanillapresso.com/11
+coworking,KR,place mention,extra,workaround,web,missed,https://blog.naver.com/roomfriends/222950819261?viewType=pc
+furniture,KR,place mention,extra,experience,web,confirmed,https://m.blog.naver.com/goringkerr/223604745812
+furniture,KR,place mention,extra,workaround,web,confirmed,https://interiorcostlab.tistory.com/101
+bridal,KR,place mention,extra,experience,web,confirmed,https://blog.naver.com/thisishannah/224003093400
+bridal,KR,place mention,extra,experience | workaround,web,confirmed,https://m.blog.naver.com/didunuji/223899939922
+running,TH,place mention,extra,experience,web,missed,https://www.facebook.com/saranintaiwan/posts/%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%95%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%A1%E0%B8%A3%E0%B8%A1-running-club-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E-%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%88%E0%B8%AD%E0%B8%A2-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%B2%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87-tin/1109579161167551
+running,TH,place mention,extra,experience,tiktok,missed,https://www.tiktok.com/@bom_ber_boy/video/7553244725474708743
+blindboxes,TH,place mention,extra,experience,web,confirmed,https://th.trip.com/moments/detail/bangkok-191-146850769
+blindboxes,ID,place mention,extra,experience,web,confirmed,https://lemon8-app.com/@nadiani17_/7525300227642655252?region=id
+coworking,ID,place mention,extra,experience,web,confirmed,https://space.creya.co.id/coworking-space/jakarta-barat
+coworking,ID,place mention,extra,experience,web,confirmed,https://coworkingspaces.me/jakarta-indonesia
+running,SG,local community,social,experience,reddit,confirmed,https://www.reddit.com/r/asksingapore/comments/1x3apk1
+running,JP,place mention,social,experience,reddit,confirmed,https://www.reddit.com/r/tokyosocial/comments/1uw3fd9
+bridal,KR,place mention,social,experience,instagram,missed,https://www.instagram.com/reel/Detalh-TssT
+coworking,TH,local community,social,experience,reddit,confirmed,https://www.reddit.com/r/bangkok/comments/16d6v4n
+blindboxes,ID,place mention,social,experience,tiktok,confirmed,https://www.tiktok.com/@kadangjalankadangjajan/video/7565886788640754964
+coworking,ID,local community,social,experience,reddit,confirmed,https://www.reddit.com/r/indonesia/comments/9vgvu6
+furniture,ID,local community,social,experience,reddit,confirmed,https://www.reddit.com/r/indonesia/comments/1dfk5i0

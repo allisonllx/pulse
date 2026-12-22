@@ -1,0 +1,6147 @@
+{
+  "batch": "2026-12-22",
+  "model": "gpt-6-luna",
+  "minimum": {
+    "usefulThreads": 3,
+    "channels": 2
+  },
+  "usage": {
+    "requests": 37,
+    "inputTokens": 123136,
+    "outputTokens": 4821,
+    "apiSeconds": 73.84,
+    "estimatedUSD": 0.017788525
+  },
+  "review": {
+    "baseline": {
+      "n": 50,
+      "reviewUseful": 15,
+      "modelUseful": 12,
+      "bothUseful": 12,
+      "modelOnly": 0,
+      "reviewOnly": 3
+    },
+    "extra": {
+      "n": 50,
+      "reviewUseful": 9,
+      "modelUseful": 7,
+      "bothUseful": 4,
+      "modelOnly": 3,
+      "reviewOnly": 5
+    },
+    "social": {
+      "n": 11,
+      "reviewUseful": 7,
+      "modelUseful": 6,
+      "bothUseful": 6,
+      "modelOnly": 0,
+      "reviewOnly": 1
+    }
+  },
+  "fingerprints": {
+    "baseline": "b6f772e0450fbe499da77ec96f668a0cbb5768931f035e1f16c59c577af2eaa9",
+    "extra": "780c5ae51afa3e3e38efe710caeed788712eee2f8a8a168b67ceb3c7bc0d6396",
+    "social": "db6128364d2087df336ee1cb92eabb58b1a787f6a68355b5f81d2bfc11f15658"
+  },
+  "collection": {
+    "searches": 90,
+    "hits": 892,
+    "qualifiedHits": 267,
+    "distinctCandidates": 244,
+    "commentCalls": 4,
+    "threads_ok": 3,
+    "threads_empty": 1,
+    "rawReplies": 27
+  },
+  "baselineRemoved": {
+    "reply": 41,
+    "nearCopy": 3
+  },
+  "expandedRemoved": {
+    "reply": 3,
+    "nearCopy": 1,
+    "url": 22
+  },
+  "total": {
+    "baseline": {
+      "links": 453,
+      "replies": 326,
+      "consumerThreads": 134,
+      "useful": 74,
+      "usefulParents": 57,
+      "usefulReplies": 62,
+      "replyOnly": 17,
+      "channels": {
+        "reddit": 60,
+        "instagram": 2,
+        "youtube": 6,
+        "tiktok": 5,
+        "web": 1
+      },
+      "sourceTypes": {
+        "editorial": 162,
+        "listing": 94,
+        "promotion": 85,
+        "discussion": 110,
+        "other": 2
+      },
+      "evidenceTypes": {
+        "DC": 57,
+        "DW": 13,
+        "DF": 15
+      }
+    },
+    "extra": {
+      "links": 221,
+      "replies": 24,
+      "consumerThreads": 47,
+      "useful": 40,
+      "usefulParents": 40,
+      "usefulReplies": 2,
+      "replyOnly": 0,
+      "channels": {
+        "reddit": 2,
+        "web": 37,
+        "instagram": 1
+      },
+      "sourceTypes": {
+        "discussion": 45,
+        "editorial": 142,
+        "other": 4,
+        "promotion": 12,
+        "listing": 18
+      },
+      "evidenceTypes": {
+        "DC": 34,
+        "DF": 4,
+        "DW": 2
+      }
+    },
+    "social": {
+      "links": 11,
+      "replies": 87,
+      "consumerThreads": 8,
+      "useful": 6,
+      "usefulParents": 4,
+      "usefulReplies": 27,
+      "replyOnly": 2,
+      "channels": {
+        "reddit": 5,
+        "tiktok": 1
+      },
+      "sourceTypes": {
+        "discussion": 5,
+        "editorial": 4,
+        "promotion": 2
+      },
+      "evidenceTypes": {
+        "DC": 6,
+        "DF": 5,
+        "DW": 1
+      }
+    },
+    "afterWeb": {
+      "links": 674,
+      "replies": 350,
+      "consumerThreads": 181,
+      "useful": 114,
+      "usefulParents": 97,
+      "usefulReplies": 64,
+      "replyOnly": 17,
+      "channels": {
+        "reddit": 62,
+        "instagram": 3,
+        "youtube": 6,
+        "tiktok": 5,
+        "web": 38
+      },
+      "sourceTypes": {
+        "editorial": 304,
+        "listing": 112,
+        "promotion": 97,
+        "discussion": 155,
+        "other": 6
+      },
+      "evidenceTypes": {
+        "DC": 91,
+        "DW": 15,
+        "DF": 19
+      }
+    },
+    "combined": {
+      "links": 685,
+      "replies": 437,
+      "consumerThreads": 189,
+      "useful": 120,
+      "usefulParents": 101,
+      "usefulReplies": 91,
+      "replyOnly": 19,
+      "channels": {
+        "reddit": 67,
+        "instagram": 3,
+        "youtube": 6,
+        "tiktok": 6,
+        "web": 38
+      },
+      "sourceTypes": {
+        "editorial": 308,
+        "listing": 112,
+        "promotion": 99,
+        "discussion": 160,
+        "other": 6
+      },
+      "evidenceTypes": {
+        "DC": 97,
+        "DW": 16,
+        "DF": 24
+      }
+    }
+  },
+  "socialStats": {
+    "searches": 30,
+    "hits": 253,
+    "qualifiedHits": 22,
+    "distinctCandidates": 22,
+    "commentCalls": 10,
+    "threads_ok": 8,
+    "threads_empty": 2,
+    "rawReplies": 94
+  },
+  "socialRemoved": {
+    "reply": 7,
+    "url": 11
+  },
+  "topics": {
+    "running": {
+      "baseline": {
+        "links": 93,
+        "replies": 38,
+        "consumerThreads": 23,
+        "useful": 8,
+        "usefulParents": 6,
+        "usefulReplies": 5,
+        "replyOnly": 2,
+        "channels": {
+          "reddit": 6,
+          "instagram": 1,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "editorial": 56,
+          "listing": 9,
+          "promotion": 8,
+          "discussion": 20
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DW": 3,
+          "DF": 1
+        }
+      },
+      "extra": {
+        "links": 46,
+        "replies": 22,
+        "consumerThreads": 10,
+        "useful": 7,
+        "usefulParents": 7,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 4,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "discussion": 9,
+          "editorial": 33,
+          "other": 1,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 27,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 7,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2
+        }
+      },
+      "afterWeb": {
+        "links": 139,
+        "replies": 60,
+        "consumerThreads": 33,
+        "useful": 15,
+        "usefulParents": 13,
+        "usefulReplies": 7,
+        "replyOnly": 2,
+        "channels": {
+          "reddit": 8,
+          "instagram": 2,
+          "youtube": 1,
+          "web": 4
+        },
+        "sourceTypes": {
+          "editorial": 89,
+          "listing": 9,
+          "promotion": 11,
+          "discussion": 29,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 11,
+          "DW": 3,
+          "DF": 2
+        }
+      },
+      "combined": {
+        "links": 141,
+        "replies": 87,
+        "consumerThreads": 35,
+        "useful": 17,
+        "usefulParents": 14,
+        "usefulReplies": 14,
+        "replyOnly": 3,
+        "channels": {
+          "reddit": 10,
+          "instagram": 2,
+          "youtube": 1,
+          "web": 4
+        },
+        "sourceTypes": {
+          "editorial": 89,
+          "listing": 9,
+          "promotion": 11,
+          "discussion": 31,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 13,
+          "DW": 3,
+          "DF": 4
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 6,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 76
+        },
+        "extra": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 4,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 6,
+          "unreviewed": 76
+        },
+        "combined": {
+          "confirmed": 13,
+          "coverageMet": true,
+          "missed": 6,
+          "unreviewed": 76
+        }
+      }
+    },
+    "blindboxes": {
+      "baseline": {
+        "links": 102,
+        "replies": 66,
+        "consumerThreads": 28,
+        "useful": 21,
+        "usefulParents": 17,
+        "usefulReplies": 11,
+        "replyOnly": 4,
+        "channels": {
+          "tiktok": 3,
+          "reddit": 16,
+          "youtube": 1,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 12,
+          "editorial": 40,
+          "promotion": 25,
+          "discussion": 24,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 18,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "extra": {
+        "links": 21,
+        "replies": 2,
+        "consumerThreads": 5,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 4
+        },
+        "sourceTypes": {
+          "discussion": 4,
+          "editorial": 13,
+          "promotion": 2,
+          "listing": 2
+        },
+        "evidenceTypes": {
+          "DC": 4
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 1,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "afterWeb": {
+        "links": 123,
+        "replies": 68,
+        "consumerThreads": 33,
+        "useful": 25,
+        "usefulParents": 21,
+        "usefulReplies": 11,
+        "replyOnly": 4,
+        "channels": {
+          "tiktok": 3,
+          "reddit": 16,
+          "youtube": 1,
+          "instagram": 1,
+          "web": 4
+        },
+        "sourceTypes": {
+          "listing": 14,
+          "editorial": 53,
+          "promotion": 27,
+          "discussion": 28,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 22,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "combined": {
+        "links": 124,
+        "replies": 69,
+        "consumerThreads": 34,
+        "useful": 26,
+        "usefulParents": 22,
+        "usefulReplies": 11,
+        "replyOnly": 4,
+        "channels": {
+          "tiktok": 4,
+          "reddit": 16,
+          "youtube": 1,
+          "instagram": 1,
+          "web": 4
+        },
+        "sourceTypes": {
+          "listing": 14,
+          "editorial": 53,
+          "promotion": 27,
+          "discussion": 29,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 23,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 18,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 77
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 21,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 77
+        },
+        "combined": {
+          "confirmed": 22,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 77
+        }
+      }
+    },
+    "coworking": {
+      "baseline": {
+        "links": 102,
+        "replies": 31,
+        "consumerThreads": 36,
+        "useful": 18,
+        "usefulParents": 17,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 17,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "listing": 22,
+          "editorial": 25,
+          "promotion": 21,
+          "discussion": 34
+        },
+        "evidenceTypes": {
+          "DC": 16,
+          "DF": 1,
+          "DW": 1
+        }
+      },
+      "extra": {
+        "links": 61,
+        "replies": 0,
+        "consumerThreads": 16,
+        "useful": 15,
+        "usefulParents": 15,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 15
+        },
+        "sourceTypes": {
+          "discussion": 16,
+          "editorial": 36,
+          "listing": 3,
+          "other": 3,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DC": 10,
+          "DF": 3,
+          "DW": 2
+        }
+      },
+      "social": {
+        "links": 3,
+        "replies": 30,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 10,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2
+        }
+      },
+      "afterWeb": {
+        "links": 163,
+        "replies": 31,
+        "consumerThreads": 52,
+        "useful": 33,
+        "usefulParents": 32,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 17,
+          "youtube": 1,
+          "web": 15
+        },
+        "sourceTypes": {
+          "listing": 25,
+          "editorial": 61,
+          "promotion": 24,
+          "discussion": 50,
+          "other": 3
+        },
+        "evidenceTypes": {
+          "DC": 26,
+          "DF": 4,
+          "DW": 3
+        }
+      },
+      "combined": {
+        "links": 166,
+        "replies": 61,
+        "consumerThreads": 54,
+        "useful": 35,
+        "usefulParents": 34,
+        "usefulReplies": 11,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 19,
+          "youtube": 1,
+          "web": 15
+        },
+        "sourceTypes": {
+          "listing": 25,
+          "editorial": 62,
+          "promotion": 24,
+          "discussion": 52,
+          "other": 3
+        },
+        "evidenceTypes": {
+          "DC": 28,
+          "DF": 6,
+          "DW": 3
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 17,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 76
+        },
+        "extra": {
+          "confirmed": 9,
+          "coverageMet": false,
+          "missed": 3,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 26,
+          "coverageMet": true,
+          "missed": 3,
+          "unreviewed": 76
+        },
+        "combined": {
+          "confirmed": 28,
+          "coverageMet": true,
+          "missed": 3,
+          "unreviewed": 76
+        }
+      }
+    },
+    "boarding": {
+      "baseline": {
+        "links": 40,
+        "replies": 49,
+        "consumerThreads": 8,
+        "useful": 4,
+        "usefulParents": 3,
+        "usefulReplies": 11,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "promotion": 10,
+          "listing": 15,
+          "editorial": 12,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DF": 3,
+          "DW": 3,
+          "DC": 2
+        }
+      },
+      "extra": {
+        "links": 36,
+        "replies": 0,
+        "consumerThreads": 5,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 5
+        },
+        "sourceTypes": {
+          "listing": 9,
+          "discussion": 5,
+          "editorial": 19,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DC": 5
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 2,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 2
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 76,
+        "replies": 49,
+        "consumerThreads": 13,
+        "useful": 9,
+        "usefulParents": 8,
+        "usefulReplies": 11,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "tiktok": 1,
+          "web": 5
+        },
+        "sourceTypes": {
+          "promotion": 13,
+          "listing": 24,
+          "editorial": 31,
+          "discussion": 8
+        },
+        "evidenceTypes": {
+          "DF": 3,
+          "DW": 3,
+          "DC": 7
+        }
+      },
+      "combined": {
+        "links": 78,
+        "replies": 51,
+        "consumerThreads": 14,
+        "useful": 9,
+        "usefulParents": 8,
+        "usefulReplies": 11,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "tiktok": 1,
+          "web": 5
+        },
+        "sourceTypes": {
+          "promotion": 13,
+          "listing": 24,
+          "editorial": 33,
+          "discussion": 8
+        },
+        "evidenceTypes": {
+          "DF": 3,
+          "DW": 3,
+          "DC": 7
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 33
+        },
+        "extra": {
+          "confirmed": 4,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 8,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 33
+        },
+        "combined": {
+          "confirmed": 8,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 33
+        }
+      }
+    },
+    "furniture": {
+      "baseline": {
+        "links": 45,
+        "replies": 61,
+        "consumerThreads": 17,
+        "useful": 10,
+        "usefulParents": 6,
+        "usefulReplies": 9,
+        "replyOnly": 4,
+        "channels": {
+          "reddit": 8,
+          "web": 1,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 5,
+          "listing": 11,
+          "editorial": 15,
+          "discussion": 13,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 4,
+          "DC": 5,
+          "DF": 4
+        }
+      },
+      "extra": {
+        "links": 18,
+        "replies": 0,
+        "consumerThreads": 5,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 3
+        },
+        "sourceTypes": {
+          "editorial": 13,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DC": 3
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 20,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 10,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1,
+          "DW": 1
+        }
+      },
+      "afterWeb": {
+        "links": 63,
+        "replies": 61,
+        "consumerThreads": 22,
+        "useful": 13,
+        "usefulParents": 9,
+        "usefulReplies": 9,
+        "replyOnly": 4,
+        "channels": {
+          "reddit": 8,
+          "web": 4,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 5,
+          "listing": 11,
+          "editorial": 28,
+          "discussion": 18,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 4,
+          "DC": 8,
+          "DF": 4
+        }
+      },
+      "combined": {
+        "links": 64,
+        "replies": 81,
+        "consumerThreads": 23,
+        "useful": 14,
+        "usefulParents": 9,
+        "usefulReplies": 19,
+        "replyOnly": 5,
+        "channels": {
+          "reddit": 9,
+          "web": 4,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 5,
+          "listing": 11,
+          "editorial": 29,
+          "discussion": 18,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 5,
+          "DC": 9,
+          "DF": 5
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 8,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 29
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 10,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 29
+        },
+        "combined": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 29
+        }
+      }
+    },
+    "bridal": {
+      "baseline": {
+        "links": 71,
+        "replies": 81,
+        "consumerThreads": 22,
+        "useful": 13,
+        "usefulParents": 8,
+        "usefulReplies": 25,
+        "replyOnly": 5,
+        "channels": {
+          "reddit": 10,
+          "tiktok": 1,
+          "youtube": 2
+        },
+        "sourceTypes": {
+          "listing": 25,
+          "promotion": 16,
+          "discussion": 16,
+          "editorial": 14
+        },
+        "evidenceTypes": {
+          "DC": 11,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "extra": {
+        "links": 39,
+        "replies": 0,
+        "consumerThreads": 6,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 6
+        },
+        "sourceTypes": {
+          "discussion": 6,
+          "editorial": 28,
+          "listing": 4,
+          "promotion": 1
+        },
+        "evidenceTypes": {
+          "DC": 6
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 7,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "promotion": 2
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 110,
+        "replies": 81,
+        "consumerThreads": 28,
+        "useful": 19,
+        "usefulParents": 14,
+        "usefulReplies": 25,
+        "replyOnly": 5,
+        "channels": {
+          "reddit": 10,
+          "tiktok": 1,
+          "youtube": 2,
+          "web": 6
+        },
+        "sourceTypes": {
+          "listing": 29,
+          "promotion": 17,
+          "discussion": 22,
+          "editorial": 42
+        },
+        "evidenceTypes": {
+          "DC": 17,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "combined": {
+        "links": 112,
+        "replies": 88,
+        "consumerThreads": 29,
+        "useful": 19,
+        "usefulParents": 14,
+        "usefulReplies": 25,
+        "replyOnly": 5,
+        "channels": {
+          "reddit": 10,
+          "tiktok": 1,
+          "youtube": 2,
+          "web": 6
+        },
+        "sourceTypes": {
+          "listing": 29,
+          "promotion": 19,
+          "discussion": 22,
+          "editorial": 42
+        },
+        "evidenceTypes": {
+          "DC": 17,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 8,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 50
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 50
+        },
+        "combined": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 50
+        }
+      }
+    }
+  },
+  "markets": {
+    "SG": {
+      "baseline": {
+        "links": 98,
+        "replies": 73,
+        "consumerThreads": 27,
+        "useful": 13,
+        "usefulParents": 10,
+        "usefulReplies": 8,
+        "replyOnly": 3,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 11
+        },
+        "sourceTypes": {
+          "editorial": 33,
+          "listing": 26,
+          "promotion": 15,
+          "discussion": 24
+        },
+        "evidenceTypes": {
+          "DC": 8,
+          "DF": 4,
+          "DW": 3
+        }
+      },
+      "extra": {
+        "links": 83,
+        "replies": 6,
+        "consumerThreads": 20,
+        "useful": 15,
+        "usefulParents": 15,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 13
+        },
+        "sourceTypes": {
+          "discussion": 19,
+          "editorial": 52,
+          "other": 2,
+          "promotion": 2,
+          "listing": 8
+        },
+        "evidenceTypes": {
+          "DC": 12,
+          "DF": 2,
+          "DW": 1
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 20,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 5,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 181,
+        "replies": 79,
+        "consumerThreads": 47,
+        "useful": 28,
+        "usefulParents": 25,
+        "usefulReplies": 10,
+        "replyOnly": 3,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 13,
+          "web": 13
+        },
+        "sourceTypes": {
+          "editorial": 85,
+          "listing": 34,
+          "promotion": 17,
+          "discussion": 43,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DC": 20,
+          "DF": 6,
+          "DW": 4
+        }
+      },
+      "combined": {
+        "links": 183,
+        "replies": 99,
+        "consumerThreads": 48,
+        "useful": 29,
+        "usefulParents": 25,
+        "usefulReplies": 15,
+        "replyOnly": 4,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 14,
+          "web": 13
+        },
+        "sourceTypes": {
+          "editorial": 86,
+          "listing": 34,
+          "promotion": 17,
+          "discussion": 44,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DC": 21,
+          "DF": 7,
+          "DW": 4
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 76
+        },
+        "extra": {
+          "confirmed": 11,
+          "coverageMet": true,
+          "missed": 6,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 22,
+          "coverageMet": true,
+          "missed": 7,
+          "unreviewed": 76
+        },
+        "combined": {
+          "confirmed": 23,
+          "coverageMet": true,
+          "missed": 7,
+          "unreviewed": 76
+        }
+      }
+    },
+    "JP": {
+      "baseline": {
+        "links": 108,
+        "replies": 96,
+        "consumerThreads": 30,
+        "useful": 18,
+        "usefulParents": 11,
+        "usefulReplies": 26,
+        "replyOnly": 7,
+        "channels": {
+          "reddit": 15,
+          "tiktok": 2,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "editorial": 36,
+          "listing": 24,
+          "discussion": 24,
+          "promotion": 23,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 16,
+          "DW": 3,
+          "DF": 2
+        }
+      },
+      "extra": {
+        "links": 37,
+        "replies": 0,
+        "consumerThreads": 5,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 5
+        },
+        "sourceTypes": {
+          "promotion": 7,
+          "editorial": 21,
+          "other": 1,
+          "listing": 3,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DC": 5
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 7,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 145,
+        "replies": 96,
+        "consumerThreads": 35,
+        "useful": 23,
+        "usefulParents": 16,
+        "usefulReplies": 26,
+        "replyOnly": 7,
+        "channels": {
+          "reddit": 15,
+          "tiktok": 2,
+          "youtube": 1,
+          "web": 5
+        },
+        "sourceTypes": {
+          "editorial": 57,
+          "listing": 27,
+          "discussion": 29,
+          "promotion": 30,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DC": 21,
+          "DW": 3,
+          "DF": 2
+        }
+      },
+      "combined": {
+        "links": 146,
+        "replies": 103,
+        "consumerThreads": 36,
+        "useful": 24,
+        "usefulParents": 17,
+        "usefulReplies": 28,
+        "replyOnly": 7,
+        "channels": {
+          "reddit": 16,
+          "tiktok": 2,
+          "youtube": 1,
+          "web": 5
+        },
+        "sourceTypes": {
+          "editorial": 57,
+          "listing": 27,
+          "discussion": 30,
+          "promotion": 30,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DC": 22,
+          "DW": 3,
+          "DF": 3
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 14,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 83
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 17,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 83
+        },
+        "combined": {
+          "confirmed": 18,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 83
+        }
+      }
+    },
+    "KR": {
+      "baseline": {
+        "links": 92,
+        "replies": 41,
+        "consumerThreads": 29,
+        "useful": 18,
+        "usefulParents": 17,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 15,
+          "youtube": 1,
+          "web": 1,
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "listing": 15,
+          "editorial": 35,
+          "promotion": 17,
+          "discussion": 25
+        },
+        "evidenceTypes": {
+          "DC": 13,
+          "DF": 4,
+          "DW": 3
+        }
+      },
+      "extra": {
+        "links": 36,
+        "replies": 0,
+        "consumerThreads": 10,
+        "useful": 10,
+        "usefulParents": 10,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 9,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "editorial": 26,
+          "discussion": 10
+        },
+        "evidenceTypes": {
+          "DC": 10
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "promotion": 1
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 128,
+        "replies": 41,
+        "consumerThreads": 39,
+        "useful": 28,
+        "usefulParents": 27,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 15,
+          "youtube": 1,
+          "web": 10,
+          "tiktok": 1,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 15,
+          "editorial": 61,
+          "promotion": 17,
+          "discussion": 35
+        },
+        "evidenceTypes": {
+          "DC": 23,
+          "DF": 4,
+          "DW": 3
+        }
+      },
+      "combined": {
+        "links": 129,
+        "replies": 41,
+        "consumerThreads": 39,
+        "useful": 28,
+        "usefulParents": 27,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 15,
+          "youtube": 1,
+          "web": 10,
+          "tiktok": 1,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 15,
+          "editorial": 61,
+          "promotion": 18,
+          "discussion": 35
+        },
+        "evidenceTypes": {
+          "DC": 23,
+          "DF": 4,
+          "DW": 3
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 16,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 66
+        },
+        "extra": {
+          "confirmed": 8,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 24,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 66
+        },
+        "combined": {
+          "confirmed": 24,
+          "coverageMet": true,
+          "missed": 3,
+          "unreviewed": 66
+        }
+      }
+    },
+    "TH": {
+      "baseline": {
+        "links": 69,
+        "replies": 57,
+        "consumerThreads": 31,
+        "useful": 17,
+        "usefulParents": 15,
+        "usefulReplies": 10,
+        "replyOnly": 2,
+        "channels": {
+          "instagram": 1,
+          "reddit": 14,
+          "youtube": 2
+        },
+        "sourceTypes": {
+          "editorial": 20,
+          "promotion": 15,
+          "discussion": 27,
+          "listing": 7
+        },
+        "evidenceTypes": {
+          "DC": 14,
+          "DW": 3,
+          "DF": 2
+        }
+      },
+      "extra": {
+        "links": 26,
+        "replies": 18,
+        "consumerThreads": 4,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "editorial": 17,
+          "listing": 4,
+          "discussion": 3,
+          "promotion": 2
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 26,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 7,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "promotion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 95,
+        "replies": 75,
+        "consumerThreads": 35,
+        "useful": 19,
+        "usefulParents": 17,
+        "usefulReplies": 10,
+        "replyOnly": 2,
+        "channels": {
+          "instagram": 1,
+          "reddit": 14,
+          "youtube": 2,
+          "web": 2
+        },
+        "sourceTypes": {
+          "editorial": 37,
+          "promotion": 17,
+          "discussion": 30,
+          "listing": 11
+        },
+        "evidenceTypes": {
+          "DC": 15,
+          "DW": 3,
+          "DF": 3
+        }
+      },
+      "combined": {
+        "links": 97,
+        "replies": 101,
+        "consumerThreads": 37,
+        "useful": 20,
+        "usefulParents": 18,
+        "usefulReplies": 17,
+        "replyOnly": 2,
+        "channels": {
+          "instagram": 1,
+          "reddit": 15,
+          "youtube": 2,
+          "web": 2
+        },
+        "sourceTypes": {
+          "editorial": 37,
+          "promotion": 18,
+          "discussion": 31,
+          "listing": 11
+        },
+        "evidenceTypes": {
+          "DC": 16,
+          "DW": 3,
+          "DF": 4
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 13,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 43
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 2,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 14,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 43
+        },
+        "combined": {
+          "confirmed": 15,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 43
+        }
+      }
+    },
+    "ID": {
+      "baseline": {
+        "links": 86,
+        "replies": 59,
+        "consumerThreads": 17,
+        "useful": 8,
+        "usefulParents": 4,
+        "usefulReplies": 12,
+        "replyOnly": 4,
+        "channels": {
+          "reddit": 5,
+          "youtube": 2,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 22,
+          "editorial": 38,
+          "promotion": 15,
+          "discussion": 10,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DF": 3,
+          "DC": 6
+        }
+      },
+      "extra": {
+        "links": 39,
+        "replies": 0,
+        "consumerThreads": 8,
+        "useful": 8,
+        "usefulParents": 8,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 8
+        },
+        "sourceTypes": {
+          "editorial": 26,
+          "discussion": 8,
+          "promotion": 1,
+          "other": 1,
+          "listing": 3
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DW": 1,
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 5,
+        "replies": 34,
+        "consumerThreads": 4,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 13,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "editorial": 3
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 2,
+          "DW": 1
+        }
+      },
+      "afterWeb": {
+        "links": 125,
+        "replies": 59,
+        "consumerThreads": 25,
+        "useful": 16,
+        "usefulParents": 12,
+        "usefulReplies": 12,
+        "replyOnly": 4,
+        "channels": {
+          "reddit": 5,
+          "youtube": 2,
+          "instagram": 1,
+          "web": 8
+        },
+        "sourceTypes": {
+          "listing": 25,
+          "editorial": 64,
+          "promotion": 16,
+          "discussion": 18,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DW": 2,
+          "DF": 4,
+          "DC": 12
+        }
+      },
+      "combined": {
+        "links": 130,
+        "replies": 93,
+        "consumerThreads": 29,
+        "useful": 19,
+        "usefulParents": 14,
+        "usefulReplies": 25,
+        "replyOnly": 5,
+        "channels": {
+          "reddit": 7,
+          "youtube": 2,
+          "instagram": 1,
+          "web": 8,
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "listing": 25,
+          "editorial": 67,
+          "promotion": 16,
+          "discussion": 20,
+          "other": 2
+        },
+        "evidenceTypes": {
+          "DW": 3,
+          "DF": 6,
+          "DC": 15
+        }
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 7,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 73
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 10,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 73
+        },
+        "combined": {
+          "confirmed": 13,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 73
+        }
+      }
+    }
+  },
+  "intents": {
+    "experience": {
+      "inclusive": {
+        "links": 82,
+        "replies": 24,
+        "consumerThreads": 35,
+        "useful": 31,
+        "usefulParents": 31,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 29
+        },
+        "sourceTypes": {
+          "discussion": 33,
+          "editorial": 30,
+          "other": 2,
+          "promotion": 4,
+          "listing": 13
+        },
+        "evidenceTypes": {
+          "DC": 28,
+          "DF": 2,
+          "DW": 1
+        }
+      },
+      "exclusive": {
+        "links": 73,
+        "replies": 24,
+        "consumerThreads": 32,
+        "useful": 28,
+        "usefulParents": 28,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1,
+          "web": 27
+        },
+        "sourceTypes": {
+          "discussion": 30,
+          "editorial": 25,
+          "other": 2,
+          "promotion": 4,
+          "listing": 12
+        },
+        "evidenceTypes": {
+          "DC": 26,
+          "DF": 1,
+          "DW": 1
+        }
+      },
+      "reviewedUseful": 27
+    },
+    "friction": {
+      "inclusive": {
+        "links": 68,
+        "replies": 0,
+        "consumerThreads": 13,
+        "useful": 10,
+        "usefulParents": 10,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 8,
+          "reddit": 1,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "discussion": 13,
+          "editorial": 46,
+          "other": 2,
+          "promotion": 6,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DF": 3,
+          "DW": 1
+        }
+      },
+      "exclusive": {
+        "links": 50,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 4,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "discussion": 7,
+          "editorial": 35,
+          "other": 2,
+          "promotion": 6
+        },
+        "evidenceTypes": {
+          "DC": 5
+        }
+      },
+      "reviewedUseful": 8
+    },
+    "workaround": {
+      "inclusive": {
+        "links": 91,
+        "replies": 0,
+        "consumerThreads": 6,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 5
+        },
+        "sourceTypes": {
+          "editorial": 78,
+          "listing": 5,
+          "promotion": 2,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2,
+          "DW": 1
+        }
+      },
+      "exclusive": {
+        "links": 78,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "editorial": 70,
+          "listing": 5,
+          "promotion": 2,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "reviewedUseful": 4
+    }
+  },
+  "cells": {
+    "running-SG": {
+      "baseline": {
+        "links": 14,
+        "replies": 5,
+        "consumerThreads": 4,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 8,
+          "listing": 1,
+          "promotion": 1,
+          "discussion": 4
+        },
+        "evidenceTypes": {},
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 14,
+        "replies": 4,
+        "consumerThreads": 5,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 1
+        },
+        "sourceTypes": {
+          "discussion": 5,
+          "editorial": 8,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 20,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 5,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 28,
+        "replies": 9,
+        "consumerThreads": 9,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 1
+        },
+        "sourceTypes": {
+          "editorial": 16,
+          "listing": 1,
+          "promotion": 1,
+          "discussion": 9,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 29,
+        "replies": 29,
+        "consumerThreads": 10,
+        "useful": 4,
+        "usefulParents": 3,
+        "usefulReplies": 7,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "web": 1
+        },
+        "sourceTypes": {
+          "editorial": 16,
+          "listing": 1,
+          "promotion": 1,
+          "discussion": 10,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 2
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 13
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 3,
+          "unreviewed": 13
+        },
+        "combined": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 3,
+          "unreviewed": 13
+        }
+      }
+    },
+    "running-JP": {
+      "baseline": {
+        "links": 18,
+        "replies": 11,
+        "consumerThreads": 3,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 3,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "editorial": 14,
+          "listing": 2,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 8,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "promotion": 3,
+          "editorial": 5
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 1,
+        "replies": 7,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 26,
+        "replies": 11,
+        "consumerThreads": 3,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 3,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "editorial": 19,
+          "listing": 2,
+          "discussion": 2,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 27,
+        "replies": 18,
+        "consumerThreads": 4,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 5,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "editorial": 19,
+          "listing": 2,
+          "discussion": 3,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 16
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 16
+        },
+        "combined": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 16
+        }
+      }
+    },
+    "running-KR": {
+      "baseline": {
+        "links": 24,
+        "replies": 0,
+        "consumerThreads": 4,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 4,
+          "editorial": 13,
+          "promotion": 3,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 2
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 11,
+        "replies": 0,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "editorial": 8,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DC": 3
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 35,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 2,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 4,
+          "editorial": 21,
+          "promotion": 3,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 35,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 2,
+          "web": 2,
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "listing": 4,
+          "editorial": 21,
+          "promotion": 3,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 20
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 20
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 20
+        }
+      }
+    },
+    "running-TH": {
+      "baseline": {
+        "links": 17,
+        "replies": 14,
+        "consumerThreads": 7,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 1,
+        "replyOnly": 0,
+        "channels": {
+          "instagram": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "editorial": 8,
+          "promotion": 3,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "extra": {
+        "links": 7,
+        "replies": 18,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 7
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 24,
+        "replies": 32,
+        "consumerThreads": 8,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 1,
+        "replyOnly": 0,
+        "channels": {
+          "instagram": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "editorial": 15,
+          "promotion": 3,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 24,
+        "replies": 32,
+        "consumerThreads": 8,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 1,
+        "replyOnly": 0,
+        "channels": {
+          "instagram": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "editorial": 15,
+          "promotion": 3,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 11
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 2,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 11
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 11
+        }
+      }
+    },
+    "running-ID": {
+      "baseline": {
+        "links": 20,
+        "replies": 8,
+        "consumerThreads": 5,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 13,
+          "promotion": 1,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 6,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "editorial": 5,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 26,
+        "replies": 8,
+        "consumerThreads": 6,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1,
+          "youtube": 1,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 18,
+          "promotion": 1,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DF": 1,
+          "DC": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 26,
+        "replies": 8,
+        "consumerThreads": 6,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1,
+          "youtube": 1,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 18,
+          "promotion": 1,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DF": 1,
+          "DC": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 16
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 16
+        },
+        "combined": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 16
+        }
+      }
+    },
+    "blindboxes-SG": {
+      "baseline": {
+        "links": 24,
+        "replies": 25,
+        "consumerThreads": 5,
+        "useful": 4,
+        "usefulParents": 2,
+        "usefulReplies": 4,
+        "replyOnly": 2,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 4,
+          "editorial": 11,
+          "promotion": 6,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "extra": {
+        "links": 9,
+        "replies": 2,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "editorial": 6,
+          "promotion": 1,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 33,
+        "replies": 27,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 3,
+        "usefulReplies": 4,
+        "replyOnly": 2,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 2,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 5,
+          "editorial": 17,
+          "promotion": 7,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 33,
+        "replies": 27,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 3,
+        "usefulReplies": 4,
+        "replyOnly": 2,
+        "channels": {
+          "tiktok": 2,
+          "reddit": 2,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 5,
+          "editorial": 17,
+          "promotion": 7,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 2,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        },
+        "combined": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        }
+      }
+    },
+    "blindboxes-JP": {
+      "baseline": {
+        "links": 24,
+        "replies": 20,
+        "consumerThreads": 8,
+        "useful": 5,
+        "usefulParents": 4,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 3,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "editorial": 10,
+          "listing": 1,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "extra": {
+        "links": 1,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 25,
+        "replies": 20,
+        "consumerThreads": 8,
+        "useful": 5,
+        "usefulParents": 4,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 3,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "editorial": 11,
+          "listing": 1,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 25,
+        "replies": 20,
+        "consumerThreads": 8,
+        "useful": 5,
+        "usefulParents": 4,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 3,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "editorial": 11,
+          "listing": 1,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 18
+        }
+      }
+    },
+    "blindboxes-KR": {
+      "baseline": {
+        "links": 22,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 6
+        },
+        "sourceTypes": {
+          "editorial": 8,
+          "promotion": 6,
+          "discussion": 7,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 22,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 6
+        },
+        "sourceTypes": {
+          "editorial": 8,
+          "promotion": 6,
+          "discussion": 7,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 22,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 6
+        },
+        "sourceTypes": {
+          "editorial": 8,
+          "promotion": 6,
+          "discussion": 7,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 6,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 15
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 6,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 15
+        },
+        "combined": {
+          "confirmed": 6,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 15
+        }
+      }
+    },
+    "blindboxes-TH": {
+      "baseline": {
+        "links": 12,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 5
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "editorial": 3,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 6,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 1,
+          "editorial": 4,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 18,
+        "replies": 0,
+        "consumerThreads": 8,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 5,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "editorial": 7,
+          "discussion": 8,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 6
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 18,
+        "replies": 0,
+        "consumerThreads": 8,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 5,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "editorial": 7,
+          "discussion": 8,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 6
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 4,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 7
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 7
+        },
+        "combined": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 7
+        }
+      }
+    },
+    "blindboxes-ID": {
+      "baseline": {
+        "links": 20,
+        "replies": 21,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "instagram": 1
+        },
+        "sourceTypes": {
+          "promotion": 5,
+          "listing": 6,
+          "editorial": 8,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 5,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "editorial": 2,
+          "promotion": 1
+        },
+        "evidenceTypes": {
+          "DC": 2
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 1,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "afterWeb": {
+        "links": 25,
+        "replies": 21,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "instagram": 1,
+          "web": 2
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "listing": 6,
+          "editorial": 10,
+          "other": 1,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DC": 3
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 26,
+        "replies": 22,
+        "consumerThreads": 4,
+        "useful": 4,
+        "usefulParents": 3,
+        "usefulReplies": 6,
+        "replyOnly": 1,
+        "channels": {
+          "instagram": 1,
+          "web": 2,
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "listing": 6,
+          "editorial": 10,
+          "other": 1,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DC": 4
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 19
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 19
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 19
+        }
+      }
+    },
+    "coworking-SG": {
+      "baseline": {
+        "links": 22,
+        "replies": 7,
+        "consumerThreads": 6,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3
+        },
+        "sourceTypes": {
+          "listing": 9,
+          "editorial": 5,
+          "promotion": 2,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 3
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 21,
+        "replies": 0,
+        "consumerThreads": 6,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 6
+        },
+        "sourceTypes": {
+          "discussion": 6,
+          "editorial": 13,
+          "listing": 1,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 4,
+          "DF": 1,
+          "DW": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 43,
+        "replies": 7,
+        "consumerThreads": 12,
+        "useful": 9,
+        "usefulParents": 8,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "web": 6
+        },
+        "sourceTypes": {
+          "listing": 10,
+          "editorial": 18,
+          "promotion": 2,
+          "discussion": 12,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 7,
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 43,
+        "replies": 7,
+        "consumerThreads": 12,
+        "useful": 9,
+        "usefulParents": 8,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 3,
+          "web": 6
+        },
+        "sourceTypes": {
+          "listing": 10,
+          "editorial": 18,
+          "promotion": 2,
+          "discussion": 12,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 7,
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 18
+        },
+        "extra": {
+          "confirmed": 4,
+          "coverageMet": false,
+          "missed": 2,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 7,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 18
+        },
+        "combined": {
+          "confirmed": 7,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 18
+        }
+      }
+    },
+    "coworking-JP": {
+      "baseline": {
+        "links": 22,
+        "replies": 4,
+        "consumerThreads": 8,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4
+        },
+        "sourceTypes": {
+          "listing": 7,
+          "editorial": 3,
+          "promotion": 5,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 4
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 8,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "other": 1,
+          "listing": 1,
+          "editorial": 4,
+          "promotion": 1,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 30,
+        "replies": 4,
+        "consumerThreads": 9,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 8,
+          "editorial": 7,
+          "promotion": 6,
+          "discussion": 8,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 30,
+        "replies": 4,
+        "consumerThreads": 9,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 8,
+          "editorial": 7,
+          "promotion": 6,
+          "discussion": 8,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 5
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 4,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 17
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 17
+        },
+        "combined": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 17
+        }
+      }
+    },
+    "coworking-KR": {
+      "baseline": {
+        "links": 22,
+        "replies": 20,
+        "consumerThreads": 9,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 3,
+          "youtube": 1
+        },
+        "sourceTypes": {
+          "editorial": 9,
+          "listing": 2,
+          "promotion": 3,
+          "discussion": 8
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "extra": {
+        "links": 12,
+        "replies": 0,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 3
+        },
+        "sourceTypes": {
+          "discussion": 3,
+          "editorial": 9
+        },
+        "evidenceTypes": {
+          "DC": 3
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 34,
+        "replies": 20,
+        "consumerThreads": 12,
+        "useful": 7,
+        "usefulParents": 7,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 3,
+          "youtube": 1,
+          "web": 3
+        },
+        "sourceTypes": {
+          "editorial": 18,
+          "listing": 2,
+          "promotion": 3,
+          "discussion": 11
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 34,
+        "replies": 20,
+        "consumerThreads": 12,
+        "useful": 7,
+        "usefulParents": 7,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 3,
+          "youtube": 1,
+          "web": 3
+        },
+        "sourceTypes": {
+          "editorial": 18,
+          "listing": 2,
+          "promotion": 3,
+          "discussion": 11
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 17
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 6,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 17
+        },
+        "combined": {
+          "confirmed": 6,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 17
+        }
+      }
+    },
+    "coworking-TH": {
+      "baseline": {
+        "links": 16,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4
+        },
+        "sourceTypes": {
+          "promotion": 4,
+          "editorial": 5,
+          "discussion": 7
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 7,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 1,
+          "editorial": 2,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 19,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 7,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 23,
+        "replies": 0,
+        "consumerThreads": 9,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "editorial": 7,
+          "discussion": 9,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 24,
+        "replies": 19,
+        "consumerThreads": 10,
+        "useful": 6,
+        "usefulParents": 6,
+        "usefulReplies": 7,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 5,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 6,
+          "editorial": 7,
+          "discussion": 10,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 4,
+          "DW": 1,
+          "DF": 2
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        },
+        "combined": {
+          "confirmed": 4,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        }
+      }
+    },
+    "coworking-ID": {
+      "baseline": {
+        "links": 20,
+        "replies": 0,
+        "consumerThreads": 6,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 3
+        },
+        "sourceTypes": {
+          "promotion": 7,
+          "listing": 4,
+          "editorial": 3,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DC": 3
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 13,
+        "replies": 0,
+        "consumerThreads": 4,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 4
+        },
+        "sourceTypes": {
+          "discussion": 4,
+          "editorial": 8,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DW": 1,
+          "DF": 1
+        }
+      },
+      "social": {
+        "links": 2,
+        "replies": 11,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 3,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1
+        }
+      },
+      "afterWeb": {
+        "links": 33,
+        "replies": 0,
+        "consumerThreads": 10,
+        "useful": 7,
+        "usefulParents": 7,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 3,
+          "web": 4
+        },
+        "sourceTypes": {
+          "promotion": 7,
+          "listing": 4,
+          "editorial": 11,
+          "discussion": 10,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 35,
+        "replies": 11,
+        "consumerThreads": 11,
+        "useful": 8,
+        "usefulParents": 8,
+        "usefulReplies": 3,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 4
+        },
+        "sourceTypes": {
+          "promotion": 7,
+          "listing": 4,
+          "editorial": 12,
+          "discussion": 11,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DC": 6,
+          "DW": 1,
+          "DF": 2
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 15
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 15
+        },
+        "combined": {
+          "confirmed": 6,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 15
+        }
+      }
+    },
+    "boarding-SG": {
+      "baseline": {
+        "links": 6,
+        "replies": 16,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 3,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "promotion": 1,
+          "listing": 2,
+          "editorial": 2,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 17,
+        "replies": 0,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 3
+        },
+        "sourceTypes": {
+          "listing": 5,
+          "discussion": 3,
+          "editorial": 8,
+          "promotion": 1
+        },
+        "evidenceTypes": {
+          "DC": 3
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 23,
+        "replies": 16,
+        "consumerThreads": 4,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 3,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1,
+          "web": 3
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 7,
+          "editorial": 10,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DW": 1,
+          "DC": 3
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 24,
+        "replies": 16,
+        "consumerThreads": 4,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 3,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1,
+          "web": 3
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 7,
+          "editorial": 11,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DW": 1,
+          "DC": 3
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 5
+        },
+        "extra": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 5
+        },
+        "combined": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 5
+        }
+      }
+    },
+    "boarding-JP": {
+      "baseline": {
+        "links": 14,
+        "replies": 9,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1
+        },
+        "sourceTypes": {
+          "listing": 4,
+          "editorial": 3,
+          "promotion": 7
+        },
+        "evidenceTypes": {
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 11,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "discussion": 2,
+          "listing": 2,
+          "editorial": 5
+        },
+        "evidenceTypes": {
+          "DC": 2
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 25,
+        "replies": 9,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "web": 2
+        },
+        "sourceTypes": {
+          "listing": 6,
+          "editorial": 8,
+          "promotion": 9,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DC": 2
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 25,
+        "replies": 9,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 2,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "web": 2
+        },
+        "sourceTypes": {
+          "listing": 6,
+          "editorial": 8,
+          "promotion": 9,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DC": 2
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 12
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 12
+        },
+        "combined": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 12
+        }
+      }
+    },
+    "boarding-KR": {
+      "baseline": {
+        "links": 2,
+        "replies": 7,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 5,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "promotion": 1,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 2,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 2
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 4,
+        "replies": 7,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 5,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "promotion": 1,
+          "discussion": 1,
+          "editorial": 2
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 4,
+        "replies": 7,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 5,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "promotion": 1,
+          "discussion": 1,
+          "editorial": 2
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 1
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 1
+        },
+        "combined": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 1
+        }
+      }
+    },
+    "boarding-TH": {
+      "baseline": {
+        "links": 6,
+        "replies": 15,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 1,
+          "promotion": 1,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 6,
+        "replies": 15,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 1,
+          "promotion": 1,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 6,
+        "replies": 15,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 2,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 1,
+          "promotion": 1,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 4
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 4
+        },
+        "combined": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 4
+        }
+      }
+    },
+    "boarding-ID": {
+      "baseline": {
+        "links": 12,
+        "replies": 2,
+        "consumerThreads": 2,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "listing": 6,
+          "editorial": 6
+        },
+        "evidenceTypes": {},
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 6,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 4
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 1,
+        "replies": 2,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 18,
+        "replies": 2,
+        "consumerThreads": 2,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "listing": 8,
+          "editorial": 10
+        },
+        "evidenceTypes": {},
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 19,
+        "replies": 4,
+        "consumerThreads": 3,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "listing": 8,
+          "editorial": 11
+        },
+        "evidenceTypes": {},
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 11
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 11
+        },
+        "combined": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 11
+        }
+      }
+    },
+    "furniture-SG": {
+      "baseline": {
+        "links": 13,
+        "replies": 20,
+        "consumerThreads": 4,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 2,
+          "editorial": 6,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DW": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 10,
+        "replies": 0,
+        "consumerThreads": 3,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "editorial": 7,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 23,
+        "replies": 20,
+        "consumerThreads": 7,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 2,
+          "editorial": 13,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 23,
+        "replies": 20,
+        "consumerThreads": 7,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 1,
+          "web": 1
+        },
+        "sourceTypes": {
+          "promotion": 2,
+          "listing": 2,
+          "editorial": 13,
+          "discussion": 6
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 9
+        },
+        "combined": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 9
+        }
+      }
+    },
+    "furniture-JP": {
+      "baseline": {
+        "links": 12,
+        "replies": 8,
+        "consumerThreads": 5,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 2,
+          "promotion": 1,
+          "discussion": 5,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 12,
+        "replies": 8,
+        "consumerThreads": 5,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 2,
+          "promotion": 1,
+          "discussion": 5,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 12,
+        "replies": 8,
+        "consumerThreads": 5,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 2,
+          "promotion": 1,
+          "discussion": 5,
+          "other": 1
+        },
+        "evidenceTypes": {
+          "DW": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 8
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 8
+        },
+        "combined": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 8
+        }
+      }
+    },
+    "furniture-KR": {
+      "baseline": {
+        "links": 7,
+        "replies": 2,
+        "consumerThreads": 4,
+        "useful": 3,
+        "usefulParents": 3,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "discussion": 3,
+          "promotion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DW": 2
+        },
+        "coverageMet": true
+      },
+      "extra": {
+        "links": 5,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "editorial": 3
+        },
+        "evidenceTypes": {
+          "DC": 2
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 12,
+        "replies": 2,
+        "consumerThreads": 6,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 3,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "discussion": 5,
+          "promotion": 1,
+          "editorial": 3
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DW": 2
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 12,
+        "replies": 2,
+        "consumerThreads": 6,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 3,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "discussion": 5,
+          "promotion": 1,
+          "editorial": 3
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DW": 2
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 3
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 3
+        },
+        "combined": {
+          "confirmed": 5,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 3
+        }
+      }
+    },
+    "furniture-TH": {
+      "baseline": {
+        "links": 5,
+        "replies": 6,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 3,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 1,
+          "editorial": 1,
+          "promotion": 1,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 2,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 1,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 6,
+        "replies": 6,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 3,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 1,
+          "editorial": 2,
+          "promotion": 1,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 2,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 6,
+        "replies": 6,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 3,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 1,
+          "editorial": 2,
+          "promotion": 1,
+          "discussion": 2
+        },
+        "evidenceTypes": {
+          "DF": 2,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 3
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 3
+        },
+        "combined": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 3
+        }
+      }
+    },
+    "furniture-ID": {
+      "baseline": {
+        "links": 8,
+        "replies": 25,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 0,
+        "usefulReplies": 5,
+        "replyOnly": 2,
+        "channels": {
+          "youtube": 1,
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 6
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 2,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 2
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 1,
+        "replies": 20,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 0,
+        "usefulReplies": 10,
+        "replyOnly": 1,
+        "channels": {
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 1,
+          "DF": 1,
+          "DW": 1
+        }
+      },
+      "afterWeb": {
+        "links": 10,
+        "replies": 25,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 0,
+        "usefulReplies": 5,
+        "replyOnly": 2,
+        "channels": {
+          "youtube": 1,
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 8
+        },
+        "evidenceTypes": {
+          "DC": 2,
+          "DF": 2
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 11,
+        "replies": 45,
+        "consumerThreads": 3,
+        "useful": 3,
+        "usefulParents": 0,
+        "usefulReplies": 15,
+        "replyOnly": 3,
+        "channels": {
+          "youtube": 1,
+          "reddit": 2
+        },
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 9
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 3,
+          "DW": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 6
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 6
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 6
+        }
+      }
+    },
+    "bridal-SG": {
+      "baseline": {
+        "links": 19,
+        "replies": 0,
+        "consumerThreads": 7,
+        "useful": 4,
+        "usefulParents": 4,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4
+        },
+        "sourceTypes": {
+          "listing": 8,
+          "promotion": 3,
+          "discussion": 7,
+          "editorial": 1
+        },
+        "evidenceTypes": {
+          "DC": 3,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 12,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "editorial": 10,
+          "listing": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 31,
+        "replies": 0,
+        "consumerThreads": 8,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 9,
+          "promotion": 3,
+          "discussion": 8,
+          "editorial": 11
+        },
+        "evidenceTypes": {
+          "DC": 4,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 31,
+        "replies": 0,
+        "consumerThreads": 8,
+        "useful": 5,
+        "usefulParents": 5,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "reddit": 4,
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 9,
+          "promotion": 3,
+          "discussion": 8,
+          "editorial": 11
+        },
+        "evidenceTypes": {
+          "DC": 4,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 13
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 13
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 13
+        }
+      }
+    },
+    "bridal-JP": {
+      "baseline": {
+        "links": 18,
+        "replies": 44,
+        "consumerThreads": 5,
+        "useful": 5,
+        "usefulParents": 2,
+        "usefulReplies": 20,
+        "replyOnly": 3,
+        "channels": {
+          "reddit": 5
+        },
+        "sourceTypes": {
+          "listing": 7,
+          "promotion": 4,
+          "editorial": 4,
+          "discussion": 3
+        },
+        "evidenceTypes": {
+          "DC": 5,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 9,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "promotion": 1,
+          "editorial": 6
+        },
+        "evidenceTypes": {
+          "DC": 2
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 27,
+        "replies": 44,
+        "consumerThreads": 7,
+        "useful": 7,
+        "usefulParents": 4,
+        "usefulReplies": 20,
+        "replyOnly": 3,
+        "channels": {
+          "reddit": 5,
+          "web": 2
+        },
+        "sourceTypes": {
+          "listing": 7,
+          "promotion": 5,
+          "editorial": 10,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DC": 7,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 27,
+        "replies": 44,
+        "consumerThreads": 7,
+        "useful": 7,
+        "usefulParents": 4,
+        "usefulReplies": 20,
+        "replyOnly": 3,
+        "channels": {
+          "reddit": 5,
+          "web": 2
+        },
+        "sourceTypes": {
+          "listing": 7,
+          "promotion": 5,
+          "editorial": 10,
+          "discussion": 5
+        },
+        "evidenceTypes": {
+          "DC": 7,
+          "DW": 1,
+          "DF": 1
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 3,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 12
+        },
+        "extra": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 12
+        },
+        "combined": {
+          "confirmed": 4,
+          "coverageMet": true,
+          "missed": 0,
+          "unreviewed": 12
+        }
+      }
+    },
+    "bridal-KR": {
+      "baseline": {
+        "links": 15,
+        "replies": 12,
+        "consumerThreads": 3,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 1
+        },
+        "sourceTypes": {
+          "editorial": 5,
+          "listing": 5,
+          "discussion": 2,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 6,
+        "replies": 0,
+        "consumerThreads": 2,
+        "useful": 2,
+        "usefulParents": 2,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 2
+        },
+        "sourceTypes": {
+          "discussion": 2,
+          "editorial": 4
+        },
+        "evidenceTypes": {
+          "DC": 2
+        }
+      },
+      "social": {
+        "links": 1,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "promotion": 1
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 21,
+        "replies": 12,
+        "consumerThreads": 5,
+        "useful": 4,
+        "usefulParents": 3,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 1,
+          "web": 2
+        },
+        "sourceTypes": {
+          "editorial": 9,
+          "listing": 5,
+          "discussion": 4,
+          "promotion": 3
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DC": 3
+        },
+        "coverageMet": true
+      },
+      "combined": {
+        "links": 22,
+        "replies": 12,
+        "consumerThreads": 5,
+        "useful": 4,
+        "usefulParents": 3,
+        "usefulReplies": 1,
+        "replyOnly": 1,
+        "channels": {
+          "tiktok": 1,
+          "reddit": 1,
+          "web": 2
+        },
+        "sourceTypes": {
+          "editorial": 9,
+          "listing": 5,
+          "discussion": 4,
+          "promotion": 4
+        },
+        "evidenceTypes": {
+          "DF": 1,
+          "DC": 3
+        },
+        "coverageMet": true
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 10
+        },
+        "extra": {
+          "confirmed": 2,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 1,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 1,
+          "unreviewed": 10
+        },
+        "combined": {
+          "confirmed": 3,
+          "coverageMet": true,
+          "missed": 2,
+          "unreviewed": 10
+        }
+      }
+    },
+    "bridal-TH": {
+      "baseline": {
+        "links": 13,
+        "replies": 22,
+        "consumerThreads": 6,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 4,
+        "replyOnly": 1,
+        "channels": {
+          "youtube": 2
+        },
+        "sourceTypes": {
+          "promotion": 4,
+          "listing": 3,
+          "editorial": 2,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 2
+        },
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 5,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "editorial": 3,
+          "listing": 2
+        },
+        "evidenceTypes": {}
+      },
+      "social": {
+        "links": 1,
+        "replies": 7,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "promotion": 1
+        },
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 18,
+        "replies": 22,
+        "consumerThreads": 6,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 4,
+        "replyOnly": 1,
+        "channels": {
+          "youtube": 2
+        },
+        "sourceTypes": {
+          "promotion": 4,
+          "listing": 5,
+          "editorial": 5,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 2
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 19,
+        "replies": 29,
+        "consumerThreads": 7,
+        "useful": 2,
+        "usefulParents": 1,
+        "usefulReplies": 4,
+        "replyOnly": 1,
+        "channels": {
+          "youtube": 2
+        },
+        "sourceTypes": {
+          "promotion": 5,
+          "listing": 5,
+          "editorial": 5,
+          "discussion": 4
+        },
+        "evidenceTypes": {
+          "DC": 2
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        },
+        "combined": {
+          "confirmed": 1,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 9
+        }
+      }
+    },
+    "bridal-ID": {
+      "baseline": {
+        "links": 6,
+        "replies": 3,
+        "consumerThreads": 1,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {
+          "listing": 2,
+          "editorial": 2,
+          "promotion": 2
+        },
+        "evidenceTypes": {},
+        "coverageMet": false
+      },
+      "extra": {
+        "links": 7,
+        "replies": 0,
+        "consumerThreads": 1,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "discussion": 1,
+          "listing": 1,
+          "editorial": 5
+        },
+        "evidenceTypes": {
+          "DC": 1
+        }
+      },
+      "social": {
+        "links": 0,
+        "replies": 0,
+        "consumerThreads": 0,
+        "useful": 0,
+        "usefulParents": 0,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {},
+        "sourceTypes": {},
+        "evidenceTypes": {}
+      },
+      "afterWeb": {
+        "links": 13,
+        "replies": 3,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 7,
+          "promotion": 2,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "combined": {
+        "links": 13,
+        "replies": 3,
+        "consumerThreads": 2,
+        "useful": 1,
+        "usefulParents": 1,
+        "usefulReplies": 0,
+        "replyOnly": 0,
+        "channels": {
+          "web": 1
+        },
+        "sourceTypes": {
+          "listing": 3,
+          "editorial": 7,
+          "promotion": 2,
+          "discussion": 1
+        },
+        "evidenceTypes": {
+          "DC": 1
+        },
+        "coverageMet": false
+      },
+      "screen": {
+        "baseline": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 6
+        },
+        "extra": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "social": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 0
+        },
+        "afterWeb": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 6
+        },
+        "combined": {
+          "confirmed": 0,
+          "coverageMet": false,
+          "missed": 0,
+          "unreviewed": 6
+        }
+      }
+    }
+  },
+  "totalReview": {
+    "baseline": {
+      "confirmed": 61,
+      "coverageMet": true,
+      "missed": 3,
+      "unreviewed": 341
+    },
+    "extra": {
+      "confirmed": 26,
+      "coverageMet": true,
+      "missed": 9,
+      "unreviewed": 0
+    },
+    "social": {
+      "confirmed": 6,
+      "coverageMet": true,
+      "missed": 1,
+      "unreviewed": 0
+    },
+    "afterWeb": {
+      "confirmed": 87,
+      "coverageMet": true,
+      "missed": 12,
+      "unreviewed": 341
+    },
+    "combined": {
+      "confirmed": 93,
+      "coverageMet": true,
+      "missed": 13,
+      "unreviewed": 341
+    }
+  }
+}

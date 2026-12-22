@@ -1,0 +1,29 @@
+{
+  "batch": "2026-12-22",
+  "topics": ["running", "blindboxes", "coworking", "boarding", "furniture", "bridal"],
+  "intents": {
+    "experience": {
+      "SG": "{term} {place} my experience review",
+      "JP": "{place} {term} 体験談 使ってみた",
+      "KR": "{place} {term} 내돈내산 후기",
+      "TH": "รีวิว {term} {place} ประสบการณ์จริง",
+      "ID": "pengalaman {term} {place} review jujur"
+    },
+    "friction": {
+      "SG": "{term} {place} problems regrets anyone",
+      "JP": "{place} {term} 困った 失敗談",
+      "KR": "{place} {term} 불편한 점 단점",
+      "TH": "ปัญหา {term} {place} ข้อเสีย",
+      "ID": "kendala {term} {place} keluhan"
+    },
+    "workaround": {
+      "SG": "{term} {place} tips alternatives how I",
+      "JP": "{place} {term} コツ 工夫 おすすめ",
+      "KR": "{place} {term} 꿀팁 방법 추천",
+      "TH": "{term} {place} ทำยังไง เคล็ดลับ แนะนำ",
+      "ID": "tips cara menyiasati {term} {place}"
+    }
+  },
+  "minimum": {"usefulThreads": 3, "channels": 2},
+  "commentsPerCell": 1
+}

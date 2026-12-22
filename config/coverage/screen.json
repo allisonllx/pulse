@@ -1,0 +1,44 @@
+{
+  "sample": "config/coverage/review.json",
+  "fingerprints": {
+    "baseline": "b6f772e0450fbe499da77ec96f668a0cbb5768931f035e1f16c59c577af2eaa9",
+    "extra": "780c5ae51afa3e3e38efe710caeed788712eee2f8a8a168b67ceb3c7bc0d6396",
+    "social": "db6128364d2087df336ee1cb92eabb58b1a787f6a68355b5f81d2bfc11f15658"
+  },
+  "predictions": "0a395af0e1486ade354a9e20cf1e1dc0ef44f59840690d4e2f249b0b08cfc151",
+  "rejectedModelCandidates": {
+    "running-KR16": "intent only",
+    "running-ID19": "website complaint unrelated to group running",
+    "blindboxes-JP13": "speculative store lead",
+    "blindboxes-JP22": "gifted promotion and other products",
+    "blindboxes-TH6": "promotion",
+    "coworking-TH14": "general endorsement",
+    "furniture-SG9": "generic marketplace suggestion",
+    "furniture-TH3": "vague price opinion",
+    "bridal-SG10": "purchase without rental context",
+    "bridal-JP11": "purchase without rental context",
+    "bridal-JP13": "fitting without rental context",
+    "bridal-KR8": "questions and unclear rental context",
+    "bridal-TH11": "store visit without rental context",
+    "coworking-SG-34": "incomplete use story",
+    "coworking-SG-42": "vague opinion",
+    "furniture-SG-73": "singing bowl, not furniture",
+    "bridal-SG-82": "generic testimonial",
+    "boarding-JP-113": "grooming rather than boarding",
+    "bridal-JP-123": "catalogue identifiers",
+    "running-KR-139": "truncated experience",
+    "coworking-KR-148": "unclear use of coworking space",
+    "coworking-TH-193": "pest control vendor copy",
+    "running-ID-204": "race route problem rather than club experience",
+    "blindboxes-ID-210": "unclear personal purchase or use",
+    "coworking-ID-218": "provider guide",
+    "coworking-ID-220": "generalized marketing",
+    "bridal-ID-237": "unclear dress rental decision"
+  },
+  "additionalMisses": {
+    "running-SG-7": "DF",
+    "boarding-SG-55": "DF",
+    "furniture-SG-74": "DF",
+    "running-TH-175": "DC"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "seed": 31122026,
+  "sampleSize": 50,
+  "items": [
+    {
+      "key": "boarding-JP-121",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-SG-26",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "furniture-ID-social-21",
+      "arm": "social",
+      "review": "DW"
+    },
+    {
+      "key": "boarding-TH3",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-SG2",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-JP-103",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-TH-174",
+      "arm": "extra",
+      "review": "DC"
+    },
+    {
+      "key": "running-SG10",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-TH-social-13",
+      "arm": "social",
+      "review": "DW"
+    },
+    {
+      "key": "furniture-KR3",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "running-JP-95",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-KR12",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-TH15",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-ID-social-18",
+      "arm": "social",
+      "review": "other"
+    },
+    {
+      "key": "boarding-ID-230",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-ID11",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-SG-73",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-SG1",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-TH-185",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "furniture-KR5",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "coworking-JP10",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-SG-49",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-TH-189",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "furniture-JP5",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "boarding-JP-118",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-41",
+      "arm": "extra",
+      "review": "DF"
+    },
+    {
+      "key": "bridal-JP-123",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-KR6",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "boarding-SG-52",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-ID-203",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-TH5",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-KR6",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-TH10",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-35",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-ID-social-16",
+      "arm": "social",
+      "review": "DC"
+    },
+    {
+      "key": "boarding-JP-119",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-JP18",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "bridal-TH-198",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-TH12",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "bridal-TH9",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-SG1",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-TH-183",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-ID12",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-JP5",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-SG-16",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "boarding-SG-social-4",
+      "arm": "social",
+      "review": "other"
+    },
+    {
+      "key": "running-TH16",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-JP1",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-SG-6",
+      "arm": "extra",
+      "review": "DF"
+    },
+    {
+      "key": "bridal-TH-social-14",
+      "arm": "social",
+      "review": "other"
+    },
+    {
+      "key": "running-ID-208",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-46",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-42",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "boarding-KR1",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "bridal-SG6",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-ID11",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-TH7",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-TH-188",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-TH-195",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-JP-social-8",
+      "arm": "social",
+      "review": "DW"
+    },
+    {
+      "key": "boarding-ID6",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-KR-135",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-KR20",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "running-JP5",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-40",
+      "arm": "extra",
+      "review": "DC"
+    },
+    {
+      "key": "coworking-SG-31",
+      "arm": "extra",
+      "review": "DC"
+    },
+    {
+      "key": "running-ID-207",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-KR-158",
+      "arm": "extra",
+      "review": "DC"
+    },
+    {
+      "key": "furniture-SG10",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "boarding-ID-229",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-KR9",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "blindboxes-SG-27",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "furniture-SG-70",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "coworking-TH15",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-TH11",
+      "arm": "baseline",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-KR-152",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-ID17",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-JP-105",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "furniture-ID4",
+      "arm": "baseline",
+      "review": "DF"
+    },
+    {
+      "key": "running-KR7",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG13",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "running-KR-146",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-SG-social-2",
+      "arm": "social",
+      "review": "DF"
+    },
+    {
+      "key": "boarding-ID-social-19",
+      "arm": "social",
+      "review": "other"
+    },
+    {
+      "key": "running-KR21",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-45",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-KR-social-12",
+      "arm": "social",
+      "review": "DW"
+    },
+    {
+      "key": "boarding-KR-160",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-SG-83",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-JP4",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "bridal-KR12",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "boarding-JP6",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG7",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-SG-37",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "boarding-SG-67",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-SG16",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-SG0",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "coworking-ID-216",
+      "arm": "extra",
+      "review": "DC"
+    },
+    {
+      "key": "bridal-JP-127",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "running-KR-136",
+      "arm": "extra",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-ID-social-17",
+      "arm": "social",
+      "review": "DC"
+    },
+    {
+      "key": "coworking-TH1",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-TH-182",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "bridal-SG-84",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-JP12",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "blindboxes-TH10",
+      "arm": "baseline",
+      "review": "DC"
+    },
+    {
+      "key": "bridal-KR10",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "running-SG-8",
+      "arm": "extra",
+      "review": "DW"
+    },
+    {
+      "key": "coworking-ID-223",
+      "arm": "extra",
+      "review": "other"
+    },
+    {
+      "key": "blindboxes-JP3",
+      "arm": "baseline",
+      "review": "other"
+    },
+    {
+      "key": "furniture-ID-236",
+      "arm": "extra",
+      "review": "other"
+    }
+  ]
+}
