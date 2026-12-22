@@ -6,6 +6,34 @@ Explore public internet surfaces across countries through cozy 3D cities, geogra
 
 ## Current status
 
+**Market research** at [`/research/`](http://127.0.0.1:8787/research/) compares six topics across Singapore, Japan, South Korea, Thailand and Indonesia. Saved reports work offline. The local worker can refresh these topics using only free Monid endpoints. See [the research guide](docs/market-research.md) and the [phase 2 test on running clubs, blind boxes and coworking spaces](docs/phase2.md).
+
+The [local Qwen reasoning experiment](docs/reasoning-results.md) replays saved Pulse evidence. It runs separately from routine refreshes. See the [evaluation protocol](docs/reasoning-evaluation.md) for the comparison criteria.
+
+The [independent verifier benchmark](docs/verifier-evaluation.md) separates factual support, comparability and editorial interest. It includes commands to replay the three original drafts and compare with hand-reviewed examples.
+
+The [Gemma and Qwen comparison](docs/gemma-comparison.md) covers matched verification requests and a separate run in which Gemma chooses its own evidence. Qwen remains the default.
+
+The [GPT-6 Luna comparison](docs/luna-comparison.md) repeats the same tests and audits which evidence each model retrieved. The benchmark replays cached answers by default. Only its explicit `--live` option sends excerpts to OpenAI and can incur API charges.
+
+The [retrieval comparison](docs/retrieval-comparison.md) tests separate answer searches, cross-market pair selection and one follow-up on rejected drafts. Replay the final experiment with `.venv-collector/bin/python -m collector.luna_benchmark --variant restated`.
+
+The [unseen-topic test](docs/retrieval-holdout.md) compares the frozen original and redesigned pipelines on pet boarding, secondhand furniture and wedding dress rental. It includes a review of both accepted results.
+
+The [six-topic evidence audit](docs/coverage.md) measures how much multilingual searches and targeted social searches add across 30 topic–country pairs. It includes a cached replay and links to the useful additions.
+
+The [within-country behaviour pilot](docs/behaviours.md) checks for recurrent actions, requests and experiences in the expanded coworking and running-club samples. It runs separately from the public research refresh.
+
+The [retrieval-first comparison](docs/behaviour-retrieval.md) tests local evidence search before Luna verification and one alternative hypothesis per rejected lead. Replay the recommended experiment with `.venv-collector/bin/python -m collector.behaviour_retrieval`.
+
+The [insight quality evaluation](docs/insight-quality.md) scores verified leads on five dimensions and reports where proposals dropped out across the four held-out topics.
+
+The [hypothesis-driven discovery comparison](docs/hypothesis-discovery.md) tests starting with individual accounts. The [ranked digest](docs/hypothesis-digest.md) separates interest scores from the evidence for recurrence.
+
+The [cross-market discovery pilot](docs/market-comparison.md) compares responses to the same practical need across five markets and six topics. [Review the linked leads](docs/market-results.json) or replay with `.venv-collector/bin/python -m collector.market_discovery` using the local sample and caches.
+
+The optional [bounded ReAct experiment](docs/market-react.md) uses verifier feedback to search for additional cross-market comparisons. [Compare all 19 leads and scores](docs/market-react-results.json).
+
 The geographic recording is complete and available as a dated archive. The current dataset contains **45 recorded windows across October 5–17, 2026**, covering **15 countries** with unequal source coverage and visible collection gaps. The Oxylabs recording subscription expired on October 18; saved recordings and scans work without the collector or proxy subscription.
 
 - **Recording explorer:** country and profile selection, topic neighborhoods, shop spotlight, evidence links, country comparisons, timeline replay, an AI lens, and observed topic trends.
