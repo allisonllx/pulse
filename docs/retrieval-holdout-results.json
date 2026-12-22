@@ -1,0 +1,388 @@
+{
+  "model": "gpt-6-luna",
+  "batch": "2026-12-22",
+  "evidence": {
+    "pet boarding": {
+      "input": "cb50c8f776a83881da809dccce8984eb3a4c991b75e66eeedaa8b3a6f8a2e041",
+      "links": 40,
+      "markets": {
+        "SG": 6,
+        "JP": 14,
+        "KR": 2,
+        "TH": 6,
+        "ID": 12
+      },
+      "replies": 57
+    },
+    "secondhand furniture": {
+      "input": "79b9b86f539679781499f276c9dacd1d23e0ee7385d5b4e6ecbf501e4f3352ed",
+      "links": 45,
+      "markets": {
+        "SG": 13,
+        "JP": 12,
+        "KR": 7,
+        "TH": 5,
+        "ID": 8
+      },
+      "replies": 66
+    },
+    "wedding dress rental": {
+      "input": "033fc472e4face6b2fd2356785c8307510952b520348080f38ac1d73b67c32f6",
+      "links": 73,
+      "markets": {
+        "SG": 19,
+        "JP": 18,
+        "KR": 17,
+        "TH": 13,
+        "ID": 6
+      },
+      "replies": 92
+    }
+  },
+  "variants": {
+    "split": {
+      "topics": {
+        "pet boarding": {
+          "poolIds": [
+            "SG5.4",
+            "SG0.0",
+            "TH1.0",
+            "JP5.0",
+            "KR1.0",
+            "TH0.0",
+            "JP7.0",
+            "ID10.0"
+          ],
+          "question": "How do boarding facilities provide dogs with indoor exercise or play?",
+          "sources": [
+            {
+              "id": "JP7.0",
+              "market": "JP",
+              "url": "https://jarvis.anicom-med.co.jp/pethotel",
+              "fact": "An indoor dog run offers exercise and socializing regardless of weather."
+            },
+            {
+              "id": "JP5.0",
+              "market": "JP",
+              "url": "https://lovewoof.co.jp/hotel.html",
+              "fact": "Dogs spend daytime in a free space; rooms are selectable for nighttime."
+            }
+          ],
+          "votes": null,
+          "rejection": "same market or link"
+        },
+        "secondhand furniture": {
+          "poolIds": [
+            "SG7.0",
+            "ID6.0",
+            "SG2.0",
+            "KR5.0",
+            "JP8.0",
+            "JP7.0",
+            "KR4.0",
+            "ID7.0"
+          ],
+          "question": "How do buyers arrange pickup or delivery for secondhand furniture?",
+          "sources": [
+            {
+              "id": "KR5.0",
+              "market": "KR",
+              "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+              "fact": "For a bed bought secondhand, the buyer hired a truck driver to pick it up; the cost was unknown."
+            },
+            {
+              "id": "KR4.0",
+              "market": "KR",
+              "url": "https://www.reddit.com/r/korea/comments/f0nzfp",
+              "fact": "Most secondhand stores will collect your furniture with a truck for free."
+            }
+          ],
+          "votes": null,
+          "rejection": "same market or link"
+        },
+        "wedding dress rental": {
+          "poolIds": [
+            "JP9.14",
+            "JP8.5",
+            "TH6.3",
+            "ID3.0",
+            "ID4.0",
+            "SG5.0",
+            "TH11.17",
+            "KR11.0"
+          ],
+          "question": "How can you find a wedding dress that fits if you’re tall or trying on samples?",
+          "sources": [
+            {
+              "id": "JP9.14",
+              "market": "JP",
+              "url": "https://www.reddit.com/r/japanlife/comments/1afa6px",
+              "fact": "As a tall bride in Japan, I bought a second-hand dress online."
+            },
+            {
+              "id": "KR11.0",
+              "market": "KR",
+              "url": "https://www.reddit.com/r/koreatravel/comments/19a0i2z",
+              "fact": "Boutiques use clips to show how oversized sample dresses will look fitted."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        }
+      },
+      "usage": {
+        "requests": 8,
+        "input": 4565,
+        "output": 456,
+        "apiSeconds": 13.091,
+        "estimatedUSD": 0.000742475
+      },
+      "passed": 0
+    },
+    "restated": {
+      "topics": {
+        "pet boarding": {
+          "poolIds": [
+            "SG5.9",
+            "ID2.0",
+            "KR1.1",
+            "ID7.0",
+            "SG0.0",
+            "TH1.0",
+            "JP2.0",
+            "TH0.0"
+          ],
+          "question": "What specific boarding options or amenities are mentioned?",
+          "sources": [
+            {
+              "id": "ID2.0",
+              "market": "ID",
+              "url": "https://www.instagram.com/p/CrKTwHIPEOG",
+              "fact": "Some Jakarta pet hotels charge 45K or 75K daily; higher-priced ones usually include free grooming."
+            },
+            {
+              "id": "TH1.0",
+              "market": "TH",
+              "url": "https://petrelaxhotel.com",
+              "fact": "A Bangkok boarding hotel offers cage-free rooms, air conditioning, room cameras, and video calls."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "secondhand furniture": {
+          "poolIds": [
+            "KR5.0",
+            "JP6.9",
+            "JP10.0",
+            "TH4.0",
+            "ID6.3",
+            "SG6.0",
+            "KR4.0",
+            "SG12.15"
+          ],
+          "question": "What pickup or collection options are mentioned for secondhand furniture?",
+          "sources": [
+            {
+              "id": "KR5.0",
+              "market": "KR",
+              "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+              "fact": "A buyer hired a truck driver to pick up the seller’s bed; cost and search method were uncertain."
+            },
+            {
+              "id": "JP6.9",
+              "market": "JP",
+              "url": "https://www.reddit.com/r/japanlife/comments/1ilylp6",
+              "fact": "The speaker suggests collecting discarded items on trash night."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null,
+          "beforeRewrite": {
+            "poolIds": [
+              "KR5.0",
+              "JP6.9",
+              "JP10.0",
+              "TH4.0",
+              "ID6.3",
+              "SG6.0",
+              "KR4.0",
+              "SG12.15"
+            ],
+            "question": "What pickup or collection options are mentioned for secondhand furniture?",
+            "sources": [
+              {
+                "id": "KR5.0",
+                "market": "KR",
+                "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+                "fact": "A buyer hired a truck driver to pick up the seller’s bed; cost and search method were uncertain."
+              },
+              {
+                "id": "JP6.9",
+                "market": "JP",
+                "url": "https://www.reddit.com/r/japanlife/comments/1ilylp6",
+                "fact": "Collect discarded furniture gradually on trash night."
+              }
+            ],
+            "votes": {
+              "left": true,
+              "right": false,
+              "comparable": true,
+              "interesting": true
+            },
+            "rejection": "failed: right",
+            "first": {
+              "poolIds": [
+                "KR5.0",
+                "SG12.7",
+                "ID6.0",
+                "JP6.2",
+                "SG7.0",
+                "JP8.0",
+                "KR4.0",
+                "ID5.0"
+              ],
+              "question": "What options are mentioned for arranging pickup or delivery of secondhand furniture?",
+              "sources": [
+                {
+                  "id": "KR5.0",
+                  "market": "KR",
+                  "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+                  "fact": "A bed buyer hired a truck driver to collect it; the seller was unsure of cost."
+                },
+                {
+                  "id": "JP6.2",
+                  "market": "JP",
+                  "url": "https://www.reddit.com/r/japanlife/comments/1ilylp6",
+                  "fact": "For pickup, Facebook Marketplace, sales groups, or Jimoti are suggested; otherwise, secondhand stores."
+                }
+              ],
+              "votes": {
+                "left": true,
+                "right": true,
+                "comparable": true,
+                "interesting": false
+              },
+              "rejection": "failed: interesting"
+            }
+          }
+        },
+        "wedding dress rental": {
+          "poolIds": [
+            "JP9.14",
+            "KR13.0",
+            "JP16.0",
+            "SG0.0",
+            "KR11.0",
+            "TH8.0",
+            "ID4.0",
+            "ID0.0"
+          ],
+          "question": "What workaround did each person use to find a wedding dress that fit?",
+          "sources": [
+            {
+              "id": "JP9.14",
+              "market": "JP",
+              "url": "https://www.reddit.com/r/japanlife/comments/1afa6px",
+              "fact": "A tall bride bought a secondhand dress through Stillwhite after expecting difficulty finding one in Japan."
+            },
+            {
+              "id": "KR13.0",
+              "market": "KR",
+              "url": "https://www.reddit.com/r/korea/comments/fjyjn9",
+              "fact": "The bride bought a custom dress on Amazon and had it tailored."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": false
+          },
+          "rejection": "failed: interesting",
+          "first": {
+            "poolIds": [
+              "JP9.14",
+              "TH11.11",
+              "TH9.0",
+              "KR8.6",
+              "JP8.5",
+              "ID3.0",
+              "KR11.0",
+              "ID0.0"
+            ],
+            "question": "What workarounds are described for finding a wedding dress that fits?",
+            "sources": [
+              {
+                "id": "JP9.14",
+                "market": "JP",
+                "url": "https://www.reddit.com/r/japanlife/comments/1afa6px",
+                "fact": "A tall shopper bought a second-hand dress online, finding the exact dress she wanted."
+              },
+              {
+                "id": "KR11.0",
+                "market": "KR",
+                "url": "https://www.reddit.com/r/koreatravel/comments/19a0i2z",
+                "fact": "Boutiques use oversized sample dresses and clips to show how a fitted look would appear."
+              }
+            ],
+            "votes": {
+              "left": true,
+              "right": true,
+              "comparable": false,
+              "interesting": true
+            },
+            "rejection": "failed: comparable"
+          }
+        }
+      },
+      "usage": {
+        "requests": 32,
+        "input": 16110,
+        "output": 1013,
+        "apiSeconds": 46.362,
+        "estimatedUSD": 0.0022898
+      },
+      "passed": 2
+    }
+  },
+  "plans": {
+    "pet boarding": {
+      "decision": "How can you keep your pet engaged during boarding?",
+      "optionA": "Dogs join supervised group play sessions",
+      "optionB": "Pets receive individual enrichment activities"
+    },
+    "secondhand furniture": {
+      "decision": "How can you assess secondhand furniture before buying?",
+      "optionA": "Buyers inspect furniture in person",
+      "optionB": "Sellers provide detailed condition photos"
+    },
+    "wedding dress rental": {
+      "decision": "How can you find a wedding dress that fits?",
+      "optionA": "Customers try dresses on in person",
+      "optionB": "Customers use a mail-order fitting service"
+    }
+  },
+  "uniqueUsage": {
+    "requests": 39,
+    "input": 19384,
+    "output": 1310,
+    "apiSeconds": 55.736,
+    "estimatedUSD": 0.002791475
+  }
+}

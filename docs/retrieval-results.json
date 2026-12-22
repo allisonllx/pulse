@@ -1,0 +1,890 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-12-22",
+  "baselineSHA256": "fba595c5c9c755683e681d09812f8d1f7232414f8c488d2cfbfbac1178b4cd31",
+  "verifierSHA256": "01857976f8c332d4f90a440b60a7c6950806821109a003147cd80c1b93930211",
+  "variants": {
+    "split": {
+      "seconds": 55.305,
+      "incremental": {
+        "requests": 0,
+        "input": 0,
+        "output": 0,
+        "apiSeconds": 0,
+        "USD": 0.0
+      },
+      "standalone": {
+        "requests": 12,
+        "input": 6067,
+        "output": 484,
+        "apiSeconds": 14.902,
+        "USD": 0.000907
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "TH15.0",
+            "JP9.7",
+            "ID0.0",
+            "JP2.0",
+            "SG10.0",
+            "SG5.0",
+            "KR17.0",
+            "KR4.0"
+          ],
+          "overlap": 8,
+          "question": "How do group runs provide coaching to beginners: individualized advice during pace-group training or instruction from a former track athlete?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "A coach gives advice tailored to each runner after movement drills and pace- and load-appropriate group training."
+            },
+            {
+              "id": "KR4.0",
+              "market": "KR",
+              "link": "https://data.seoul.go.kr/dataList/OA-22992/F/1/datasetView.do",
+              "fact": "A former track athlete coaches runners in proper running posture and technique during weekly Thursday runs."
+            }
+          ],
+          "votes": {
+            "left": false,
+            "right": true,
+            "comparable": false,
+            "interesting": false
+          },
+          "rejection": "failed: left, comparable, interesting"
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "JP19.0",
+            "TH7.0",
+            "ID16.0",
+            "JP2.0",
+            "TH2.0",
+            "SG16.0",
+            "KR10.0",
+            "SG3.0"
+          ],
+          "overlap": 8,
+          "question": "What can you buy in person if you want a specific blind-box item?",
+          "sources": [
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "Buy secondhand or opened items in stores."
+            }
+          ],
+          "votes": null,
+          "rejection": "no pair"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "SG12.4",
+            "JP2.0",
+            "TH13.0",
+            "KR4.0",
+            "TH2.0",
+            "JP21.0",
+            "ID17.0",
+            "KR16.0"
+          ],
+          "overlap": 8,
+          "question": "What privacy options do the excerpts explicitly describe for coworking?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://e-office.space/spaces/kanto/tokyo/shinjukuku/takadanobaba-by-ispace",
+              "fact": "Use a soundproof private booth; reservations must be observed."
+            },
+            {
+              "id": "TH2.0",
+              "market": "TH",
+              "link": "https://servcorp.co.th/th/coworking",
+              "fact": "Choose shared desks, dedicated desks, or private offices."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": false
+          },
+          "rejection": "failed: comparable, interesting"
+        }
+      },
+      "passed": 0
+    },
+    "paired": {
+      "seconds": 22.073,
+      "incremental": {
+        "requests": 7,
+        "input": 3886,
+        "output": 306,
+        "apiSeconds": 11.506,
+        "USD": 0.000567925
+      },
+      "standalone": {
+        "requests": 8,
+        "input": 5141,
+        "output": 445,
+        "apiSeconds": 13.455,
+        "USD": 0.000794225
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "ID0.0",
+            "JP9.3",
+            "JP2.0",
+            "TH15.0",
+            "SG10.0",
+            "KR17.0",
+            "KR22.0",
+            "ID8.0"
+          ],
+          "overlap": 5,
+          "question": "How do group runs provide coaching or guidance to participants?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "A coach gives advice tailored to each runner’s situation after group-based training at suitable paces and loads."
+            },
+            {
+              "id": "KR22.0",
+              "market": "KR",
+              "link": "https://www.youtube.com/watch?v=y0QkUwCRQzQ",
+              "fact": "Participants warm up, run at their own fitness level, and receive running advice from a coach."
+            }
+          ],
+          "votes": {
+            "left": false,
+            "right": true,
+            "comparable": true,
+            "interesting": false
+          },
+          "rejection": "failed: left, interesting"
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "KR0.0",
+            "JP19.0",
+            "JP2.0",
+            "ID16.0",
+            "TH7.0",
+            "SG16.0",
+            "TH2.0",
+            "KR10.0"
+          ],
+          "overlap": 7,
+          "question": "Can you choose a blind-box item’s contents before buying it?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://tokyointerior-onlineshop.com/view/item/000000024788",
+              "fact": "No; one of six types plus a secret is random, and the color cannot be chosen."
+            },
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "Yes; secondhand and opened items are sold in stores."
+            }
+          ],
+          "votes": null,
+          "rejection": "same market or link"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "SG12.4",
+            "KR13.0",
+            "ID17.0",
+            "JP21.0",
+            "JP2.0",
+            "TH13.0",
+            "KR16.0",
+            "TH2.0"
+          ],
+          "overlap": 7,
+          "question": "What privacy options are explicitly described for coworking work?",
+          "sources": [
+            {
+              "id": "JP21.0",
+              "market": "JP",
+              "link": "https://www.youtube.com/watch?v=_fHrJi0upZ0",
+              "fact": "Use a private telework booth; the café-like coworking space allows use from 30 minutes without membership registration."
+            },
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://e-office.space/spaces/kanto/tokyo/shinjukuku/takadanobaba-by-ispace",
+              "fact": "Use a soundproof private booth; reserve it and observe the booked time."
+            }
+          ],
+          "votes": null,
+          "rejection": "same market or link"
+        }
+      },
+      "passed": 0
+    },
+    "cross": {
+      "seconds": 16.295,
+      "incremental": {
+        "requests": 15,
+        "input": 6075,
+        "output": 403,
+        "apiSeconds": 16.075,
+        "USD": 0.0008939
+      },
+      "standalone": {
+        "requests": 16,
+        "input": 7330,
+        "output": 542,
+        "apiSeconds": 18.024,
+        "USD": 0.0011202
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "ID0.0",
+            "JP9.3",
+            "JP2.0",
+            "TH15.0",
+            "SG10.0",
+            "KR17.0",
+            "KR22.0",
+            "ID8.0"
+          ],
+          "overlap": 5,
+          "question": "How do group runs combine coaching with training for runners at different levels?",
+          "sources": [
+            {
+              "id": "ID0.0",
+              "market": "ID",
+              "link": "https://dkrc.club/jakarta",
+              "fact": "DKRC offers weekend long runs and weekly strength training with a coach, for all levels, including beginners."
+            },
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "RDC groups runners by pace and load; coaches give advice tailored to each runner’s situation."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "KR0.0",
+            "JP19.0",
+            "JP2.0",
+            "ID16.0",
+            "TH7.0",
+            "SG16.0",
+            "TH2.0",
+            "KR10.0"
+          ],
+          "overlap": 7,
+          "question": "How can buyers reduce uncertainty about a blind box’s contents?",
+          "sources": [
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "Buy opened or secondhand items at Lashinbang or Mandarake if seeking a specific item."
+            },
+            {
+              "id": "SG16.0",
+              "market": "SG",
+              "link": "https://www.reddit.com/r/singapore/comments/1r3knl2",
+              "fact": "Buyers have only a rough idea of contents and odds; completing a set virtually certainly requires extras."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "SG12.4",
+            "KR13.0",
+            "ID17.0",
+            "JP21.0",
+            "JP2.0",
+            "TH13.0",
+            "KR16.0",
+            "TH2.0"
+          ],
+          "overlap": 7,
+          "question": "What options let someone work around others while choosing more privacy?",
+          "sources": [
+            {
+              "id": "JP21.0",
+              "market": "JP",
+              "link": "https://www.youtube.com/watch?v=_fHrJi0upZ0",
+              "fact": "A café-like coworking space offers private telework booths, usable from thirty minutes without membership registration."
+            },
+            {
+              "id": "TH2.0",
+              "market": "TH",
+              "link": "https://servcorp.co.th/th/coworking",
+              "fact": "The workspace offers shared desks, dedicated desks, and private offices as flexible options."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        }
+      },
+      "passed": 1
+    },
+    "question-cross": {
+      "seconds": 14.668,
+      "incremental": {
+        "requests": 15,
+        "input": 6108,
+        "output": 408,
+        "apiSeconds": 14.409,
+        "USD": 0.0008996
+      },
+      "standalone": {
+        "requests": 16,
+        "input": 7363,
+        "output": 547,
+        "apiSeconds": 16.358,
+        "USD": 0.0011259
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "TH15.0",
+            "JP9.7",
+            "ID0.0",
+            "JP2.0",
+            "SG10.0",
+            "SG5.0",
+            "KR17.0",
+            "KR4.0"
+          ],
+          "overlap": 8,
+          "question": "How do organized runs combine group running with coaching?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "RDC holds group training; coaches advise individually after movement drills and pace-appropriate running workouts."
+            },
+            {
+              "id": "KR4.0",
+              "market": "KR",
+              "link": "https://data.seoul.go.kr/dataList/OA-22992/F/1/datasetView.do",
+              "fact": "7979 runs Thursdays, 19:00–21:00; a former track athlete coaches proper running posture and technique."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": false
+          },
+          "rejection": "failed: interesting"
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "JP19.0",
+            "TH7.0",
+            "ID16.0",
+            "JP2.0",
+            "TH2.0",
+            "SG16.0",
+            "KR10.0",
+            "SG3.0"
+          ],
+          "overlap": 8,
+          "question": "What specific steps do these sources suggest for getting a particular blind-box item or stock?",
+          "sources": [
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "Tokyo sources mention buying opened items at Lashinbang or Mandarake, or ordering a specific item online."
+            },
+            {
+              "id": "ID16.0",
+              "market": "ID",
+              "link": "https://www.tiktok.com/@mumusupplierblindbox/video/7654100020211371285",
+              "fact": "Jakarta guidance says contact the supplier by WhatsApp to ask about stock, minimum order, and wholesale prices."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "SG12.4",
+            "JP2.0",
+            "TH13.0",
+            "KR4.0",
+            "TH2.0",
+            "JP21.0",
+            "ID17.0",
+            "KR16.0"
+          ],
+          "overlap": 8,
+          "question": "What options let someone work around others while choosing more privacy?",
+          "sources": [
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://e-office.space/spaces/kanto/tokyo/shinjukuku/takadanobaba-by-ispace",
+              "fact": "A soundproof private booth offers privacy for web meetings, online interviews, and streaming."
+            },
+            {
+              "id": "TH2.0",
+              "market": "TH",
+              "link": "https://servcorp.co.th/th/coworking",
+              "fact": "Choose among shared desks, dedicated desks, and private offices in flexible workspace."
+            }
+          ],
+          "votes": {
+            "left": false,
+            "right": true,
+            "comparable": false,
+            "interesting": false
+          },
+          "rejection": "failed: left, comparable, interesting"
+        }
+      },
+      "passed": 0
+    },
+    "wide": {
+      "seconds": 14.146,
+      "incremental": {
+        "requests": 13,
+        "input": 13769,
+        "output": 422,
+        "apiSeconds": 13.74,
+        "USD": 0.001889
+      },
+      "standalone": {
+        "requests": 19,
+        "input": 16937,
+        "output": 696,
+        "apiSeconds": 20.088,
+        "USD": 0.002402025
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "TH15.0",
+            "JP4.0",
+            "SG1.0",
+            "ID3.0",
+            "TH2.0",
+            "SG5.0",
+            "ID0.0",
+            "JP9.3"
+          ],
+          "overlap": 3,
+          "question": "What coaching or support is explicitly offered alongside group running?",
+          "sources": [
+            {
+              "id": "TH15.0",
+              "market": "TH",
+              "link": "https://www.reddit.com/r/bangkok/comments/1oqver6",
+              "fact": "A Bangkok runner uses a website to find running events and clubs, then joins groups without applying."
+            },
+            {
+              "id": "ID0.0",
+              "market": "ID",
+              "link": "https://dkrc.club/jakarta",
+              "fact": "DKRC offers weekend long runs and weekly strength training with a coach, for all levels including beginners."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "KR0.0",
+            "JP19.0",
+            "JP2.0",
+            "ID16.0",
+            "TH7.0",
+            "SG16.0",
+            "TH2.0",
+            "KR10.0"
+          ],
+          "overlap": 7,
+          "question": "How can buyers reduce uncertainty about a blind box’s contents?",
+          "sources": [
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "Buy opened or secondhand items at Lashinbang or Mandarake if seeking a specific item."
+            },
+            {
+              "id": "SG16.0",
+              "market": "SG",
+              "link": "https://www.reddit.com/r/singapore/comments/1r3knl2",
+              "fact": "Buyers have only a rough idea of contents and odds; completing a set virtually certainly requires extras."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "KR13.0",
+            "JP21.0",
+            "KR17.0",
+            "JP2.0",
+            "SG12.4",
+            "ID17.0",
+            "TH13.0",
+            "TH2.0"
+          ],
+          "overlap": 6,
+          "question": "What private workspace options are described for coworking users?",
+          "sources": [
+            {
+              "id": "KR13.0",
+              "market": "KR",
+              "link": "https://www.reddit.com/r/korea/comments/qzt9gn",
+              "fact": "TOZ offers private rooms in various sizes, plus free Wi-Fi, printing, and a tiny lounge."
+            },
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://e-office.space/spaces/kanto/tokyo/shinjukuku/takadanobaba-by-ispace",
+              "fact": "I-Space provides soundproof private booths for web meetings, online interviews, and streaming, with high-speed Wi-Fi."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        }
+      },
+      "passed": 1
+    },
+    "retry": {
+      "seconds": 47.551,
+      "incremental": {
+        "requests": 12,
+        "input": 10187,
+        "output": 378,
+        "apiSeconds": 12.595,
+        "USD": 0.001400775
+      },
+      "standalone": {
+        "requests": 28,
+        "input": 17517,
+        "output": 920,
+        "apiSeconds": 30.619,
+        "USD": 0.002520975
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "ID0.0",
+            "JP9.3",
+            "JP2.0",
+            "TH15.0",
+            "SG10.0",
+            "KR17.0",
+            "KR22.0",
+            "ID8.0"
+          ],
+          "overlap": 5,
+          "question": "How do group runs combine coaching with training for runners at different levels?",
+          "sources": [
+            {
+              "id": "ID0.0",
+              "market": "ID",
+              "link": "https://dkrc.club/jakarta",
+              "fact": "DKRC offers weekend long runs and weekly strength training with a coach, for all levels, including beginners."
+            },
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "RDC groups runners by pace and load; coaches give advice tailored to each runner’s situation."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "SG15.7",
+            "JP19.0",
+            "SG16.0",
+            "ID0.12",
+            "ID16.0",
+            "KR12.1",
+            "KR14.0",
+            "JP22.11"
+          ],
+          "overlap": 3,
+          "question": "How can buyers get a specific blind-box item?",
+          "sources": [
+            {
+              "id": "SG15.7",
+              "market": "SG",
+              "link": "https://www.tiktok.com/@manganimist/video/7718931102383082783",
+              "fact": "They buy packs they can feel, saying they always get the characters they want."
+            },
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "They buy opened items from secondhand stores or online."
+            }
+          ],
+          "votes": {
+            "left": false,
+            "right": false,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": "failed: left, right"
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "JP21.0",
+            "TH2.0",
+            "SG12.4",
+            "TH1.0",
+            "KR4.0",
+            "JP9.2",
+            "KR9.8",
+            "ID17.0"
+          ],
+          "overlap": 5,
+          "question": "What specific privacy options are mentioned at coworking spaces?",
+          "sources": [
+            {
+              "id": "JP21.0",
+              "market": "JP",
+              "link": "https://www.youtube.com/watch?v=_fHrJi0upZ0",
+              "fact": "A Japanese coworking café introduces a private telework booth suited to web meetings, with use from 30 minutes."
+            },
+            {
+              "id": "ID17.0",
+              "market": "ID",
+              "link": "https://www.reddit.com/r/bali_live/comments/1kn6jht",
+              "fact": "Bali listings mention quiet coworking with day passes and premium workspace offering private offices."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        }
+      },
+      "passed": 1
+    },
+    "restated": {
+      "seconds": 6.667,
+      "incremental": {
+        "requests": 6,
+        "input": 1046,
+        "output": 104,
+        "apiSeconds": 5.817,
+        "USD": 0.0001566
+      },
+      "standalone": {
+        "requests": 34,
+        "input": 18563,
+        "output": 1024,
+        "apiSeconds": 36.436,
+        "USD": 0.002677575
+      },
+      "topics": {
+        "running club": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "poolIds": [
+            "ID0.0",
+            "JP9.3",
+            "JP2.0",
+            "TH15.0",
+            "SG10.0",
+            "KR17.0",
+            "KR22.0",
+            "ID8.0"
+          ],
+          "overlap": 5,
+          "question": "How do group runs combine coaching with training for runners at different levels?",
+          "sources": [
+            {
+              "id": "ID0.0",
+              "market": "ID",
+              "link": "https://dkrc.club/jakarta",
+              "fact": "DKRC offers weekend long runs and weekly strength training with a coach, for all levels, including beginners."
+            },
+            {
+              "id": "JP2.0",
+              "market": "JP",
+              "link": "https://club.rdc-run.com",
+              "fact": "RDC groups runners by pace and load; coaches give advice tailored to each runner’s situation."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "blind box": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "poolIds": [
+            "SG15.7",
+            "JP19.0",
+            "SG16.0",
+            "ID0.12",
+            "ID16.0",
+            "KR12.1",
+            "KR14.0",
+            "JP22.11"
+          ],
+          "overlap": 3,
+          "question": "How can buyers get a specific blind-box item?",
+          "sources": [
+            {
+              "id": "SG15.7",
+              "market": "SG",
+              "link": "https://www.tiktok.com/@manganimist/video/7718931102383082783",
+              "fact": "The speaker says they get the ones they want by buying packs they can feel."
+            },
+            {
+              "id": "JP19.0",
+              "market": "JP",
+              "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+              "fact": "You can buy a specific blind-box item online."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "coworking space": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "poolIds": [
+            "JP21.0",
+            "TH2.0",
+            "SG12.4",
+            "TH1.0",
+            "KR4.0",
+            "JP9.2",
+            "KR9.8",
+            "ID17.0"
+          ],
+          "overlap": 5,
+          "question": "What specific privacy options are mentioned at coworking spaces?",
+          "sources": [
+            {
+              "id": "JP21.0",
+              "market": "JP",
+              "link": "https://www.youtube.com/watch?v=_fHrJi0upZ0",
+              "fact": "A Japanese coworking café introduces a private telework booth suited to web meetings, with use from 30 minutes."
+            },
+            {
+              "id": "ID17.0",
+              "market": "ID",
+              "link": "https://www.reddit.com/r/bali_live/comments/1kn6jht",
+              "fact": "Bali listings mention quiet coworking with day passes and premium workspace offering private offices."
+            }
+          ],
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        }
+      },
+      "passed": 2
+    }
+  },
+  "totalNewUsage": {
+    "requests": 68,
+    "input": 41071,
+    "output": 2021,
+    "apiSeconds": 74.142,
+    "USD": 0.0058078
+  }
+}

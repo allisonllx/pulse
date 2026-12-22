@@ -1,0 +1,1042 @@
+{
+  "benchmarkSHA256": "c43404d4c82c33c697b35884560439b361782d8476793ff22e3a99c63068b778",
+  "editorialSHA256": "58c6deb3eee4b68ecd6beee23485b3f03e792ea92cc3d5af084192f11dcc3f9d",
+  "model": "gpt-6-luna",
+  "thinking": false,
+  "stages": {
+    "support": {
+      "development": {
+        "n": 12,
+        "correct": 12,
+        "tp": 6,
+        "tn": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "holdout": {
+        "n": 8,
+        "correct": 8,
+        "tp": 4,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "all": {
+        "n": 20,
+        "correct": 20,
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "cases": [
+        {
+          "id": "s1",
+          "expected": true,
+          "predicted": true,
+          "seconds": 3.769,
+          "qwen3.5:9b": true,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s2",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.269,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s3",
+          "expected": false,
+          "predicted": false,
+          "seconds": 3.238,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s4",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.249,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s5",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.169,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s6",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.905,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s7",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.498,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s8",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.955,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s9",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.018,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s10",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.818,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s11",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.335,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s12",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.86,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s13",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.783,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s14",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.984,
+          "qwen3.5:9b": true,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s15",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.83,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s16",
+          "expected": true,
+          "predicted": true,
+          "seconds": 2.075,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s17",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.323,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "s18",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.504,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s19",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.029,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "s20",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.959,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        }
+      ]
+    },
+    "comparable": {
+      "development": {
+        "n": 12,
+        "correct": 12,
+        "tp": 6,
+        "tn": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "holdout": {
+        "n": 8,
+        "correct": 8,
+        "tp": 4,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "all": {
+        "n": 20,
+        "correct": 20,
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "cases": [
+        {
+          "id": "c1",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.954,
+          "qwen3.5:9b": true,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c2",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.947,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c3",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.853,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c4",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.881,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c5",
+          "expected": false,
+          "predicted": false,
+          "seconds": 2.078,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c6",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.112,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c7",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.802,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c8",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.16,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c9",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.899,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c10",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.147,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c11",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.763,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c12",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.949,
+          "qwen3.5:9b": true,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c13",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.945,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c14",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.874,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c15",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.797,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c16",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.115,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c17",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.929,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c18",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.915,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "c19",
+          "expected": true,
+          "predicted": true,
+          "seconds": 1.069,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "c20",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.754,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        }
+      ]
+    },
+    "interesting": {
+      "development": {
+        "n": 12,
+        "correct": 12,
+        "tp": 6,
+        "tn": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "holdout": {
+        "n": 8,
+        "correct": 8,
+        "tp": 4,
+        "tn": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "all": {
+        "n": 20,
+        "correct": 20,
+        "tp": 10,
+        "tn": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "cases": [
+        {
+          "id": "i1",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.857,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i2",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.911,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i3",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.882,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i4",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.831,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i5",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.842,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i6",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.069,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i7",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.89,
+          "qwen3.5:9b": false,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i8",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.853,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i9",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.75,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i10",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.978,
+          "qwen3.5:9b": false,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i11",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.816,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i12",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.826,
+          "qwen3.5:9b": false,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i13",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.995,
+          "qwen3.5:9b": false,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i14",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.768,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i15",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.95,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i16",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.881,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i17",
+          "expected": false,
+          "predicted": false,
+          "seconds": 0.833,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        },
+        {
+          "id": "i18",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.849,
+          "qwen3.5:9b": false,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i19",
+          "expected": true,
+          "predicted": true,
+          "seconds": 0.794,
+          "qwen3.5:9b": true,
+          "gemma4:12b": true
+        },
+        {
+          "id": "i20",
+          "expected": false,
+          "predicted": false,
+          "seconds": 1.04,
+          "qwen3.5:9b": false,
+          "gemma4:12b": false
+        }
+      ]
+    }
+  },
+  "matchedVerifierInputs": 92,
+  "usage": {
+    "fixed": {
+      "requests": 92,
+      "input": 16596,
+      "output": 1248,
+      "cached": 0,
+      "writes": 0,
+      "estimatedUSD": 0.0022836,
+      "apiSeconds": 100.571,
+      "medianSeconds": 0.905
+    },
+    "fresh": {
+      "requests": 12,
+      "input": 6067,
+      "output": 484,
+      "cached": 0,
+      "writes": 2332,
+      "estimatedUSD": 0.000907,
+      "apiSeconds": 14.902,
+      "medianSeconds": 1.071
+    }
+  },
+  "freshWallSeconds": 55.305,
+  "fixed": {
+    "model": "gpt-6-luna",
+    "draftModel": "qwen3.5:9b",
+    "thinking": false,
+    "topics": {
+      "running club": {
+        "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+        "votes": {
+          "left": false,
+          "right": false,
+          "comparable": false,
+          "interesting": true
+        },
+        "rejection": "failed: left, right, comparable",
+        "editorial": {
+          "input": "8d7eeca0c4e1890ad646777f3e31de94c3c58ce09454b64a15028db8718e522f",
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": false,
+            "interesting": true
+          },
+          "rejection": "failed: comparable"
+        },
+        "swapped": [
+          false,
+          false
+        ]
+      },
+      "blind box": {
+        "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+        "votes": {
+          "left": true,
+          "right": true,
+          "comparable": true,
+          "interesting": false
+        },
+        "rejection": "failed: interesting",
+        "editorial": {
+          "input": "eeff33fd96f3788a9c3be6d058d5d17ec3c846eb317edb3ff96b0b6944a1d5af",
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": false
+          },
+          "rejection": "failed: interesting"
+        },
+        "swapped": [
+          false,
+          false
+        ]
+      },
+      "coworking space": {
+        "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+        "votes": {
+          "left": false,
+          "right": false,
+          "comparable": false,
+          "interesting": true
+        },
+        "rejection": "failed: left, right, comparable",
+        "editorial": {
+          "input": "2fe4b58b2f2801327c491062eed104ca24161fa01824eff6456817086bf6ed99",
+          "votes": {
+            "left": true,
+            "right": true,
+            "comparable": true,
+            "interesting": true
+          },
+          "rejection": null
+        },
+        "swapped": [
+          false,
+          false
+        ]
+      }
+    },
+    "bicycle": {
+      "votes": {
+        "left": true,
+        "right": true,
+        "comparable": true,
+        "interesting": true
+      },
+      "rejection": null
+    }
+  },
+  "fresh": {
+    "running club": {
+      "qwen3.5:9b": {
+        "poolIds": [
+          "JP9.7",
+          "TH15.0",
+          "SG6.0",
+          "SG10.0",
+          "KR9.0",
+          "JP12.0",
+          "KR7.0",
+          "TH0.0"
+        ],
+        "axis": {
+          "decision": "How do I join a running group that fits my schedule?",
+          "optionA": "Find a nonprofit club focused on community growth.",
+          "optionB": "Locate an open community where joining feels easy."
+        },
+        "question": "How do I join a running group that fits my schedule?",
+        "sources": [
+          {
+            "id": "SG6.0",
+            "fact": "Singapore lists runs by day with specific times and meeting points.",
+            "link": "https://runningcrews.com/run-clubs/singapore",
+            "market": "SG"
+          },
+          {
+            "id": "KR7.0",
+            "fact": "Korea requires joining via an app to access weekly schedules.",
+            "link": "https://runtalk.kr/crew/226088",
+            "market": "KR"
+          }
+        ],
+        "votes": {
+          "left": true,
+          "right": false,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: right, comparable, interesting",
+        "elapsed": 0.121,
+        "retrievalSeconds": 0.117
+      },
+      "gemma4:12b": {
+        "poolIds": [
+          "TH15.0",
+          "JP9.7",
+          "KR17.0",
+          "JP11.0",
+          "KR20.0",
+          "ID9.0",
+          "SG1.0",
+          "ID12.0"
+        ],
+        "axis": {
+          "decision": "How can I join a local running group?",
+          "optionA": "Join a community for social group runs",
+          "optionB": "Attend a structured training session with coaching"
+        },
+        "question": "How can a person join a running group?",
+        "sources": [
+          {
+            "id": "TH15.0",
+            "fact": "Use a website to find events and clubs with no application needed.",
+            "link": "https://www.reddit.com/r/bangkok/comments/1oqver6",
+            "market": "TH"
+          },
+          {
+            "id": "JP11.0",
+            "fact": "Sign up on the website and print a QR code.",
+            "link": "https://www.reddit.com/r/osaka/comments/1atucy9",
+            "market": "JP"
+          }
+        ],
+        "votes": {
+          "left": false,
+          "right": false,
+          "comparable": false,
+          "interesting": true
+        },
+        "rejection": "failed: left, right, comparable",
+        "elapsed": 94.176,
+        "retrievalSeconds": 10.874
+      },
+      "gpt-6-luna": {
+        "poolIds": [
+          "TH15.0",
+          "JP9.7",
+          "ID0.0",
+          "JP2.0",
+          "SG10.0",
+          "SG5.0",
+          "KR17.0",
+          "KR4.0"
+        ],
+        "axis": {
+          "decision": "How can a beginner get coaching while joining group runs?",
+          "optionA": "Join coached group runs with warmups and running lessons",
+          "optionB": "Join open community runs with peer encouragement"
+        },
+        "question": "How do group runs provide coaching to beginners: individualized advice during pace-group training or instruction from a former track athlete?",
+        "sources": [
+          {
+            "id": "JP2.0",
+            "fact": "A coach gives advice tailored to each runner after movement drills and pace- and load-appropriate group training.",
+            "link": "https://club.rdc-run.com",
+            "market": "JP"
+          },
+          {
+            "id": "KR4.0",
+            "fact": "A former track athlete coaches runners in proper running posture and technique during weekly Thursday runs.",
+            "link": "https://data.seoul.go.kr/dataList/OA-22992/F/1/datasetView.do",
+            "market": "KR"
+          }
+        ],
+        "votes": {
+          "left": false,
+          "right": true,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: left, comparable, interesting",
+        "elapsed": 41.285,
+        "retrievalSeconds": 34.44
+      }
+    },
+    "blind box": {
+      "qwen3.5:9b": {
+        "poolIds": [
+          "TH2.0",
+          "TH1.0",
+          "JP7.0",
+          "ID1.0",
+          "JP2.0",
+          "ID4.0",
+          "SG10.0",
+          "KR8.0"
+        ],
+        "axis": {
+          "decision": "Where can I buy a random toy collection today?",
+          "optionA": "Visit a store selling diecast bus stop figures.",
+          "optionB": "Go to a shop displaying character mini figures and keychains."
+        },
+        "question": "Where can I buy a random toy collection today?",
+        "sources": [
+          {
+            "id": "JP2.0",
+            "fact": "Tokyo Interior sells blind boxes online with six types plus one secret.",
+            "link": "https://tokyointerior-onlineshop.com/view/item/000000024788",
+            "market": "JP"
+          },
+          {
+            "id": "SG10.0",
+            "fact": "7-Eleven Singapore sells Toy Story plushie memories blind boxes for $12.90.",
+            "link": "https://www.instagram.com/reel/DeqnqqDkWPK",
+            "market": "SG"
+          }
+        ],
+        "votes": {
+          "left": true,
+          "right": true,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: comparable, interesting",
+        "elapsed": 0.016,
+        "retrievalSeconds": 0.014
+      },
+      "gemma4:12b": {
+        "poolIds": [
+          "TH2.0",
+          "TH1.0",
+          "JP12.0",
+          "ID1.0",
+          "JP7.0",
+          "SG10.0",
+          "SG15.7",
+          "ID17.0"
+        ],
+        "axis": {
+          "decision": "How can I acquire a specific mystery toy?",
+          "optionA": "Purchase a single unit from a retail store",
+          "optionB": "Collect a series of themed character figures"
+        },
+        "question": "How can a buyer ensure they get a specific character from a blind box?",
+        "sources": [
+          {
+            "id": "SG15.7",
+            "fact": "Buy packs where you can feel the characters.",
+            "link": "https://www.tiktok.com/@manganimist/video/7718931102383082783",
+            "market": "SG"
+          },
+          {
+            "id": "NONE",
+            "fact": "NONE"
+          }
+        ],
+        "votes": null,
+        "rejection": "no pair",
+        "elapsed": 55.16,
+        "retrievalSeconds": 12.604
+      },
+      "gpt-6-luna": {
+        "poolIds": [
+          "JP19.0",
+          "TH7.0",
+          "ID16.0",
+          "JP2.0",
+          "TH2.0",
+          "SG16.0",
+          "KR10.0",
+          "SG3.0"
+        ],
+        "axis": {
+          "decision": "How can I choose a blind box to buy in person?",
+          "optionA": "Browse blind box series displayed inside a shop",
+          "optionB": "Buy a blind box from a store counter"
+        },
+        "question": "What can you buy in person if you want a specific blind-box item?",
+        "sources": [
+          {
+            "id": "JP19.0",
+            "fact": "Buy secondhand or opened items in stores.",
+            "link": "https://www.reddit.com/r/japantraveltips/comments/1rihma7",
+            "market": "JP"
+          },
+          {
+            "id": "NONE",
+            "fact": "No other excerpt directly answers this question with a different method."
+          }
+        ],
+        "votes": null,
+        "rejection": "no pair",
+        "elapsed": 4.084,
+        "retrievalSeconds": 2.999
+      }
+    },
+    "coworking space": {
+      "qwen3.5:9b": {
+        "poolIds": [
+          "TH2.0",
+          "JP21.0",
+          "JP4.0",
+          "TH3.0",
+          "SG12.6",
+          "KR4.0",
+          "KR6.0",
+          "SG7.0"
+        ],
+        "axis": {
+          "decision": "Which office layout helps me focus and connect with others?",
+          "optionA": "Choose a bright open area for easy movement between zones.",
+          "optionB": "Select a refined relaxed environment with private meeting rooms."
+        },
+        "question": "Which layout balances focus and connection?",
+        "sources": [
+          {
+            "id": "SG12.6",
+            "fact": "Quieter spots exist for focus while mixers enable networking.",
+            "link": "https://www.reddit.com/r/asksingapore/comments/1tlmzn5",
+            "market": "SG"
+          },
+          {
+            "id": "JP4.0",
+            "fact": "Private booths allow calls while free desks forbid them.",
+            "link": "https://techgym.jp/tokyo/entre-salon-ginza",
+            "market": "JP"
+          }
+        ],
+        "votes": {
+          "left": true,
+          "right": false,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: right, comparable, interesting",
+        "elapsed": 0.015,
+        "retrievalSeconds": 0.013
+      },
+      "gemma4:12b": {
+        "poolIds": [
+          "ID17.0",
+          "JP9.2",
+          "SG12.4",
+          "JP18.0",
+          "ID19.0",
+          "KR13.0",
+          "TH6.0",
+          "TH3.0"
+        ],
+        "axis": {
+          "decision": "Where can I work outside of my home?",
+          "optionA": "Book a private room for focused team work",
+          "optionB": "Use a shared desk in an open area"
+        },
+        "question": "How can one access a workspace for free?",
+        "sources": [
+          {
+            "id": "JP18.0",
+            "fact": "Free places near Tokyo Station with Wi-Fi and charging.",
+            "link": "https://www.youtube.com/watch?v=ep9vD_ENlGI",
+            "market": "JP"
+          },
+          {
+            "id": "JP9.2",
+            "fact": "Working from a comfy apartment.",
+            "link": "https://www.reddit.com/r/digitalnomad/comments/18g9qfk",
+            "market": "JP"
+          }
+        ],
+        "votes": null,
+        "rejection": "same market or link",
+        "elapsed": 70.868,
+        "retrievalSeconds": 3.683
+      },
+      "gpt-6-luna": {
+        "poolIds": [
+          "SG12.4",
+          "JP2.0",
+          "TH13.0",
+          "KR4.0",
+          "TH2.0",
+          "JP21.0",
+          "ID17.0",
+          "KR16.0"
+        ],
+        "axis": {
+          "decision": "How can I work around others while choosing my level of privacy?",
+          "optionA": "Work in bright open coworking areas",
+          "optionB": "Book a private room within a coworking space"
+        },
+        "question": "What privacy options do the excerpts explicitly describe for coworking?",
+        "sources": [
+          {
+            "id": "JP2.0",
+            "fact": "Use a soundproof private booth; reservations must be observed.",
+            "link": "https://e-office.space/spaces/kanto/tokyo/shinjukuku/takadanobaba-by-ispace",
+            "market": "JP"
+          },
+          {
+            "id": "TH2.0",
+            "fact": "Choose shared desks, dedicated desks, or private offices.",
+            "link": "https://servcorp.co.th/th/coworking",
+            "market": "TH"
+          }
+        ],
+        "votes": {
+          "left": true,
+          "right": true,
+          "comparable": false,
+          "interesting": false
+        },
+        "rejection": "failed: comparable, interesting",
+        "elapsed": 7.765,
+        "retrievalSeconds": 2.676
+      }
+    }
+  }
+}

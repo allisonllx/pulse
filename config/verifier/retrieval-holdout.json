@@ -1,0 +1,25 @@
+{
+  "batch": "2026-12-22",
+  "markets": ["SG", "JP", "KR", "TH", "ID"],
+  "threads": 10,
+  "variants": ["split", "restated"],
+  "model": "gpt-6-luna",
+  "budgetCents": 1,
+  "topics": {
+    "boarding": {
+      "label": "Pet boarding",
+      "terms": ["pet boarding", "ペットホテル", "펫호텔", "โรงแรมสัตว์เลี้ยง", "penitipan hewan"],
+      "subject": "\\bpet[ -]?(?:boarding|hotels?)\\b|ペットホテル|펫\\s*호텔|โรงแรมสัตว์เลี้ยง|penitipan hewan"
+    },
+    "furniture": {
+      "label": "Secondhand furniture",
+      "terms": ["secondhand furniture", "中古家具", "중고 가구", "เฟอร์นิเจอร์มือสอง", "furnitur bekas"],
+      "subject": "\\b(?:second[ -]?hand|used) furniture\\b|中古家具|중고\\s*가구|เฟอร์นิเจอร์มือสอง|(?:furnitur|furniture|mebel) bekas"
+    },
+    "bridal": {
+      "label": "Wedding dress rental",
+      "terms": ["wedding dress rental", "ウェディングドレス レンタル", "웨딩드레스 대여", "เช่าชุดแต่งงาน", "sewa gaun pengantin"],
+      "subject": "\\b(?:wedding|bridal) (?:dress(?:es)?|gowns?)\\b|ウェディングドレス|ウエディングドレス|웨딩\\s*드레스|ชุดแต่งงาน|gaun pengantin"
+    }
+  }
+}
