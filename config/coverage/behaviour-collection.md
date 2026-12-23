@@ -1,0 +1,7 @@
+# Behaviour-led collection trial
+
+Freeze the previous 25 observations on all six topics. Add evidence only. Use two markets per topic chosen by existing Reddit reply volume with the existing market order as tiebreak. This prioritises the chance of getting independent commenters over global representativeness.
+
+Use Luna to choose a concrete action or constraint from an accepted observation. Search the same decision, a contrasting response and one local-language phrasing in both markets. Use Monid free web search restricted to social domains. Prefer local communities, unique threads and different searches. Budget up to 36 searches and three new threads per market, 20 comments per thread. Use no paid fallback. Spread comment slots in rounds. Do not use search snippets as personal accounts.
+
+Reuse the observable benchmark's extraction and audit gates on the new comments and preserve the old observations. Match identities privately across old and new comments. Count recurring actions only after independent source checks with different threads and different resolved accounts on one platform. Separate recurrence across the whole pool from recurrence supported inside a market. Look for counterexamples, record any opposing evidence, and keep research interpretations distinct. Use Luna first and escalate at most three unresolved comparisons to Sol. Report before and after on each topic, coverage, exceptions, limitations, cost and time. This is a comparison with the frozen corpus, not a randomised comparison of equally sized collections.

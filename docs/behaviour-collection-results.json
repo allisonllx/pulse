@@ -1,0 +1,1255 @@
+{
+  "scope": "Existing observations fixed. Additions and exploratory diagnostics on the same six topics.",
+  "baseline": "docs/observable-results.json",
+  "topics": {
+    "coworking": {
+      "plan": {
+        "markets": [
+          "ID",
+          "TH"
+        ],
+        "subject": "coworking space",
+        "seed": "6",
+        "action": "no seats",
+        "alternative": "available seats",
+        "local": {
+          "id": "kursi penuh",
+          "th": "ที่นั่งเต็ม"
+        }
+      },
+      "control": {
+        "units": 411,
+        "screened": 401,
+        "proposed": 27,
+        "firstCheck": 20,
+        "batchAudit": 16,
+        "individualAudit": 8,
+        "repaired": 4,
+        "informative": 6,
+        "observations": 6,
+        "original": 6,
+        "located": 6,
+        "accountResolved": 2,
+        "threads": 6,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 58,
+          "qualified": 27,
+          "threads": 6,
+          "rawComments": 73,
+          "screenable": 57
+        },
+        "stats": {
+          "proposed": 9,
+          "firstCheck": 6,
+          "batchAudit": 5,
+          "strict": 3,
+          "repaired": 1,
+          "retained": 3
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 58,
+        "qualified": 27,
+        "threads": 6,
+        "rawComments": 73,
+        "screenable": 57
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 9,
+          "firstCheck": 6,
+          "batchAudit": 5,
+          "strict": 3,
+          "repaired": 1,
+          "retained": 3
+        },
+        "matched": [],
+        "observations": {
+          "1": {
+            "summary": "The speaker used the space for about a month while in Singapore.",
+            "source": "https://coworkingspaces.me/singapore/ca59",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "SG",
+            "start": 35,
+            "end": 73
+          },
+          "5": {
+            "summary": "The speaker went to AWS Loft Tokyo and experienced it.",
+            "source": "https://www.youtube.com/watch?v=BLSVnBY0bW0",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "JP",
+            "start": 61,
+            "end": 81
+          },
+          "6": {
+            "summary": "The speaker used a coworking space when their company’s headquarters had no available seats during a business trip.",
+            "source": "https://koesiru.jp/ranking/56",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "JP",
+            "start": 94,
+            "end": 122
+          },
+          "8": {
+            "summary": "The speaker has used several coworking spaces in Seoul.",
+            "source": "https://brunch.co.kr/@kooslab/92",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "KR",
+            "start": 117,
+            "end": 142
+          },
+          "11": {
+            "summary": "The speaker was at UnionSpace and found it quite busy.",
+            "source": "https://www.reddit.com/r/bangkok/comments/16d6v4n",
+            "segment": "reply",
+            "passage": 16,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "TH",
+            "start": 106,
+            "end": 148
+          },
+          "19": {
+            "summary": "The speaker worked at several Cocoworks in Jakarta.",
+            "source": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+            "segment": "reply",
+            "passage": 10,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "ID",
+            "start": 0,
+            "end": 39
+          },
+          "n1": {
+            "summary": "The speaker bought an 8-hour day pass at One Workspace for 250 baht.",
+            "source": "https://www.reddit.com/r/chiangmai/comments/1cds3ia",
+            "segment": "reply",
+            "passage": 7,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "TH",
+            "start": 168,
+            "end": 211
+          },
+          "n5": {
+            "summary": "The speaker has used Regus while in Jakarta.",
+            "source": "https://www.reddit.com/r/jakarta/comments/1isbw93",
+            "segment": "reply",
+            "passage": 5,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "ID",
+            "start": 0,
+            "end": 43
+          },
+          "n4": {
+            "summary": "I’m using WeWork myself.",
+            "source": "https://www.reddit.com/r/jakarta/comments/1isbw93",
+            "segment": "reply",
+            "passage": 2,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "ID",
+            "start": 130,
+            "end": 153
+          }
+        },
+        "fingerprint": "fee82a40204a7e99358ac740b7b60613b68f71f4836e4812ecda5735fd5196ac",
+        "groups": [],
+        "lead": null
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 0,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 3,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": null
+      },
+      "counts": {
+        "observations": 9,
+        "new": 3,
+        "located": 9,
+        "resolved": 5,
+        "pairs": 3,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 0,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    },
+    "running": {
+      "plan": {
+        "markets": [
+          "SG",
+          "JP"
+        ],
+        "subject": "running club",
+        "seed": "2",
+        "action": "waiting for the run",
+        "alternative": "starting on time",
+        "local": {
+          "en": "waiting for the run",
+          "ja": "開始を待つ"
+        }
+      },
+      "control": {
+        "units": 375,
+        "screened": 369,
+        "proposed": 14,
+        "firstCheck": 14,
+        "batchAudit": 11,
+        "individualAudit": 9,
+        "repaired": 0,
+        "informative": 8,
+        "observations": 6,
+        "original": 6,
+        "located": 4,
+        "accountResolved": 4,
+        "threads": 5,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 1,
+        "escalations": 1,
+        "retained": 1,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 56,
+          "qualified": 22,
+          "threads": 6,
+          "rawComments": 33,
+          "screenable": 30
+        },
+        "stats": {
+          "proposed": 2,
+          "firstCheck": 2,
+          "batchAudit": 2,
+          "strict": 1,
+          "repaired": 1,
+          "retained": 1
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 56,
+        "qualified": 22,
+        "threads": 6,
+        "rawComments": 33,
+        "screenable": 30
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 2,
+          "firstCheck": 2,
+          "batchAudit": 2,
+          "strict": 1,
+          "repaired": 1,
+          "retained": 1
+        },
+        "matched": [],
+        "observations": {
+          "1": {
+            "summary": "The speaker joined FFRC’s 11 km Saturday run on the Kent Ridge route.",
+            "source": "https://lemon8-app.com/@edwinkyzzz/7521325113359991303?region=sg",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "unknown",
+            "market": null,
+            "start": 164,
+            "end": 209
+          },
+          "2": {
+            "summary": "The speaker went to a run club once and waited 45 minutes for the run to start.",
+            "source": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+            "segment": "reply",
+            "passage": 5,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 0,
+            "end": 71
+          },
+          "5": {
+            "summary": "The speaker joined a gay run club, then found travelling to the running spot too much effort.",
+            "source": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+            "segment": "reply",
+            "passage": 16,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 0,
+            "end": 171
+          },
+          "8": {
+            "summary": "The speaker has been going to Midnight Runners Tokyo for almost two years and mainly speaks English during runs.",
+            "source": "https://www.reddit.com/r/tokyosocial/comments/1uw3fd9",
+            "segment": "reply",
+            "passage": 1,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "explicit place",
+            "market": "JP",
+            "start": 0,
+            "end": 69
+          },
+          "10": {
+            "summary": "The speaker participated in the 7979 Seoul City Run twice, on July 3 and July 10.",
+            "source": "https://blog.naver.com/ah_dell/223947781164",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "KR",
+            "start": 106,
+            "end": 139
+          },
+          "13": {
+            "summary": "The speaker ran 10 km or more with Monster Run Club and found it very tiring.",
+            "source": "https://www.instagram.com/reel/DUfpbxwkuoB",
+            "segment": "reply",
+            "passage": 6,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "unknown",
+            "market": null,
+            "start": 0,
+            "end": 54
+          },
+          "n1": {
+            "summary": "I went to one run in Yoyogi with over 50 people.",
+            "source": "https://www.reddit.com/r/tokyosocial/comments/1y42ek9",
+            "segment": "reply",
+            "passage": 10,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "explicit place",
+            "market": "JP",
+            "start": 96,
+            "end": 151
+          }
+        },
+        "fingerprint": "04f24c7efc35ab0bb4642d0c0a2f88561a8bdc60d79d00f187268c27d99b21ad",
+        "groups": [],
+        "lead": {
+          "ids": [
+            "2",
+            "5"
+          ],
+          "question": "When deciding whether to return to a run club, how did the wait for the run to start compare with the effort of travelling to the running spot?",
+          "review": {
+            "sharedDecision": true,
+            "sameRole": true,
+            "distinct": true,
+            "worthTesting": true,
+            "counterexamples": [],
+            "caveat": "Both describe personal experiences as prospective or actual run-club participants relevant to returning. One cites a long wait before starting; the other cites the effort of travelling to the running spot. These are different practical barriers, though the excerpts do not establish what either ultimately decided about returning."
+          },
+          "patternLinks": 0,
+          "scope": "topic only",
+          "sharedThread": true
+        }
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 0,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 1,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": {
+          "model": "sol",
+          "tier": "useful",
+          "question": "When two club runs begin equally long after leaving home, does it matter whether runners spend that time traveling or waiting?",
+          "test": "Offer the same club run with a nearer meetup and a scheduled wait or a farther meetup and an immediate start; match door-to-start times and record which option runners actually attend.",
+          "limitation": "The excerpts report different frictions, not a shared choice, and the second speaker's account is incomplete.",
+          "primary": {
+            "hypothesis": "One speaker waited 45 minutes for a club run to start; the other joined a gay run club and found the trip to the meeting spot too much effort. If control over when running begins matters more than total time, waiting at the meetup is a distinct cost.",
+            "prediction": "With equal time from leaving home to starting the run, runners would more often choose a farther meetup with an immediate start over a nearer one with a scheduled wait."
+          },
+          "alternative": {
+            "hypothesis": "If total time before running matters more than where it is spent, travel and waiting are interchangeable time costs.",
+            "prediction": "With equal time to the start and otherwise comparable options, neither meetup would consistently draw more runners; shortening either travel or waiting would make that option more attractive."
+          }
+        }
+      },
+      "counts": {
+        "observations": 7,
+        "new": 1,
+        "located": 5,
+        "resolved": 5,
+        "pairs": 1,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 1,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    },
+    "blindboxes": {
+      "plan": {
+        "markets": [
+          "SG",
+          "JP"
+        ],
+        "subject": "blind box",
+        "seed": "14",
+        "action": "kept the box",
+        "alternative": "threw the box away",
+        "local": {
+          "en": "kept the box",
+          "ja": "箱を保管した"
+        }
+      },
+      "control": {
+        "units": 352,
+        "screened": 344,
+        "proposed": 27,
+        "firstCheck": 23,
+        "batchAudit": 22,
+        "individualAudit": 5,
+        "repaired": 10,
+        "informative": 4,
+        "observations": 4,
+        "original": 4,
+        "located": 2,
+        "accountResolved": 1,
+        "threads": 4,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 55,
+          "qualified": 27,
+          "threads": 6,
+          "rawComments": 52,
+          "screenable": 47
+        },
+        "stats": {
+          "proposed": 0,
+          "firstCheck": 0,
+          "batchAudit": 0,
+          "strict": 0,
+          "repaired": 0,
+          "retained": 0
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 55,
+        "qualified": 27,
+        "threads": 6,
+        "rawComments": 52,
+        "screenable": 47
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 0,
+          "firstCheck": 0,
+          "batchAudit": 0,
+          "strict": 0,
+          "repaired": 0,
+          "retained": 0
+        },
+        "matched": [],
+        "observations": {
+          "10": {
+            "summary": "The speaker pulled a secret golden Ahri in their first and only blind box.",
+            "source": "https://www.reddit.com/r/ahrimains/comments/1avhgd2",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "KR",
+            "start": 95,
+            "end": 158
+          },
+          "14": {
+            "summary": "The speaker bought a blind box in Seoul and threw the box away.",
+            "source": "https://www.reddit.com/r/ive/comments/1u2zz1k",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "explicit place",
+            "market": "KR",
+            "start": 84,
+            "end": 104
+          },
+          "18": {
+            "summary": "The speaker got a blind box containing vitamin C tonic and full-size Orange Blossom perfume.",
+            "source": "https://www.instagram.com/reel/DSKaKtakim4",
+            "segment": "reply",
+            "passage": 8,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "unknown",
+            "market": null,
+            "start": 7,
+            "end": 107
+          },
+          "5": {
+            "summary": "I bought every one in stock at 700 yen.",
+            "source": "https://www.reddit.com/r/akira/comments/1vw434e",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "unknown",
+            "market": null,
+            "start": 164,
+            "end": 220
+          }
+        },
+        "fingerprint": "a0ea057885b0ab4b18c5fac69d49796d74bb7e0283e7fad837b312597d72a4b2",
+        "groups": [],
+        "lead": null
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 0,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 0,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": null
+      },
+      "counts": {
+        "observations": 4,
+        "new": 0,
+        "located": 2,
+        "resolved": 1,
+        "pairs": 0,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 0,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    },
+    "boarding": {
+      "plan": {
+        "markets": [
+          "SG",
+          "TH"
+        ],
+        "subject": "pet boarding",
+        "seed": "0",
+        "action": "cats stressed after boarding",
+        "alternative": "cats settle in boarding",
+        "local": {
+          "en": "stressed cats",
+          "th": "แมวเครียดหลังฝากเลี้ยง"
+        }
+      },
+      "control": {
+        "units": 217,
+        "screened": 215,
+        "proposed": 9,
+        "firstCheck": 8,
+        "batchAudit": 7,
+        "individualAudit": 6,
+        "repaired": 1,
+        "informative": 3,
+        "observations": 3,
+        "original": 2,
+        "located": 2,
+        "accountResolved": 2,
+        "threads": 3,
+        "localPairs": 1,
+        "patterns": 0,
+        "leads": 1,
+        "escalations": 1,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 60,
+          "qualified": 3
+        },
+        "stats": {
+          "proposed": 0,
+          "firstCheck": 0,
+          "batchAudit": 0,
+          "strict": 0,
+          "repaired": 0,
+          "retained": 0
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 60,
+        "qualified": 3,
+        "threads": 5,
+        "rawComments": 50,
+        "screenable": 44
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 4,
+          "firstCheck": 3,
+          "batchAudit": 3,
+          "strict": 3,
+          "repaired": 0,
+          "retained": 2
+        },
+        "matched": [],
+        "observations": {
+          "0": {
+            "summary": "The speaker’s cats returned from boarding traumatized; one had a skin infection that lasted about five years.",
+            "source": "https://www.reddit.com/r/singapore/comments/1612k4m",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 161,
+            "end": 273
+          },
+          "4": {
+            "summary": "The speaker boarded their cats at a cat hotel for two weeks; the cats took three days to adjust and half a day to settle after returning home.",
+            "source": "https://www.reddit.com/r/asksingapore/comments/166hfv8",
+            "segment": "reply",
+            "passage": 11,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 139,
+            "end": 174
+          },
+          "5": {
+            "summary": "The speaker has used Azabu Pet several times for overnight stays since last year and observed that their dog returned lively.",
+            "source": "https://note.com/knowledge_forest/n/nf2384c490b00",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "unknown",
+            "market": null,
+            "start": 99,
+            "end": 124
+          },
+          "n0": {
+            "summary": "The speaker boarded their cat at Pet Boarding Centre while the cat was recovering; staff administered medication without issues and sent daily WhatsApp updates.",
+            "source": "https://www.reddit.com/r/asksingapore/comments/1349472",
+            "segment": "reply",
+            "passage": 8,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 248,
+            "end": 293
+          },
+          "n1": {
+            "summary": "The speaker’s cats are currently staying at The Luxe Meownor, and the speaker receives updates twice a day.",
+            "source": "https://www.reddit.com/r/asksingapore/comments/1349472",
+            "segment": "reply",
+            "passage": 12,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "SG",
+            "start": 139,
+            "end": 180
+          }
+        },
+        "fingerprint": "54482180009cf60b32b1d5789316e803afe937f3f0232ab2daf68154439aa18b",
+        "groups": [],
+        "lead": {
+          "ids": [
+            "0",
+            "4"
+          ],
+          "question": "When boarding cats, how did each owner decide whether the cats’ adjustment after returning home was acceptable?",
+          "review": {
+            "sharedDecision": true,
+            "sameRole": true,
+            "distinct": true,
+            "worthTesting": true,
+            "counterexamples": [],
+            "caveat": "Both owners judged post-boarding adjustment: one reported lasting distress and illness, while the other accepted a brief decompression period before the cats returned to normal. Other facts do not describe opposing adjustment outcomes."
+          },
+          "patternLinks": 0,
+          "scope": "topic only",
+          "sharedThread": false
+        }
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 1,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 4,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": null
+      },
+      "counts": {
+        "observations": 5,
+        "new": 2,
+        "located": 4,
+        "resolved": 4,
+        "pairs": 4,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 0,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    },
+    "furniture": {
+      "plan": {
+        "markets": [
+          "ID",
+          "JP"
+        ],
+        "subject": "secondhand furniture",
+        "seed": "1",
+        "action": "buyer arranged pickup",
+        "alternative": "seller arranged delivery",
+        "local": {
+          "id": "pembeli atur angkut",
+          "ja": "購入者が運搬手配"
+        }
+      },
+      "control": {
+        "units": 215,
+        "screened": 214,
+        "proposed": 12,
+        "firstCheck": 8,
+        "batchAudit": 7,
+        "individualAudit": 5,
+        "repaired": 2,
+        "informative": 5,
+        "observations": 4,
+        "original": 3,
+        "located": 3,
+        "accountResolved": 2,
+        "threads": 4,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 2,
+        "previousRegraded": 1,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 50,
+          "qualified": 8,
+          "threads": 3,
+          "rawComments": 19,
+          "screenable": 17
+        },
+        "stats": {
+          "proposed": 1,
+          "firstCheck": 1,
+          "batchAudit": 1,
+          "strict": 1,
+          "repaired": 0,
+          "retained": 1
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 50,
+        "qualified": 8,
+        "threads": 5,
+        "rawComments": 48,
+        "screenable": 45
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 4,
+          "firstCheck": 3,
+          "batchAudit": 2,
+          "strict": 2,
+          "repaired": 0,
+          "retained": 1
+        },
+        "matched": [],
+        "observations": {
+          "1": {
+            "summary": "I sold my bed on 당근, and the buyer hired a truck driver to pick it up.",
+            "source": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "local community",
+            "market": "KR",
+            "start": 93,
+            "end": 167
+          },
+          "3": {
+            "summary": "The speaker sold sofas, chairs, and tables on Karrot.",
+            "source": "https://www.reddit.com/r/living_in_korea/comments/1gemztv",
+            "segment": "reply",
+            "passage": 2,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "KR",
+            "start": 0,
+            "end": 45
+          },
+          "5": {
+            "summary": "The speaker furnished a house with real-wood furniture from Japanese secondhand stores.",
+            "source": "https://www.reddit.com/r/bangkok/comments/1vf12ut",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "unknown",
+            "market": null,
+            "start": 158,
+            "end": 189
+          },
+          "7": {
+            "summary": "The speaker bought a manager’s chair at a secondhand goods shop.",
+            "source": "https://www.reddit.com/r/indonesia/comments/1dfk5i0",
+            "segment": "reply",
+            "passage": 4,
+            "supplement": false,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "ID",
+            "start": 96,
+            "end": 167
+          },
+          "n1": {
+            "summary": "The speaker used a secondhand foam mattress, cut into pieces, to fit a car and used the leftover foam for soundproofing.",
+            "source": "https://www.reddit.com/r/indonesia/comments/1r6xrw8",
+            "segment": "reply",
+            "passage": 5,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "local community",
+            "market": "ID",
+            "start": 147,
+            "end": 242
+          }
+        },
+        "fingerprint": "195316b4835eda4e95e2ee29b9350dfae57a5b4e3dbe915f0ee84047f3bce649",
+        "groups": [],
+        "lead": null
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 0,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 1,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": null
+      },
+      "counts": {
+        "observations": 5,
+        "new": 1,
+        "located": 4,
+        "resolved": 3,
+        "pairs": 1,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 0,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    },
+    "bridal": {
+      "plan": {
+        "markets": [
+          "JP",
+          "TH"
+        ],
+        "subject": "wedding dress rental",
+        "seed": "15",
+        "action": "rent shoes",
+        "alternative": "wear own shoes",
+        "local": {
+          "ja": "靴を借りる",
+          "th": "เช่ารองเท้า"
+        }
+      },
+      "control": {
+        "units": 328,
+        "screened": 324,
+        "proposed": 25,
+        "firstCheck": 18,
+        "batchAudit": 9,
+        "individualAudit": 6,
+        "repaired": 0,
+        "informative": 2,
+        "observations": 2,
+        "original": 1,
+        "located": 0,
+        "accountResolved": 1,
+        "threads": 2,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 1,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "initial": {
+        "collection": {
+          "searches": 6,
+          "hits": 59,
+          "qualified": 11,
+          "threads": 2,
+          "rawComments": 13,
+          "screenable": 10
+        },
+        "stats": {
+          "proposed": 0,
+          "firstCheck": 0,
+          "batchAudit": 0,
+          "strict": 0,
+          "repaired": 0,
+          "retained": 0
+        },
+        "patterns": [],
+        "matched": []
+      },
+      "collection": {
+        "searches": 6,
+        "hits": 59,
+        "qualified": 11,
+        "threads": 5,
+        "rawComments": 60,
+        "screenable": 48
+      },
+      "analysis": {
+        "stats": {
+          "proposed": 1,
+          "firstCheck": 1,
+          "batchAudit": 1,
+          "strict": 0,
+          "repaired": 0,
+          "retained": 0
+        },
+        "matched": [],
+        "observations": {
+          "8": {
+            "summary": "I rented my wedding dress 27 years ago.",
+            "source": "https://www.reddit.com/r/unpopularopinion/comments/13lha2t",
+            "segment": "reply",
+            "passage": 1,
+            "supplement": true,
+            "accountResolved": true,
+            "basis": "unknown",
+            "market": null,
+            "start": 0,
+            "end": 26
+          },
+          "15": {
+            "summary": "They picked up the dress the day before the shoot and rented shoes for 15,000 won; the shoes hurt their feet.",
+            "source": "https://m.blog.naver.com/didunuji/223899939922",
+            "segment": "excerpt",
+            "passage": 0,
+            "supplement": false,
+            "accountResolved": false,
+            "basis": "unknown",
+            "market": null,
+            "start": 90,
+            "end": 151
+          }
+        },
+        "fingerprint": "b699d581077ae6560e9a1ebfbb9ca920bc3b9d64cd868f752ac94909e33b45e5",
+        "groups": [],
+        "lead": null
+      },
+      "passageCheck": {
+        "before": [],
+        "after": [],
+        "distinctBefore": [],
+        "distinctAfter": [],
+        "pairsBefore": {
+          "eligible": 0,
+          "matches": []
+        },
+        "pairsAfter": {
+          "eligible": 0,
+          "matches": []
+        }
+      },
+      "ideas": {
+        "previous": null
+      },
+      "counts": {
+        "observations": 2,
+        "new": 0,
+        "located": 0,
+        "resolved": 1,
+        "pairs": 0,
+        "patterns": 0,
+        "pairedPatterns": 0,
+        "seedMatches": 0,
+        "retained": 0,
+        "newInterpretations": 0,
+        "sol": 0,
+        "contrastCandidates": 0,
+        "priorPatterns": 0
+      }
+    }
+  },
+  "control": {
+    "units": 1898,
+    "screened": 1867,
+    "proposed": 114,
+    "firstCheck": 91,
+    "batchAudit": 72,
+    "individualAudit": 39,
+    "repaired": 17,
+    "informative": 28,
+    "observations": 25,
+    "original": 22,
+    "located": 17,
+    "accountResolved": 12,
+    "threads": 24,
+    "localPairs": 1,
+    "patterns": 0,
+    "leads": 2,
+    "escalations": 2,
+    "retained": 1,
+    "previous": 3,
+    "previousRegraded": 1,
+    "contrastCandidates": 0
+  },
+  "firstCollection": {
+    "searches": 36,
+    "hits": 338,
+    "qualified": 98,
+    "threads": 23,
+    "rawComments": 190,
+    "screenable": 161
+  },
+  "firstAudit": {
+    "proposed": 12,
+    "firstCheck": 9,
+    "batchAudit": 8,
+    "strict": 5,
+    "repaired": 2,
+    "retained": 5
+  },
+  "collection": {
+    "searches": 36,
+    "hits": 338,
+    "qualified": 98,
+    "threads": 33,
+    "rawComments": 316,
+    "screenable": 271
+  },
+  "audit": {
+    "proposed": 20,
+    "firstCheck": 15,
+    "batchAudit": 13,
+    "strict": 9,
+    "repaired": 2,
+    "retained": 7
+  },
+  "totals": {
+    "observations": 32,
+    "new": 7,
+    "located": 24,
+    "resolved": 19,
+    "pairs": 9,
+    "patterns": 0,
+    "pairedPatterns": 0,
+    "seedMatches": 0,
+    "retained": 1,
+    "newInterpretations": 0,
+    "sol": 0,
+    "contrastCandidates": 0,
+    "priorPatterns": 0
+  },
+  "experimentCosts": {
+    "planning": {
+      "requests": 9,
+      "estimatedUSD": 0.000512,
+      "apiSeconds": 14.783
+    },
+    "recovery": {
+      "requests": 5,
+      "estimatedUSD": 0.0003716,
+      "apiSeconds": 8.009
+    },
+    "facts": {
+      "requests": 65,
+      "estimatedUSD": 0.0051173,
+      "apiSeconds": 114.213
+    },
+    "patterns": {
+      "requests": 32,
+      "estimatedUSD": 0.001957,
+      "apiSeconds": 48.292
+    },
+    "passages": {
+      "requests": 40,
+      "estimatedUSD": 0.0020469,
+      "apiSeconds": 60.523
+    },
+    "drafts": {
+      "requests": 0,
+      "estimatedUSD": 0.0,
+      "apiSeconds": 0
+    },
+    "judges": {
+      "requests": 3,
+      "estimatedUSD": 0.0001015,
+      "apiSeconds": 3.815
+    },
+    "generation": {
+      "requests": 0,
+      "estimatedUSD": 0.0,
+      "apiSeconds": 0
+    }
+  },
+  "estimatedUSD": 0.0101063,
+  "monidRuns": [
+    {
+      "stage": "search",
+      "calls": 36,
+      "seconds": 92.03
+    },
+    {
+      "stage": "comments",
+      "calls": 23,
+      "seconds": 55.83
+    },
+    {
+      "stage": "recovery",
+      "calls": 10,
+      "seconds": 32.56
+    }
+  ]
+}
