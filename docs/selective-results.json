@@ -1,0 +1,644 @@
+{
+  "topics": {
+    "coworking": {
+      "luna": {
+        "pairs": 8,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 8,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": {
+        "id": "0",
+        "action": "keep original",
+        "outcome": "new",
+        "grade": {
+          "grounded": false,
+          "discriminating": false,
+          "novelty": 1,
+          "depth": 1,
+          "value": 1,
+          "preference": "equal",
+          "reason": "The distinction between staying inside and re-entering is worth checking, but the excerpts do not establish that reception closes or that the speakers’ access terms are comparable; the proposed test also does not cleanly distinguish the explanations because both allow office renters to re-enter."
+        },
+        "before": "Does late access depend on renting a dedicated office, or vary by coworking site and membership arrangement?",
+        "proposed": "Does renting an office let people stay later, or does it mainly let them leave and come back after hours?"
+      },
+      "probe": {
+        "id": "0",
+        "model": "luna",
+        "scope": "matched",
+        "retained": false,
+        "question": "Does late access depend on renting a dedicated office, or vary by coworking site and membership arrangement?",
+        "predictions": {
+          "primary": "When asked about a late stay, the speakers would distinguish access tied to a rented office from access available to a general coworking member.",
+          "alternative": "At the first speaker’s former site, a non-office member could stay late even if the second speaker reports office rental as necessary at the sites they know."
+        },
+        "sources": [
+          {
+            "market": "ID",
+            "url": "https://www.reddit.com/r/indonesia/comments/wn6xll"
+          },
+          {
+            "market": "KR",
+            "url": "https://www.reddit.com/r/seoul/comments/1lkg3ds"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 36,
+          "qualifiedHits": 12,
+          "commentCalls": 3,
+          "rawComments": 24,
+          "ambiguousThreads": 0,
+          "screenable": 19
+        },
+        "stats": {
+          "anchored": 2,
+          "proposedDirect": 1,
+          "direct": 0,
+          "excluded": 1
+        },
+        "matches": [
+          {
+            "market": "KR",
+            "basis": "local community",
+            "url": "https://www.reddit.com/r/seoul/comments/1cl9k6o",
+            "position": 5,
+            "intent": "decision",
+            "observation": "The speaker’s research found late access at two providers tied to private-office rental, while shared workspace access was limited to business hours.",
+            "limitation": "The speaker explicitly describes personally looking into access at two providers, and the quote anchors the reported arrangement. This does not establish whether access varies by site or membership arrangement elsewhere.",
+            "start": 35,
+            "length": 128,
+            "status": "excluded",
+            "check": {
+              "decision": "direct",
+              "reason": "The speaker directly contrasts 24-hour access for private-office renters with business-hours access for shared-workspace users, matching the predicted distinction. The speaker reports having looked into Regus and WeWork, though the claim is limited to those providers and the speaker’s 2022 inquiry."
+            },
+            "prediction": "primary",
+            "direction": "supports",
+            "independence": "same account"
+          }
+        ],
+        "result": "research only"
+      },
+      "fallback": {
+        "collection": {
+          "ambiguousThreads": 0,
+          "screenable": 0
+        },
+        "stats": {},
+        "matches": [],
+        "result": "research only"
+      },
+      "result": "research only"
+    },
+    "running": {
+      "luna": {
+        "pairs": 2,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 2,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": {
+        "id": "1",
+        "action": "keep original",
+        "outcome": "grounding disputed",
+        "grade": {
+          "grounded": true,
+          "discriminating": true,
+          "novelty": 1,
+          "depth": 2,
+          "value": 1,
+          "preference": "interpretation",
+          "reason": "The trial-versus-ongoing-cost distinction yields different booking predictions, though the excerpts do not show that the speakers refer to the same club or that either made a fee-based choice."
+        },
+        "before": "Does the free meetup detail answer the fee question, or are these separate running-club exchanges?",
+        "proposed": "When runners ask about fees, are they deciding whether to try one session or whether they can afford to keep attending?"
+      },
+      "probe": {
+        "id": "1",
+        "model": "luna",
+        "scope": "matched",
+        "retained": false,
+        "question": "Does the free meetup detail answer the fee question, or are these separate running-club exchanges?",
+        "predictions": {
+          "primary": "When choosing whether to attend, the questioner would favor the free Wednesday meetup over an otherwise comparable option with a fee, even if the meetup’s mixed participation is not a deciding factor.",
+          "alternative": "When the fee question is linked to a specific activity, the questioner’s choice would track that activity’s fee rather than the free meetup described in the other unit."
+        },
+        "sources": [
+          {
+            "market": "TH",
+            "url": "https://www.tiktok.com/@bom_ber_boy/video/7553244725474708743"
+          },
+          {
+            "market": "JP",
+            "url": "https://www.reddit.com/r/tokyo/comments/cmece6"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 35,
+          "qualifiedHits": 11,
+          "commentCalls": 2,
+          "rawComments": 0,
+          "ambiguousThreads": 0,
+          "screenable": 0
+        },
+        "stats": {},
+        "matches": [],
+        "result": "research only"
+      },
+      "fallback": {
+        "collection": {
+          "searches": 2,
+          "hits": 20,
+          "qualifiedHits": 11,
+          "commentCalls": 1,
+          "rawComments": 1,
+          "ambiguousThreads": 0,
+          "screenable": 1
+        },
+        "stats": {},
+        "matches": [],
+        "result": "research only"
+      },
+      "result": "research only"
+    },
+    "blindboxes": {
+      "luna": {
+        "pairs": 0,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 0,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": null,
+      "probe": {
+        "id": "weak-0",
+        "model": "luna",
+        "scope": "research only",
+        "retained": false,
+        "question": "Would access to opened boxes change whether duplicate-prone buyers purchase, or only which box they choose?",
+        "predictions": {
+          "primary": "When offered a sealed box or an opened box with its contents visible at the same price, the speaker chooses the opened box more often after duplicate-heavy experiences.",
+          "alternative": "In the same choice, the speaker still declines to buy or chooses a sealed box, despite being able to avoid duplicates with an opened box."
+        },
+        "sources": [
+          {
+            "market": "SG",
+            "url": "https://www.tiktok.com/@manganimist/video/7718931102383082783"
+          },
+          {
+            "market": "JP",
+            "url": "https://www.reddit.com/r/japantraveltips/comments/1rihma7"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 40,
+          "qualifiedHits": 6,
+          "commentCalls": 2,
+          "rawComments": 20,
+          "ambiguousThreads": 0,
+          "screenable": 20
+        },
+        "stats": {
+          "anchored": 2,
+          "proposedDirect": 1,
+          "context": 2
+        },
+        "matches": [
+          {
+            "market": "JP",
+            "basis": "place mention",
+            "url": "https://www.reddit.com/r/sonnyangel/comments/1kvmzov",
+            "position": 16,
+            "intent": "decision",
+            "observation": "After duplicate concerns, the speaker says they will stop buying full boxes, indicating the issue affects whether they buy rather than just which box they choose.",
+            "limitation": "The speaker explicitly says they are no longer buying full boxes, so the comment supports a change in whether they purchase. It does not establish whether access to opened boxes would change that decision or only affect box choice.",
+            "start": 0,
+            "length": 79,
+            "status": "context",
+            "check": {
+              "decision": "insufficient",
+              "reason": "The speaker says they are no longer buying full boxes and complains about duplicates, but does not describe choosing an opened box over a sealed box at the same price, or show that duplicate-heavy experiences changed that choice. The specific decision and comparison required by the prediction are absent."
+            }
+          },
+          {
+            "market": "JP",
+            "basis": "place mention",
+            "url": "https://www.reddit.com/r/sonnyangel/comments/1kvmzov",
+            "position": 12,
+            "intent": "decision",
+            "observation": "The speaker personally experienced duplicates in a full box, but does not say whether access to visible contents would change their purchase decision.",
+            "limitation": "The speaker explicitly describes a personal experience with duplicates in a full box. Whether seeing the contents would change purchasing or only box choice is not stated.",
+            "start": 0,
+            "length": 49,
+            "status": "context"
+          }
+        ],
+        "result": "research only"
+      },
+      "fallback": {
+        "collection": {
+          "searches": 1,
+          "hits": 10,
+          "qualifiedHits": 6,
+          "commentCalls": 1,
+          "rawComments": 20,
+          "ambiguousThreads": 0,
+          "screenable": 20
+        },
+        "stats": {},
+        "matches": [],
+        "result": "research only"
+      },
+      "result": "research only"
+    },
+    "boarding": {
+      "luna": {
+        "pairs": 1,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 1,
+        "retained": 0,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": {
+        "id": "0",
+        "action": "keep original",
+        "outcome": "grounding disputed",
+        "grade": {
+          "grounded": true,
+          "discriminating": true,
+          "novelty": 1,
+          "depth": 1,
+          "value": 1,
+          "preference": "interpretation",
+          "reason": "The proposed test usefully separates aversion to relocation from aversion to a particular facility, but the excerpts do not establish that the speakers share a decision context or that the reported harm was caused by boarding."
+        },
+        "before": "Would keeping cats in their familiar environment change an owner’s choice after a harmful boarding experience?",
+        "proposed": "Would owners who rule out one boarding facility choose another vetted facility, or insist on care in the cat’s own home?"
+      },
+      "probe": {
+        "id": "0",
+        "model": "luna",
+        "scope": "matched",
+        "retained": false,
+        "question": "Would keeping cats in their familiar environment change an owner’s choice after a harmful boarding experience?",
+        "predictions": {
+          "primary": "For the same cats and comparable absences, the owner would choose in-home sitting over boarding when keeping the cats in their familiar environment is possible.",
+          "alternative": "When the same boarding conditions are available again, the owner would still choose boarding if the sitter option does not resolve the specific concern."
+        },
+        "sources": [
+          {
+            "market": "SG",
+            "url": "https://www.reddit.com/r/singapore/comments/1612k4m"
+          },
+          {
+            "market": "TH",
+            "url": "https://www.reddit.com/r/bangkok/comments/1um1xiy"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 40,
+          "ambiguousThreads": 0,
+          "screenable": 0
+        },
+        "stats": {},
+        "matches": [],
+        "result": "research only"
+      },
+      "fallback": {
+        "collection": {
+          "searches": 2,
+          "hits": 20,
+          "qualifiedHits": 5,
+          "commentCalls": 2,
+          "rawComments": 15,
+          "ambiguousThreads": 0,
+          "screenable": 10
+        },
+        "stats": {
+          "anchored": 2,
+          "proposedDirect": 1
+        },
+        "matches": [],
+        "result": "research only"
+      },
+      "result": "research only"
+    },
+    "furniture": {
+      "luna": {
+        "pairs": 3,
+        "retained": 1,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 3,
+        "retained": 2,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": {
+        "id": "1",
+        "action": "useful hypothesis",
+        "outcome": "new",
+        "grade": {
+          "grounded": true,
+          "discriminating": true,
+          "novelty": 1,
+          "depth": 2,
+          "value": 1,
+          "preference": "interpretation",
+          "reason": "The excerpts support testing whether pickup access or hauling cost affects channel choice, and the proposed test separates those effects; neither excerpt establishes that either factor drove a purchase."
+        },
+        "before": "Does pickup availability shape both where furniture is listed and who arranges its transport?",
+        "proposed": "For furniture shoppers without a vehicle, does easier pickup booking or a lower hauling fee change where they buy?"
+      },
+      "probe": {
+        "id": "1",
+        "model": "sol",
+        "scope": "matched",
+        "retained": true,
+        "question": "For furniture shoppers without a vehicle, does easier pickup booking or a lower hauling fee change where they buy?",
+        "predictions": {
+          "primary": "Among shoppers without a vehicle, adding a bookable driver at an unchanged total cost increases purchases from private listings over secondhand stores.",
+          "alternative": "At the same total cost, easier booking does not change where shoppers buy; lowering the pickup fee while keeping booking unchanged shifts purchases toward private listings."
+        },
+        "sources": [
+          {
+            "market": "JP",
+            "url": "https://www.reddit.com/r/japanlife/comments/1ilylp6"
+          },
+          {
+            "market": "KR",
+            "url": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 32,
+          "qualifiedHits": 7,
+          "commentCalls": 2,
+          "rawComments": 8,
+          "ambiguousThreads": 0,
+          "screenable": 6
+        },
+        "stats": {},
+        "matches": [],
+        "result": "unconfirmed hypothesis"
+      },
+      "fallback": {
+        "collection": {
+          "ambiguousThreads": 0,
+          "screenable": 0
+        },
+        "stats": {},
+        "matches": [],
+        "result": "unconfirmed hypothesis"
+      },
+      "result": "unconfirmed hypothesis"
+    },
+    "bridal": {
+      "luna": {
+        "pairs": 3,
+        "retained": 1,
+        "standout": 0,
+        "direct": 0
+      },
+      "selective": {
+        "pairs": 3,
+        "retained": 1,
+        "standout": 0,
+        "direct": 0
+      },
+      "escalated": {
+        "id": "1",
+        "action": "keep original",
+        "outcome": "grounding disputed",
+        "grade": {
+          "grounded": false,
+          "discriminating": false,
+          "novelty": 1,
+          "depth": 1,
+          "value": 1,
+          "preference": "equal",
+          "reason": "The fit-versus-design question is a useful research angle, but the passages do not show that either speaker considered a bookable rental or chose to buy because of fit; the proposed predictions also vary design availability, so they do not cleanly isolate the claimed fit mechanism."
+        },
+        "before": "Did limited local availability lead both speakers to buy online, or did fit and customization shape their choices differently?",
+        "proposed": "Would shoppers who planned to buy switch to renting once fit is assured, or only once their preferred design is available?"
+      },
+      "probe": {
+        "id": "0",
+        "model": "luna",
+        "scope": "matched",
+        "retained": true,
+        "question": "When dress try-ons are limited or charged, how does that affect shoppers’ evaluation and purchase choices?",
+        "predictions": {
+          "primary": "Compared with shoppers facing no try-on charge, shoppers facing a charge or limited availability will try fewer dresses before purchase, especially when the charge is not credited toward the purchase.",
+          "alternative": "Within the same seller, changing the try-on fee or availability will not reliably change how many dresses shoppers try or whether they buy."
+        },
+        "sources": [
+          {
+            "market": "TH",
+            "url": "https://www.youtube.com/watch?v=6-WOTL1ADXE"
+          },
+          {
+            "market": "JP",
+            "url": "https://www.reddit.com/r/tokyo/comments/1htt5ke"
+          }
+        ]
+      },
+      "initial": {
+        "collection": {
+          "searches": 4,
+          "hits": 32,
+          "qualifiedHits": 6,
+          "commentCalls": 1,
+          "rawComments": 20,
+          "ambiguousThreads": 0,
+          "screenable": 15
+        },
+        "stats": {
+          "anchored": 1,
+          "proposedDirect": 0,
+          "context": 1
+        },
+        "matches": [
+          {
+            "market": "JP",
+            "basis": "place mention",
+            "url": "https://www.reddit.com/r/unpopularopinion/comments/13lha2t",
+            "position": 1,
+            "intent": "decision",
+            "observation": "Rental costs and damage liability influenced the choice to buy, but this does not address try-on limits or fees.",
+            "limitation": "The speaker explicitly describes buying a dress after weighing rental charges and damage liability. The account does not say whether try-ons were limited or charged.",
+            "start": 43,
+            "length": 124,
+            "status": "context"
+          }
+        ],
+        "result": "unconfirmed hypothesis"
+      },
+      "fallback": {
+        "collection": {
+          "searches": 1,
+          "hits": 10,
+          "qualifiedHits": 2,
+          "ambiguousThreads": 0,
+          "screenable": 0
+        },
+        "stats": {},
+        "matches": [],
+        "result": "unconfirmed hypothesis"
+      },
+      "result": "unconfirmed hypothesis"
+    }
+  },
+  "evidence": {
+    "initial": {
+      "searches": 24,
+      "hits": 215,
+      "qualifiedHits": 42,
+      "commentCalls": 10,
+      "rawComments": 72,
+      "ambiguousThreads": 0,
+      "screenable": 60,
+      "anchored": 5,
+      "proposedDirect": 2,
+      "direct": 0,
+      "excluded": 1,
+      "context": 3
+    },
+    "fallback": {
+      "ambiguousThreads": 0,
+      "screenable": 31,
+      "searches": 6,
+      "hits": 60,
+      "qualifiedHits": 24,
+      "commentCalls": 4,
+      "rawComments": 36,
+      "anchored": 2,
+      "proposedDirect": 1,
+      "direct": 0
+    },
+    "contrastsForReview": 0,
+    "retainedProbes": 2
+  },
+  "selectedSol": {
+    "requests": 5,
+    "estimatedUSD": 0.021646,
+    "apiSeconds": 42.612
+  },
+  "selectedReview": {
+    "model": "gpt-6-luna",
+    "requests": 22,
+    "inputTokens": 17273,
+    "outputTokens": 2315,
+    "apiSeconds": 40.481,
+    "estimatedUSD": 0.0029988,
+    "cumulativeEstimatedUSD": 0.0
+  },
+  "experimentLedgers": {
+    "planning": {
+      "requests": 16,
+      "estimatedUSD": 0.0009408,
+      "apiSeconds": 66.538,
+      "reasoningTokens": 0
+    },
+    "generation": {
+      "requests": 0,
+      "estimatedUSD": 0.0,
+      "apiSeconds": 0,
+      "reasoningTokens": 0
+    },
+    "review": {
+      "requests": 0,
+      "estimatedUSD": 0.0,
+      "apiSeconds": 0,
+      "reasoningTokens": 0
+    },
+    "verification": {
+      "requests": 20,
+      "estimatedUSD": 0.002343,
+      "apiSeconds": 38.334,
+      "reasoningTokens": 0
+    }
+  },
+  "planner": {
+    "model": "gpt-6-luna",
+    "requests": 10,
+    "inputTokens": 3322,
+    "outputTokens": 340,
+    "apiSeconds": 25.157,
+    "estimatedUSD": 0.0005022,
+    "cumulativeEstimatedUSD": 0.0009408
+  },
+  "verifier": {
+    "model": "gpt-6-luna",
+    "requests": 20,
+    "inputTokens": 15613,
+    "outputTokens": 1085,
+    "apiSeconds": 38.334,
+    "estimatedUSD": 0.002343,
+    "cumulativeEstimatedUSD": 0.002343
+  },
+  "monidCacheEntries": 45,
+  "collectionRuns": [
+    {
+      "calls": 34,
+      "seconds": 238.24
+    },
+    {
+      "calls": 10,
+      "seconds": 102.48
+    }
+  ],
+  "luna": {
+    "pairs": 17,
+    "retained": 2,
+    "standout": 0,
+    "direct": 0
+  },
+  "selective": {
+    "pairs": 17,
+    "retained": 3,
+    "standout": 0,
+    "direct": 0
+  },
+  "estimatedUSD": 0.0032838
+}
