@@ -1,0 +1,799 @@
+{
+  "scope": "Model-checked self-reports. Interpretations are hypotheses. Market links do not establish residence.",
+  "counts": {
+    "units": 1898,
+    "screened": 1867,
+    "proposed": 114,
+    "firstCheck": 91,
+    "batchAudit": 72,
+    "individualAudit": 39,
+    "repaired": 17,
+    "informative": 28,
+    "observations": 25,
+    "original": 22,
+    "located": 17,
+    "accountResolved": 12,
+    "threads": 24,
+    "localPairs": 1,
+    "patterns": 0,
+    "leads": 2,
+    "escalations": 2,
+    "retained": 1,
+    "previous": 3,
+    "previousRegraded": 1,
+    "contrastCandidates": 0
+  },
+  "topics": [
+    {
+      "topic": "coworking",
+      "bankFingerprint": "1668083c17d039959b209a78d3cb8653bf3ba3ba46655dcad54cbc998476c54f",
+      "counts": {
+        "units": 411,
+        "screened": 401,
+        "proposed": 27,
+        "firstCheck": 20,
+        "batchAudit": 16,
+        "individualAudit": 8,
+        "repaired": 4,
+        "informative": 6,
+        "observations": 6,
+        "original": 6,
+        "located": 6,
+        "accountResolved": 2,
+        "threads": 6,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "1": {
+          "summary": "The speaker used the space for about a month while in Singapore.",
+          "source": "https://coworkingspaces.me/singapore/ca59",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "SG",
+          "start": 35,
+          "end": 73
+        },
+        "5": {
+          "summary": "The speaker went to AWS Loft Tokyo and experienced it.",
+          "source": "https://www.youtube.com/watch?v=BLSVnBY0bW0",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "JP",
+          "start": 61,
+          "end": 81
+        },
+        "6": {
+          "summary": "The speaker used a coworking space when their company’s headquarters had no available seats during a business trip.",
+          "source": "https://koesiru.jp/ranking/56",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "JP",
+          "start": 94,
+          "end": 122
+        },
+        "8": {
+          "summary": "The speaker has used several coworking spaces in Seoul.",
+          "source": "https://brunch.co.kr/@kooslab/92",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "KR",
+          "start": 117,
+          "end": 142
+        },
+        "11": {
+          "summary": "The speaker was at UnionSpace and found it quite busy.",
+          "source": "https://www.reddit.com/r/bangkok/comments/16d6v4n",
+          "segment": "reply",
+          "passage": 16,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "TH",
+          "start": 106,
+          "end": 148
+        },
+        "19": {
+          "summary": "The speaker worked at several Cocoworks in Jakarta.",
+          "source": "https://www.reddit.com/r/indonesia/comments/9vgvu6",
+          "segment": "reply",
+          "passage": 10,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "ID",
+          "start": 0,
+          "end": 39
+        }
+      },
+      "patterns": [],
+      "lead": null,
+      "previous": []
+    },
+    {
+      "topic": "running",
+      "bankFingerprint": "fcb21889dc9ab4157b7d5104d8681943f0374bc547b7c7cd99beb1046676bbf2",
+      "counts": {
+        "units": 375,
+        "screened": 369,
+        "proposed": 14,
+        "firstCheck": 14,
+        "batchAudit": 11,
+        "individualAudit": 9,
+        "repaired": 0,
+        "informative": 8,
+        "observations": 6,
+        "original": 6,
+        "located": 4,
+        "accountResolved": 4,
+        "threads": 5,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 1,
+        "escalations": 1,
+        "retained": 1,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "1": {
+          "summary": "The speaker joined FFRC’s 11 km Saturday run on the Kent Ridge route.",
+          "source": "https://lemon8-app.com/@edwinkyzzz/7521325113359991303?region=sg",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "unknown",
+          "market": null,
+          "start": 164,
+          "end": 209
+        },
+        "2": {
+          "summary": "The speaker went to a run club once and waited 45 minutes for the run to start.",
+          "source": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+          "segment": "reply",
+          "passage": 5,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "SG",
+          "start": 0,
+          "end": 71
+        },
+        "5": {
+          "summary": "The speaker joined a gay run club, then found travelling to the running spot too much effort.",
+          "source": "https://www.reddit.com/r/asksingapore/comments/1x3apk1",
+          "segment": "reply",
+          "passage": 16,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "SG",
+          "start": 0,
+          "end": 171
+        },
+        "8": {
+          "summary": "The speaker has been going to Midnight Runners Tokyo for almost two years and mainly speaks English during runs.",
+          "source": "https://www.reddit.com/r/tokyosocial/comments/1uw3fd9",
+          "segment": "reply",
+          "passage": 1,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "explicit place",
+          "market": "JP",
+          "start": 0,
+          "end": 69
+        },
+        "10": {
+          "summary": "The speaker participated in the 7979 Seoul City Run twice, on July 3 and July 10.",
+          "source": "https://blog.naver.com/ah_dell/223947781164",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "KR",
+          "start": 106,
+          "end": 139
+        },
+        "13": {
+          "summary": "The speaker ran 10 km or more with Monster Run Club and found it very tiring.",
+          "source": "https://www.instagram.com/reel/DUfpbxwkuoB",
+          "segment": "reply",
+          "passage": 6,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "unknown",
+          "market": null,
+          "start": 0,
+          "end": 54
+        }
+      },
+      "patterns": [],
+      "lead": {
+        "ids": [
+          "2",
+          "5"
+        ],
+        "question": "When deciding whether to keep attending a run club, how do you weigh the time and effort of getting to the run against the experience of taking part?",
+        "review": {
+          "sharedDecision": true,
+          "sameRole": true,
+          "distinct": true,
+          "worthTesting": true,
+          "counterexamples": [
+            "1",
+            "8",
+            "10",
+            "13"
+          ],
+          "caveat": "Both describe personal participation and weigh the effort of attending against the run-club experience, but one emphasizes waiting and the other travel effort. The other facts show participation in run clubs or organized runs, but do not establish opposing decisions about whether the effort was worthwhile."
+        },
+        "patternLinks": 0,
+        "scope": "topic only",
+        "sharedThread": true
+      },
+      "previous": [],
+      "luna": {
+        "tier": "withheld",
+        "scores": {
+          "novelty": 1,
+          "depth": 2,
+          "value": 1
+        },
+        "votes": [
+          {
+            "grounded": false,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal captures the reported delay, travel burden, and freebies, and its conditional comparison could separate benefit appeal from practical costs. But it combines details from two different speakers and treats social benefits as relevant to both; the excerpts do not establish that either speaker faced this exact choice or that the second speaker’s motive persisted after the travel became burdensome. The main limitation is that the proposed choice is hypothetical and may not predict actual attendance."
+          },
+          {
+            "grounded": false,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal captures the stated travel, waiting, social, and freebie details, and its comparisons could separate benefit-seeking from sensitivity to practical costs. But it combines two different speakers’ experiences into one choice and assumes the first speaker’s social motive and the second speaker’s freebies were benefits that could be varied in a shared experiment. The key limitation is that the excerpts do not establish those tradeoffs for either speaker in the proposed form."
+          }
+        ]
+      },
+      "sol": {
+        "tier": "useful",
+        "scores": {
+          "novelty": 1,
+          "depth": 2,
+          "value": 1
+        },
+        "votes": [
+          {
+            "grounded": true,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal uses the two reported frictions—delay before a run starts and effort traveling to a meetup—without inferring motives beyond what is stated or making broader claims. Its matched-time choice can distinguish whether the location of the time cost matters from whether only total pre-run time matters. The main limitation is that the excerpts describe different people and do not establish that either faced this choice; the proposed options are a conditional experiment, not observed alternatives."
+          },
+          {
+            "grounded": true,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal uses the two reported frictions—travel effort and a 45-minute wait—and contrasts control over start time with total pre-run time. Its matched-time choice test could distinguish those explanations. The key limitation is that the excerpts describe different people and do not establish that either faced this choice; the proposed options also vary both location and waiting, so other differences could drive attendance."
+          }
+        ]
+      },
+      "interpretation": {
+        "model": "sol",
+        "tier": "useful",
+        "question": "When two club runs begin equally long after leaving home, does it matter whether runners spend that time traveling or waiting?",
+        "test": "Offer the same club run with a nearer meetup and a scheduled wait or a farther meetup and an immediate start; match door-to-start times and record which option runners actually attend.",
+        "limitation": "The excerpts report different frictions, not a shared choice, and the second speaker's account is incomplete.",
+        "primary": {
+          "hypothesis": "One speaker waited 45 minutes for a club run to start; the other joined a gay run club and found the trip to the meeting spot too much effort. If control over when running begins matters more than total time, waiting at the meetup is a distinct cost.",
+          "prediction": "With equal time from leaving home to starting the run, runners would more often choose a farther meetup with an immediate start over a nearer one with a scheduled wait."
+        },
+        "alternative": {
+          "hypothesis": "If total time before running matters more than where it is spent, travel and waiting are interchangeable time costs.",
+          "prediction": "With equal time to the start and otherwise comparable options, neither meetup would consistently draw more runners; shortening either travel or waiting would make that option more attractive."
+        }
+      }
+    },
+    {
+      "topic": "blindboxes",
+      "bankFingerprint": "22dc47756ab9adecbdc3a559bab2190055f6c1a8c9805d5104d430b597cf00f5",
+      "counts": {
+        "units": 352,
+        "screened": 344,
+        "proposed": 27,
+        "firstCheck": 23,
+        "batchAudit": 22,
+        "individualAudit": 5,
+        "repaired": 10,
+        "informative": 4,
+        "observations": 4,
+        "original": 4,
+        "located": 2,
+        "accountResolved": 1,
+        "threads": 4,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "10": {
+          "summary": "The speaker pulled a secret golden Ahri in their first and only blind box.",
+          "source": "https://www.reddit.com/r/ahrimains/comments/1avhgd2",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "KR",
+          "start": 95,
+          "end": 158
+        },
+        "14": {
+          "summary": "The speaker bought a blind box in Seoul and threw the box away.",
+          "source": "https://www.reddit.com/r/ive/comments/1u2zz1k",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "explicit place",
+          "market": "KR",
+          "start": 84,
+          "end": 104
+        },
+        "18": {
+          "summary": "The speaker got a blind box containing vitamin C tonic and full-size Orange Blossom perfume.",
+          "source": "https://www.instagram.com/reel/DSKaKtakim4",
+          "segment": "reply",
+          "passage": 8,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "unknown",
+          "market": null,
+          "start": 7,
+          "end": 107
+        },
+        "5": {
+          "summary": "I bought every one in stock at 700 yen.",
+          "source": "https://www.reddit.com/r/akira/comments/1vw434e",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "unknown",
+          "market": null,
+          "start": 164,
+          "end": 220
+        }
+      },
+      "patterns": [],
+      "lead": null,
+      "previous": []
+    },
+    {
+      "topic": "boarding",
+      "bankFingerprint": "b9a9259802be6188f39072709f127a921b11bdac53279ca625d09ed2bfe56fe6",
+      "counts": {
+        "units": 217,
+        "screened": 215,
+        "proposed": 9,
+        "firstCheck": 8,
+        "batchAudit": 7,
+        "individualAudit": 6,
+        "repaired": 1,
+        "informative": 3,
+        "observations": 3,
+        "original": 2,
+        "located": 2,
+        "accountResolved": 2,
+        "threads": 3,
+        "localPairs": 1,
+        "patterns": 0,
+        "leads": 1,
+        "escalations": 1,
+        "retained": 0,
+        "previous": 0,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "0": {
+          "summary": "The speaker’s cats returned from boarding traumatized; one had a skin infection that lasted about five years.",
+          "source": "https://www.reddit.com/r/singapore/comments/1612k4m",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "SG",
+          "start": 161,
+          "end": 273
+        },
+        "4": {
+          "summary": "The speaker boarded their cats at a cat hotel for two weeks; the cats took three days to adjust and half a day to settle after returning home.",
+          "source": "https://www.reddit.com/r/asksingapore/comments/166hfv8",
+          "segment": "reply",
+          "passage": 11,
+          "supplement": true,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "SG",
+          "start": 139,
+          "end": 174
+        },
+        "5": {
+          "summary": "The speaker has used Azabu Pet several times for overnight stays since last year and observed that their dog returned lively.",
+          "source": "https://note.com/knowledge_forest/n/nf2384c490b00",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "unknown",
+          "market": null,
+          "start": 99,
+          "end": 124
+        }
+      },
+      "patterns": [],
+      "lead": {
+        "ids": [
+          "0",
+          "4"
+        ],
+        "question": "When boarding cats, how do owners assess and respond to the cats’ adjustment and health after returning home?",
+        "review": {
+          "sharedDecision": true,
+          "sameRole": true,
+          "distinct": true,
+          "worthTesting": true,
+          "counterexamples": [
+            "5"
+          ],
+          "caveat": "Both speakers are cat owners describing their cats’ adjustment and health after boarding, but report sharply different outcomes: one describes lasting trauma and infection, while the other describes brief adjustment and decompression. ID 5 reports a dog returning lively after overnight stays, an opposing positive outcome in another market."
+        },
+        "patternLinks": 0,
+        "scope": "topic only",
+        "sharedThread": false
+      },
+      "previous": [],
+      "luna": {
+        "tier": "withheld",
+        "scores": {
+          "novelty": 1,
+          "depth": 2,
+          "value": 1
+        },
+        "votes": [
+          {
+            "grounded": true,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal is grounded in the two accounts: one reports prolonged skin problems and distress after boarding; the other describes room-based boarding, monitoring, and brief adjustment. It does not infer that the second speaker personally performed unreported care, or claim prevalence, national differences, medical causes, or motives. Comparing outcomes across similar conditions can distinguish facility-related explanations from variation among cats and circumstances. The key limitation is that the accounts differ in many unspecified ways, so they cannot identify which conditions, if any, explain the contrast."
+          },
+          {
+            "grounded": false,
+            "discriminating": true,
+            "novelty": 1,
+            "depth": 2,
+            "value": 1,
+            "reason": "The proposal draws on the first account’s room setup, monitoring, and brief adjustment, and the second account’s reported prolonged skin problem and distress. But it treats the second account as a boarding stay without the excerpt explicitly establishing that, and it proposes comparing stays under similar conditions without specifying how to make that comparison. The competing explanations—care conditions versus individual variation—are plausible, though health and adjustment are distinct outcomes and the accounts cannot identify causes. Most important limitation: only two incomplete, self-reported accounts."
+          }
+        ]
+      },
+      "sol": {
+        "tier": "withheld",
+        "scores": {
+          "novelty": 1,
+          "depth": 1,
+          "value": 1
+        },
+        "votes": [
+          {
+            "grounded": true,
+            "discriminating": false,
+            "novelty": 1,
+            "depth": 1,
+            "value": 1,
+            "reason": "The proposal reflects the two accounts without inferring causes or prevalence. But it does not cleanly distinguish the explanations: inspection timing is confounded with whether owners have committed, and recovery is measured only after the stay, so it cannot establish what drove the booking choice. The key limitation is that the excerpts describe different cats and facilities, not comparable outcomes."
+          },
+          {
+            "grounded": true,
+            "discriminating": false,
+            "novelty": 1,
+            "depth": 1,
+            "value": 1,
+            "reason": "The proposal stays close to the accounts: one owner describes visiting before booking and a short adjustment period, while the other reports distress and a prolonged skin problem. It does not infer prevalence, causes, or motives. But the test does not cleanly distinguish the explanations: inspection timing is confounded with commitment, and recovery is observed after the stay rather than independently varied. Rebooking and willingness to pay also measure different choices. Most important limitation: the two self-reports cannot establish comparable stays or explain the reported outcomes."
+          }
+        ]
+      }
+    },
+    {
+      "topic": "furniture",
+      "bankFingerprint": "b3411df75fa2680b5c600666c8e72fd9ca563983954571ecb04d9dbe3c52b66c",
+      "counts": {
+        "units": 215,
+        "screened": 214,
+        "proposed": 12,
+        "firstCheck": 8,
+        "batchAudit": 7,
+        "individualAudit": 5,
+        "repaired": 2,
+        "informative": 5,
+        "observations": 4,
+        "original": 3,
+        "located": 3,
+        "accountResolved": 2,
+        "threads": 4,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 2,
+        "previousRegraded": 1,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "1": {
+          "summary": "I sold my bed on 당근, and the buyer hired a truck driver to pick it up.",
+          "source": "https://www.reddit.com/r/living_in_korea/comments/mk9j2m",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "local community",
+          "market": "KR",
+          "start": 93,
+          "end": 167
+        },
+        "3": {
+          "summary": "The speaker sold sofas, chairs, and tables on Karrot.",
+          "source": "https://www.reddit.com/r/living_in_korea/comments/1gemztv",
+          "segment": "reply",
+          "passage": 2,
+          "supplement": true,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "KR",
+          "start": 0,
+          "end": 45
+        },
+        "5": {
+          "summary": "The speaker furnished a house with real-wood furniture from Japanese secondhand stores.",
+          "source": "https://www.reddit.com/r/bangkok/comments/1vf12ut",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "unknown",
+          "market": null,
+          "start": 158,
+          "end": 189
+        },
+        "7": {
+          "summary": "The speaker bought a manager’s chair at a secondhand goods shop.",
+          "source": "https://www.reddit.com/r/indonesia/comments/1dfk5i0",
+          "segment": "reply",
+          "passage": 4,
+          "supplement": false,
+          "accountResolved": true,
+          "basis": "local community",
+          "market": "ID",
+          "start": 96,
+          "end": 167
+        }
+      },
+      "patterns": [],
+      "lead": null,
+      "previous": [
+        {
+          "id": "1",
+          "question": "For furniture shoppers without a vehicle, does easier pickup booking or a lower hauling fee change where they buy?",
+          "tier": "useful",
+          "scores": {
+            "novelty": 1,
+            "depth": 2,
+            "value": 2
+          },
+          "votes": [
+            {
+              "grounded": true,
+              "discriminating": true,
+              "novelty": 1,
+              "depth": 2,
+              "value": 2,
+              "reason": "The proposal stays close to the excerpts: one asks about pickup and suggests sales listings or secondhand stores; the other describes a buyer hiring a truck driver, without knowing the cost. Varying booking ease and fee separately can distinguish coordination friction from price sensitivity. The main limitation is that the excerpts do not establish either factor as the cause of a real choice, and the proposed test would need to make the options genuinely comparable."
+            },
+            {
+              "grounded": true,
+              "discriminating": true,
+              "novelty": 1,
+              "depth": 2,
+              "value": 2,
+              "reason": "The excerpts support a real choice between private listings and secondhand stores when pickup is an issue, and the test separates booking convenience from hauling cost. The main limitation is that the excerpts do not establish that either factor drove an actual choice; the proposed experiment also needs to ensure the furniture options are genuinely comparable."
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "question": "Does uncertainty about furniture condition explain why some buyers insist on seeing and touching vintage pieces in person?",
+          "tier": "withheld",
+          "scores": {
+            "novelty": 1,
+            "depth": 2,
+            "value": 1
+          },
+          "votes": [
+            {
+              "grounded": true,
+              "discriminating": true,
+              "novelty": 1,
+              "depth": 2,
+              "value": 1,
+              "reason": "The proposal stays close to the excerpts: one describes secondhand furniture as often needing care, while the other says seeing and touching vintage furniture helps assess its condition. Comparing detailed with limited condition information could distinguish uncertainty about condition from a continuing preference for in-person inspection. The key limitation is that the excerpts do not establish a shared market, buyer, or situation; the test would need to specify its participants and setting."
+            },
+            {
+              "grounded": false,
+              "discriminating": true,
+              "novelty": 1,
+              "depth": 2,
+              "value": 1,
+              "reason": "The proposal connects the first speaker’s preference for seeing and touching vintage furniture with the second speaker’s report that some secondhand furniture needs substantial care. But the excerpts do not establish that they concern the same kind of furniture, buyer, or decision, and the second speaker does not describe choosing whether to inspect in person. The test does compare condition-information explanations with a continuing preference for physical inspection, but its predicted contrast partly assumes that the excerpts share a mechanism. Most important limitation: the excerpts are individual observations, not evidence of a shared choice or a broader pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "bridal",
+      "bankFingerprint": "2f40cc1b6eaa13eb7dbf54411cc7b245caaacd5223caffb1e3d3ae2f33a5424f",
+      "counts": {
+        "units": 328,
+        "screened": 324,
+        "proposed": 25,
+        "firstCheck": 18,
+        "batchAudit": 9,
+        "individualAudit": 6,
+        "repaired": 0,
+        "informative": 2,
+        "observations": 2,
+        "original": 1,
+        "located": 0,
+        "accountResolved": 1,
+        "threads": 2,
+        "localPairs": 0,
+        "patterns": 0,
+        "leads": 0,
+        "escalations": 0,
+        "retained": 0,
+        "previous": 1,
+        "previousRegraded": 0,
+        "contrastCandidates": 0
+      },
+      "observations": {
+        "8": {
+          "summary": "I rented my wedding dress 27 years ago.",
+          "source": "https://www.reddit.com/r/unpopularopinion/comments/13lha2t",
+          "segment": "reply",
+          "passage": 1,
+          "supplement": true,
+          "accountResolved": true,
+          "basis": "unknown",
+          "market": null,
+          "start": 0,
+          "end": 26
+        },
+        "15": {
+          "summary": "They picked up the dress the day before the shoot and rented shoes for 15,000 won; the shoes hurt their feet.",
+          "source": "https://m.blog.naver.com/didunuji/223899939922",
+          "segment": "excerpt",
+          "passage": 0,
+          "supplement": false,
+          "accountResolved": false,
+          "basis": "unknown",
+          "market": null,
+          "start": 90,
+          "end": 151
+        }
+      },
+      "patterns": [],
+      "lead": null,
+      "previous": [
+        {
+          "id": "0",
+          "question": "When dress try-ons are limited or charged, how does that affect shoppers’ evaluation and purchase choices?",
+          "tier": "withheld",
+          "scores": {
+            "novelty": 1,
+            "depth": 1,
+            "value": 1
+          },
+          "votes": [
+            {
+              "grounded": false,
+              "discriminating": true,
+              "novelty": 1,
+              "depth": 2,
+              "value": 1,
+              "reason": "The excerpts support that one speaker found a seller’s try-on process quick and easy despite a per-dress fee, while the other says some—but not all—dresses could be tried. They do not establish a shared policy, a no-fee comparison, or that either speaker bought a dress, so the proposed comparison is not grounded in both accounts. A within-seller policy comparison could distinguish a fee effect from seller-specific variation, but the prediction about trying fewer dresses is not directly supported by these excerpts. Most important limitation: the accounts provide no observed choices under alternative policies."
+            },
+            {
+              "grounded": false,
+              "discriminating": false,
+              "novelty": 1,
+              "depth": 1,
+              "value": 1,
+              "reason": "The excerpts support a per-dress try-on charge at one seller and limited availability at another, but do not establish that either shopper faced both conditions or that access affected a purchase. The proposed test combines fee and availability, so it cannot distinguish their effects; moreover, a null effect does not specifically support the alternative explanation that policies vary by seller. The key limitation is that the excerpts provide no observed choice outcomes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "experimentCosts": {
+    "facts": {
+      "requests": 169,
+      "estimatedUSD": 0.017106475,
+      "apiSeconds": 173.762
+    },
+    "audit": {
+      "requests": 137,
+      "estimatedUSD": 0.009986675,
+      "apiSeconds": 152.761
+    },
+    "patterns": {
+      "requests": 75,
+      "estimatedUSD": 0.0050767,
+      "apiSeconds": 76.775
+    },
+    "drafts": {
+      "requests": 2,
+      "estimatedUSD": 0.0003771,
+      "apiSeconds": 6.538
+    },
+    "judges": {
+      "requests": 14,
+      "estimatedUSD": 0.0017869,
+      "apiSeconds": 37.78
+    },
+    "generation": {
+      "requests": 2,
+      "estimatedUSD": 0.009018,
+      "apiSeconds": 24.079
+    }
+  },
+  "estimatedUSD": 0.04335185
+}
