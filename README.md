@@ -34,6 +34,20 @@ The [cross-market discovery pilot](docs/market-comparison.md) compares responses
 
 The optional [bounded ReAct experiment](docs/market-react.md) uses verifier feedback to search for additional cross-market comparisons. [Compare all 19 leads and scores](docs/market-react-results.json).
 
+The [native Luna function-calling benchmark](docs/market-native.md) compares the same six topics with four additional local evidence tools. [Inspect the results and tool attribution](docs/market-native-results.json).
+
+The [speaker separation experiment](docs/market-speakers.md) rechecks saved source pairs with titles and replies isolated. [Compare the native run, merged retry and separated retry](docs/market-speaker-results.json).
+
+The [interpretation and novelty experiment](docs/interpretation.md) generates competing explanations and tests each against additional evidence. [Review the paired results and proposed research questions](docs/interpretation-results.json).
+
+The [Sol and Luna comparison](docs/sol-comparison.md) tests a stronger model for interpretation alone across six topics. [Inspect the drafts, evidence and votes](docs/sol-results.json).
+
+The [selective escalation and Monid trial](docs/selective-comparison.md) routes unresolved pairs to Sol and searches for evidence of competing predictions. [Inspect the six-topic results](docs/selective-results.json).
+
+The [observable behaviour trial](docs/observable-comparison.md) checks firsthand accounts, looks for recurrence and only then proposes interpretations. [Review the observations, sources and model votes](docs/observable-results.json).
+
+The [behaviour-driven collection trial](docs/behaviour-collection.md) adds free Monid searches for observed actions and alternatives. [Review the six-topic evidence comparison](docs/behaviour-collection-results.json).
+
 The geographic recording is complete and available as a dated archive. The current dataset contains **45 recorded windows across October 5–17, 2026**, covering **15 countries** with unequal source coverage and visible collection gaps. The Oxylabs recording subscription expired on October 18; saved recordings and scans work without the collector or proxy subscription.
 
 - **Recording explorer:** country and profile selection, topic neighborhoods, shop spotlight, evidence links, country comparisons, timeline replay, an AI lens, and observed topic trends.
